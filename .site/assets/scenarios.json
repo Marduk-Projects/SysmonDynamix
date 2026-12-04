@@ -1,0 +1,36 @@
+[
+  {
+    "id": "direct-technique-mappings",
+    "name": "Direct Technique Mappings",
+    "description": "Start with configurations mapped directly to MITRE ATT&CK techniques.",
+    "criteria": {
+      "tiers": [
+        "confirmed-technique"
+      ]
+    }
+  },
+  {
+    "id": "credential-access-hardening",
+    "name": "Credential Access Hardening",
+    "description": "Focused on detecting attempts to access, dump, or abuse credentials and authentication material.",
+    "criteria": {
+      "tactic": "credential-access"
+    }
+  },
+  {
+    "id": "command-and-control-detection",
+    "name": "Command & Control Detection",
+    "description": "Focused on remote access tooling, C2 frameworks, and outbound control-channel behavior.",
+    "criteria": {
+      "tactic": "command-and-control"
+    }
+  },
+  {
+    "id": "execution-coverage",
+    "name": "Execution Technique Coverage",
+    "description": "Focused on detecting how code actually gets run - scripting interpreters, living-off-the-land binaries, and command-line abuse.",
+    "criteria": {
+      "tactic": "execution"
+    }
+  }
+]

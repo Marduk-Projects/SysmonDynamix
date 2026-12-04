@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="shell page-prose">
+  <h1>About Sysmon Dynamix</h1>
+  <p><strong>Your detections need the right telemetry.</strong></p>
+  <p>Sysmon Dynamix is a searchable catalog and builder for Windows and Linux Sysmon detection configurations. It organizes detections by MITRE ATT&amp;CK mappings where available and helps security teams review the event collection rules that support detection use cases.</p>
+  <h2>Explore and build</h2>
+  <p>Search and filter the catalog by name, platform, detection tier, ATT&amp;CK mapping, and Sysmon event type. Select detections to build a platform-specific XML configuration, or use Build from Event IDs to create broad collection filters without detection-specific rules. Review generated XML and validate it in your own environment before deployment.</p>
+  <h2>Compatibility</h2>
+  <p>Project configurations use Sysmon configuration schema 4.90. The latest published binaries checked for this release are Sysmon for Windows 15.22 and Sysmon for Linux 1.6.0. Consult the official platform documentation for current releases and compatibility details.</p>
+  <h2>Attribution and licensing</h2>
+  <p>Detection content and third-party material may have separate terms. Review the <a href="{{ base }}/third-party-notices/">third-party notices</a> and each configuration's attribution banner.</p>
+  <p>MITRE ATT&amp;CK&reg; material is subject to <a href="https://attack.mitre.org/resources/terms-of-use/" rel="noopener noreferrer">MITRE's terms of use</a>. Sysmon Dynamix is independent and is not affiliated with or endorsed by MITRE or Microsoft.</p>
+  <p>Contact <a href="mailto:sdx@marduk.io">sdx@marduk.io</a>.</p>
+</div>
+{% endblock %}

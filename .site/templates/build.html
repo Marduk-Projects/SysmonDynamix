@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="shell page-build">
+  <header class="page-header">
+    <h1>Build a config</h1>
+    <p>Choose a scenario to add its configs, or build a broad event collection config from Event IDs.</p>
+  </header>
+
+  <div class="mode-switch" role="group" aria-label="Selection mode">
+    <button type="button" id="mode-scenario" class="mode-switch__option" aria-pressed="true">Build from scenarios</button>
+    <button type="button" id="mode-events" class="mode-switch__option" aria-pressed="false">Build from Event IDs</button>
+  </div>
+
+  <section id="scenario-pane" aria-label="Scenarios">
+    <ul id="scenario-list" class="scenario-list" role="list">
+      <li class="empty-state">Loading scenarios&hellip;</li>
+    </ul>
+  </section>
+
+  <section id="events-pane" class="event-builder" hidden aria-label="Build from Sysmon Event IDs">
+    <p>Choose Event IDs to collect broadly. This builds a Sysmon event collection config from the IDs you select; it does not add the project’s detection configs.</p>
+    <div class="filter-group">
+      <label for="event-os">Operating system</label>
+      <select id="event-os">
+        <option value="windows">Windows</option>
+        <option value="linux">Linux</option>
+      </select>
+    </div>
+    <fieldset class="filter-group">
+      <legend>Event IDs</legend>
+      <label class="checkbox-label event-id-select-all"><input type="checkbox" id="event-id-select-all"> Select all available Event IDs</label>
+      <div id="event-id-list" class="event-id-list"></div>
+    </fieldset>
+    <p id="event-id-count" aria-live="polite">No Event IDs selected.</p>
+    <p id="event-id-note" class="muted"></p>
+    <button type="button" id="event-download" class="button button--primary" disabled>Download Event ID config</button>
+    <p id="event-status" class="selection-panel__status" aria-live="polite"></p>
+  </section>
+
+  <section class="selection-panel" aria-label="Your selection">
+    <h2>Your selection</h2>
+    <p id="selection-count" aria-live="polite"></p>
+    <div id="merge-os-group" class="filter-group" hidden><label for="merge-os">Download rules for</label><select id="merge-os"><option value="windows">Windows</option><option value="linux">Linux</option></select></div>
+    <ul id="selection-list" class="selection-list" role="list">
+      <li class="empty-state">Nothing selected yet.</li>
+    </ul>
+    <div class="selection-panel__actions">
+      <button type="button" id="merge-button" class="button button--primary" disabled>Download merged config</button>
+      <p id="merge-status" class="selection-panel__status" aria-live="polite"></p>
+    </div>
+  </section>
+</div>
+
+<script src="{{ base }}/assets/js/filters.js" defer></script>
+<script src="{{ base }}/assets/js/selection.js" defer></script>
+<script src="{{ base }}/assets/js/merge.js" defer></script>
+<script src="{{ base }}/assets/js/build.js" defer></script>
+{% endblock %}

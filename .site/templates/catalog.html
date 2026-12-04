@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="shell page-catalog">
+  <header class="page-header">
+    <h1>Configuration directory</h1>
+    <p>Browse every detection by operating system. To search, filter, or select configs for a build, <a href="{{ base }}/explore/">open Explore</a>.</p>
+  </header>
+  {% for os, entries in catalog | groupby('os') %}
+  <section><h2>{{ os | capitalize }}</h2>
+    <ul>{% for item in entries | sort(attribute='title') %}
+      <li><a href="{{ base }}{{ item.detail_url }}">{{ item.title }}</a> · {{ item.technique }}</li>
+    {% endfor %}</ul>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-baseurl="{{ base }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>{{ title }} | Sysmon Dynamix</title>
+  <meta name="description" content="{{ description }}">
+  {% if route == '/404.html' %}<meta name="robots" content="noindex">{% else %}
+  <link rel="canonical" href="{{ canonical }}">
+  <meta property="og:type" content="{{ 'article' if entry is defined else 'website' }}">
+  <meta property="og:site_name" content="Sysmon Dynamix">
+  <meta property="og:title" content="{{ title }} | Sysmon Dynamix">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:image" content="{{ origin }}{{ base }}/assets/marduk-logo.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{{ schema | tojson }}</script>
+  {% endif %}
+  <link rel="icon" href="{{ base }}/assets/marduk-logo.png" type="image/png">
+  <script src="{{ base }}/assets/js/theme.js"></script>
+  <link rel="stylesheet" href="{{ base }}/assets/css/main.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include "header.html" %}
+  <main id="main">{% block content %}{% endblock %}</main>
+  {% include "footer.html" %}
+  <script src="{{ base }}/assets/js/nav.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="shell hero">
+  <p class="hero__eyebrow">Sysmon configuration, organized by technique</p>
+  <h1>Build the Sysmon config your environment actually needs.</h1>
+  <p class="hero__lede">
+    {{ config_count }} configurations across
+    {{ technique_count }} MITRE ATT&amp;CK
+    techniques, built from curated detection content. Organized by
+    Tactic and Technique, not by event ID.
+  </p>
+  <div class="hero__actions">
+    <a href="{{ base }}/explore/" class="button button--primary">Explore configs</a>
+    <a href="{{ base }}/build/" class="button button--secondary">Build a config</a>
+  </div>
+</div>
+
+<section class="shell section-how">
+  <h2>How it works</h2>
+  <ol class="how-steps">
+    <li>
+      <span class="how-steps__num">1</span>
+      <h3>Pick a scenario, or filter manually</h3>
+      <p>Start from a curated scenario like Minimal Footprint or Credential Access Hardening, or filter by OS, detection tier, and MITRE tactic yourself.</p>
+    </li>
+    <li>
+      <span class="how-steps__num">2</span>
+      <h3>Review what you're including</h3>
+      <p>Review each config’s detection description, ATT&amp;CK mapping, and Sysmon event types before you add it.</p>
+    </li>
+    <li>
+      <span class="how-steps__num">3</span>
+      <h3>Download one merged config</h3>
+      <p>Everything is merged client-side into a single Sysmon XML file, ready to deploy - nothing is sent to a server.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="shell section-principles">
+  <h2>What makes this different</h2>
+  <div class="principles-grid">
+    <div class="principle">
+      <h3>Organized by technique, not event ID</h3>
+      <p>Every config lives under the MITRE Tactic and Technique it detects, not an EventID-based folder structure that says nothing about the behavior it covers.</p>
+    </div>
+    <div class="principle">
+      <h3>You choose the tradeoff</h3>
+      <p>Choose the project configs that fit your environment, or build a broad event collection config by selecting Event IDs.</p>
+    </div>
+    <div class="principle">
+      <h3>Full fidelity, visible</h3>
+      <p>The catalog includes source detection metadata and ATT&amp;CK mappings so you can review what each rule covers before building.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}

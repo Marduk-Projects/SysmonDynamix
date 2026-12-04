@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="shell page-explore">
+  <header class="page-header">
+    <h1>Explore configurations</h1>
+    <p>Filter the full catalog by what matters for your environment, then add configs to a custom build.</p>
+    <label class="search-label" for="filter-name">Search by config name</label>
+    <input type="search" id="filter-name" placeholder="Enter a config name" autocomplete="off">
+  </header>
+
+  <div class="explore-layout">
+    <aside class="filters" id="filters" aria-label="Filters">
+      <div class="filter-group">
+        <label for="filter-os">Operating system</label>
+        <select id="filter-os">
+          <option value="">Both</option>
+          <option value="windows">Windows</option>
+          <option value="linux">Linux</option>
+        </select>
+      </div>
+
+      <fieldset class="filter-group">
+        <legend>Detection tier</legend>
+        <label class="checkbox-label"><input type="checkbox" name="tier" value="confirmed-technique"> Confirmed Technique</label>
+        <label class="checkbox-label"><input type="checkbox" name="tier" value="behavioral-signal"> Behavioral Signal</label>
+        <label class="checkbox-label"><input type="checkbox" name="tier" value="investigative-coverage"> Investigative Coverage</label>
+      </fieldset>
+
+      <div class="filter-group">
+        <label for="filter-tactic">MITRE tactic</label>
+        <select id="filter-tactic">
+          <option value="">Any tactic</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filter-technique">MITRE technique</label>
+        <select id="filter-technique">
+          <option value="">Any technique</option>
+        </select>
+      </div>
+
+      <fieldset class="filter-group">
+        <legend>Sysmon event type</legend>
+        <div id="event-filters"></div>
+      </fieldset>
+    </aside>
+
+    <section class="results-pane" aria-label="Results">
+      <div class="results-toolbar"><p id="result-count" class="results-pane__count" aria-live="polite"></p>
+        <button id="select-matches" type="button" class="button button--secondary button--small" hidden>Select matches</button>
+        <button id="select-all" type="button" class="button button--secondary button--small" disabled>Select all configs</button></div>
+      <p id="selection-feedback" role="status"></p>
+      <noscript>Use the <a href="{{ base }}/catalog/">configuration directory</a> to browse the catalog.</noscript>
+      <div id="results">
+        <p class="empty-state">Loading configurations&hellip;</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div id="selection-bar" class="selection-bar" hidden>
+  <span id="selection-count"></span>
+  <a href="{{ base }}/build/" class="button button--primary button--small">Go to Build</a>
+  <button type="button" id="clear-selection" class="selection-bar__clear" aria-label="Clear selected configs" title="Clear selection">×</button>
+</div>
+
+<script src="{{ base }}/assets/js/filters.js" defer></script>
+<script src="{{ base }}/assets/js/selection.js" defer></script>
+<script src="{{ base }}/assets/js/explore.js" defer></script>
+{% endblock %}

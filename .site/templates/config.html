@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="shell config-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ base }}/explore/">Explore</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ entry.title }}</span>
+  </nav>
+
+  <header class="config-page__header">
+    <p class="config-page__technique">
+      {% if entry.technique %}
+      <a href="https://attack.mitre.org/techniques/{{ entry.technique | replace('.', '/') }}/" rel="noopener noreferrer">{{ entry.technique }} &middot; {{ entry.technique_name }}</a>
+      {% else %}Unmapped ATT&amp;CK technique{% endif %}
+    </p>
+    <h1>{{ entry.title }}</h1>
+
+    <ul class="config-page__meta" role="list">
+      <li><span class="badge badge--os-{{ entry.os }}">{{ entry.os | capitalize }}</span></li>
+      <li><span class="badge badge--tier-{{ entry.tier }}">{{ entry.tier_label }}</span></li>
+    </ul>
+  </header>
+
+  <section class="config-page__section" aria-labelledby="about-heading">
+    <h2 id="about-heading">About this detection</h2>
+    <div class="config-page__prose">
+      <p>{{ entry.description }}</p>
+    </div>
+  </section>
+
+  <section class="config-page__section" aria-labelledby="coverage-heading">
+    <h2 id="coverage-heading">Sysmon event coverage</h2>
+    <ul class="tag-list" role="list">
+      {% for event_type in entry.event_types %}
+      <li class="tag">{{ event_type }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="config-page__section" aria-labelledby="xml-heading">
+    <div class="config-page__xml-header">
+      <h2 id="xml-heading">Sysmon XML</h2>
+      <div class="config-page__xml-actions">
+        <button class="button button--secondary" type="button" id="copy-xml">Copy XML</button>
+        <a class="button button--secondary" href="{{ base }}{{ entry.xml_url }}" download>Download XML</a>
+      </div>
+    </div>
+    <p class="config-page__copy-status" id="copy-xml-status" aria-live="polite"></p>
+    <pre class="code-block"><code class="xml-view" data-xml-src="{{ base }}{{ entry.xml_url }}">Loading configuration&hellip;</code></pre>
+  </section>
+</article>
+
+<script src="{{ base }}/assets/js/config-detail.js" defer></script>
+{% endblock %}

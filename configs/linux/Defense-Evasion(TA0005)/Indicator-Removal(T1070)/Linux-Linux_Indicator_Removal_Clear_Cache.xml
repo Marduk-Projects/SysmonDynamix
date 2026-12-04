@@ -1,0 +1,45 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Linux Clear Page Cache via drop_caches - dash" groupRelation="and">
+          <Image name="technique_id=T1070,technique_name=Indicator Removal" condition="end with">/dash</Image>
+          <CommandLine name="technique_id=T1070,technique_name=Indicator Removal" condition="contains any">echo 3 &gt;;echo 2 &gt;;echo 1 &gt;</CommandLine>
+          <CommandLine name="technique_id=T1070,technique_name=Indicator Removal" condition="contains">/proc/sys/vm/drop_caches</CommandLine>
+        </Rule>
+        <Rule name="Linux Clear Page Cache via drop_caches - sudo" groupRelation="and">
+          <Image name="technique_id=T1070,technique_name=Indicator Removal" condition="end with">/sudo</Image>
+          <CommandLine name="technique_id=T1070,technique_name=Indicator Removal" condition="contains any">echo 3 &gt;;echo 2 &gt;;echo 1 &gt;</CommandLine>
+          <CommandLine name="technique_id=T1070,technique_name=Indicator Removal" condition="contains">/proc/sys/vm/drop_caches</CommandLine>
+        </Rule>
+        <Rule name="Linux Clear Page Cache via drop_caches - bash" groupRelation="and">
+          <Image name="technique_id=T1070,technique_name=Indicator Removal" condition="end with">/bash</Image>
+          <CommandLine name="technique_id=T1070,technique_name=Indicator Removal" condition="contains any">echo 3 &gt;;echo 2 &gt;;echo 1 &gt;</CommandLine>
+          <CommandLine name="technique_id=T1070,technique_name=Indicator Removal" condition="contains">/proc/sys/vm/drop_caches</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

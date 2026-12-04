@@ -1,0 +1,46 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Access Or Modification Of sshd Config - cat" groupRelation="and">
+          <Image name="technique_id=T1098.004,technique_name=Account Manipulation: SSH Authorized Keys" condition="end with">/cat</Image>
+          <CommandLine name="technique_id=T1098.004,technique_name=Account Manipulation: SSH Authorized Keys" condition="contains">/etc/ssh/sshd_config</CommandLine>
+        </Rule>
+        <Rule name="Access Or Modification Of sshd Config - nano" groupRelation="and">
+          <Image name="technique_id=T1098.004,technique_name=Account Manipulation: SSH Authorized Keys" condition="end with">/nano</Image>
+          <CommandLine name="technique_id=T1098.004,technique_name=Account Manipulation: SSH Authorized Keys" condition="contains">/etc/ssh/sshd_config</CommandLine>
+        </Rule>
+        <Rule name="Access Or Modification Of sshd Config - vim" groupRelation="and">
+          <Image name="technique_id=T1098.004,technique_name=Account Manipulation: SSH Authorized Keys" condition="end with">/vim</Image>
+          <CommandLine name="technique_id=T1098.004,technique_name=Account Manipulation: SSH Authorized Keys" condition="contains">/etc/ssh/sshd_config</CommandLine>
+        </Rule>
+        <Rule name="Access Or Modification Of sshd Config - vi" groupRelation="and">
+          <Image name="technique_id=T1098.004,technique_name=Account Manipulation: SSH Authorized Keys" condition="end with">/vi</Image>
+          <CommandLine name="technique_id=T1098.004,technique_name=Account Manipulation: SSH Authorized Keys" condition="contains">/etc/ssh/sshd_config</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

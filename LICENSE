@@ -1,0 +1,9 @@
+Sysmon Dynamix — licensing scope
+
+This repository contains material from multiple sources. No project-wide
+license grant for Marduk's original work is specified.
+
+Splunk ESCU source material: Apache License, Version 2.0. The full license
+is in licenses/Apache-2.0.txt. MITRE ATT&CK material is subject to MITRE's
+terms of use. See THIRD_PARTY_NOTICES.md and the attribution banner in
+each XML configuration.

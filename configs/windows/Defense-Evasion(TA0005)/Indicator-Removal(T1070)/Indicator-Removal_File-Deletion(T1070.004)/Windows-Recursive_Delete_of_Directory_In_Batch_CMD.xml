@@ -1,0 +1,44 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Recursive Delete of Directory In Batch CMD" groupRelation="and">
+          <Image name="technique_id=T1070.004,technique_name=File Deletion" condition="image">cmd.exe</Image>
+          <CommandLine name="technique_id=T1070.004,technique_name=File Deletion" condition="contains">/c</CommandLine>
+          <CommandLine name="technique_id=T1070.004,technique_name=File Deletion" condition="contains"> rd </CommandLine>
+          <CommandLine name="technique_id=T1070.004,technique_name=File Deletion" condition="contains">/s</CommandLine>
+          <CommandLine name="technique_id=T1070.004,technique_name=File Deletion" condition="contains">/q</CommandLine>
+        </Rule>
+        <Rule name="Recursive Delete of Directory In Batch CMD" groupRelation="and">
+          <OriginalFileName name="technique_id=T1070.004,technique_name=File Deletion" condition="is">Cmd.Exe</OriginalFileName>
+          <CommandLine name="technique_id=T1070.004,technique_name=File Deletion" condition="contains">/c</CommandLine>
+          <CommandLine name="technique_id=T1070.004,technique_name=File Deletion" condition="contains"> rd </CommandLine>
+          <CommandLine name="technique_id=T1070.004,technique_name=File Deletion" condition="contains">/s</CommandLine>
+          <CommandLine name="technique_id=T1070.004,technique_name=File Deletion" condition="contains">/q</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

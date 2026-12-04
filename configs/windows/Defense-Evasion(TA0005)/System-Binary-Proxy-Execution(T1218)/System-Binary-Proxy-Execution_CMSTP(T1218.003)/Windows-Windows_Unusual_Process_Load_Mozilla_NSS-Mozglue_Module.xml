@@ -1,0 +1,56 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ImageLoad onmatch="include">
+        <Rule name="Windows Unusual Process Load Mozilla NSS-Mozglue Module" groupRelation="and">
+          <ImageLoaded name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="end with">\mozglue.dll</ImageLoaded>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\firefox.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\thunderbird.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\palemoon.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\waterfox.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\cyberfox.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\slack.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\vmware-view.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\Dropbox.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\googleearth.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\Code42Service.exe</Image>
+        </Rule>
+        <Rule name="Windows Unusual Process Load Mozilla NSS-Mozglue Module" groupRelation="and">
+          <ImageLoaded name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="end with">\nss3.dll</ImageLoaded>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\firefox.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\thunderbird.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\palemoon.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\waterfox.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\cyberfox.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\slack.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\vmware-view.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\Dropbox.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\googleearth.exe</Image>
+          <Image name="technique_id=T1218.003,technique_name=System Binary Proxy Execution: CMSTP" condition="not end with">\Code42Service.exe</Image>
+        </Rule>
+      </ImageLoad>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

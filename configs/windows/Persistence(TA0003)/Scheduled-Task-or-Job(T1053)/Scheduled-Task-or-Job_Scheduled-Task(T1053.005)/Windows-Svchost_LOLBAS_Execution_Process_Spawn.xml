@@ -1,0 +1,547 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">At.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">At.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Atbroker.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">Atbroker.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Bash.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">bash.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Bitsadmin.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">bitsadmin.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Certoc.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Cmstp.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">CMSTP.EXE</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Diskshadow.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">diskshadow.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Dnscmd.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">dnscmd.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Extexport.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Forfiles.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">forfiles.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Ftp.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">ftp.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Gpscript.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">gpscript.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Hh.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">HH.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Ie4uinit.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">ie4uinit.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Ieexec.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Infdefaultinstall.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">InfDefaultInstall.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Installutil.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">InstallUtil.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Mavinject.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">MAVINJECT.EXE</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Microsoft.Workflow.Compiler.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">Microsoft.Workflow.Compiler.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Msbuild.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">MSBuild.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Msconfig.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">msconfig.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Msdt.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">msdt.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Msiexec.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">msiexec.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Netsh.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">netsh.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Odbcconf.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">odbcconf.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">OfflineScannerShell.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Pcalua.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">pcalua.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Pcwrun.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Pnputil.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">pnputil.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">PresentationHost.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">PresentationHost.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Rasautou.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">RASAUTOU.EXE</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Regasm.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">RegAsm.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Register-cimprovider.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Regsvcs.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">RegSvcs.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Regsvr32.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">REGSVR32.EXE</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Runonce.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">RUNONCE.EXE</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Runscripthelper.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Schtasks.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">schtasks.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Scriptrunner.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">ScriptRunner.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">SettingSyncHost.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">SettingSyncHost.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Stordiag.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Syncappvpublishingserver.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Ttdinject.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">TTDInject.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Mshta.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">mshta.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Tttracer.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">TTTracer.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Verclsid.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">verclsid.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Wab.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">WAB.EXE</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Wmic.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">wmic.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">WorkFolders.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">WorkFolders.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Wuauclt.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">wuauclt.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">Xwizard.exe</Image>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+        <Rule name="Svchost LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">xwizard.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="excludes any">-k GPSvcGroup;-k netsvcs;-k DcomLaunch</ParentCommandLine>
+        </Rule>
+
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

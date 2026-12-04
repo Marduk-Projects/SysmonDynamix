@@ -1,0 +1,49 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Python Network Traffic During Package Build" groupRelation="and">
+          <Image name="technique_id=T1195.002,technique_name=Compromise Software Supply Chain" condition="end with">python.exe</Image>
+          <CommandLine name="technique_id=T1195.002,technique_name=Compromise Software Supply Chain" condition="contains">build_wheel</CommandLine>
+        </Rule>
+        <Rule name="Python Network Traffic During Package Build" groupRelation="and">
+          <OriginalFileName name="technique_id=T1195.002,technique_name=Compromise Software Supply Chain" condition="is">python.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1195.002,technique_name=Compromise Software Supply Chain" condition="contains">build_wheel</CommandLine>
+        </Rule>
+        <Rule name="Python Network Traffic During Package Build" groupRelation="and">
+          <CommandLine name="technique_id=T1195.002,technique_name=Compromise Software Supply Chain" condition="contains all">_in_process.py;build_wheel</CommandLine>
+        </Rule>
+      </ProcessCreate>
+      <NetworkConnect onmatch="include">
+        <Rule name="Python Network Traffic During Package Build" groupRelation="and">
+          <Image name="technique_id=T1195.002,technique_name=Compromise Software Supply Chain" condition="end with">python.exe</Image>
+        </Rule>
+        <Rule name="Python Network Traffic During Package Build" groupRelation="and">
+          <OriginalFileName name="technique_id=T1195.002,technique_name=Compromise Software Supply Chain" condition="is">python.exe</OriginalFileName>
+        </Rule>
+      </NetworkConnect>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

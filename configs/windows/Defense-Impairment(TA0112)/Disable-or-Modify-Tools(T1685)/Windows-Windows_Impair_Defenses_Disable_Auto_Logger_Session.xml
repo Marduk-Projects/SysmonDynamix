@@ -1,0 +1,40 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <RegistryEvent onmatch="include">
+        <Rule name="Windows Impair Defenses Disable Auto Logger Session" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\WMI\Autologger\</TargetObject>
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="end with">\Start</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="is">DWORD (0x00000000)</Details>
+        </Rule>
+        <Rule name="Windows Impair Defenses Disable Auto Logger Session" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\WMI\Autologger\</TargetObject>
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="end with">\Enabled</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="is">DWORD (0x00000000)</Details>
+        </Rule>
+      </RegistryEvent>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

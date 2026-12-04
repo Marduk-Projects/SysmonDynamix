@@ -1,0 +1,45 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Shai-Hulud 2 Exfiltration Artifact Files" groupRelation="and">
+          <TargetFilename name="technique_id=T1074.001,technique_name=Local Data Staging" condition="end with">cloud.json</TargetFilename>
+        </Rule>
+        <Rule name="Shai-Hulud 2 Exfiltration Artifact Files" groupRelation="and">
+          <TargetFilename name="technique_id=T1074.001,technique_name=Local Data Staging" condition="end with">contents.json</TargetFilename>
+        </Rule>
+        <Rule name="Shai-Hulud 2 Exfiltration Artifact Files" groupRelation="and">
+          <TargetFilename name="technique_id=T1074.001,technique_name=Local Data Staging" condition="end with">environment.json</TargetFilename>
+        </Rule>
+        <Rule name="Shai-Hulud 2 Exfiltration Artifact Files" groupRelation="and">
+          <TargetFilename name="technique_id=T1074.001,technique_name=Local Data Staging" condition="end with">truffleSecrets.json</TargetFilename>
+        </Rule>
+        <Rule name="Shai-Hulud 2 Exfiltration Artifact Files" groupRelation="and">
+          <TargetFilename name="technique_id=T1074.001,technique_name=Local Data Staging" condition="end with">actionsSecrets.json</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

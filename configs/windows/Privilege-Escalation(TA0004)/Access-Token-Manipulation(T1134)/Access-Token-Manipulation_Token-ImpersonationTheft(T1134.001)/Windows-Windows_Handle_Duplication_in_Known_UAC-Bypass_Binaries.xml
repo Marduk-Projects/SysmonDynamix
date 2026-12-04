@@ -1,0 +1,110 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessAccess onmatch="include">
+        <Rule name="Windows Handle Duplication in Known UAC-Bypass Binaries" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">\colorcpl.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\System32\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\SysWOW64\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains">0x40</GrantedAccess>
+        </Rule>
+        <Rule name="Windows Handle Duplication in Known UAC-Bypass Binaries" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">\ComputerDefaults.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\System32\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\SysWOW64\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains">0x40</GrantedAccess>
+        </Rule>
+        <Rule name="Windows Handle Duplication in Known UAC-Bypass Binaries" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">\esentutl.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\System32\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\SysWOW64\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains">0x40</GrantedAccess>
+        </Rule>
+        <Rule name="Windows Handle Duplication in Known UAC-Bypass Binaries" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">\eventvwr.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\System32\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\SysWOW64\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains">0x40</GrantedAccess>
+        </Rule>
+        <Rule name="Windows Handle Duplication in Known UAC-Bypass Binaries" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">\fodhelper.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\System32\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\SysWOW64\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains">0x40</GrantedAccess>
+        </Rule>
+        <Rule name="Windows Handle Duplication in Known UAC-Bypass Binaries" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">\mmc.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\System32\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\SysWOW64\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains">0x40</GrantedAccess>
+        </Rule>
+        <Rule name="Windows Handle Duplication in Known UAC-Bypass Binaries" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">\sdclt.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\System32\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\SysWOW64\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains">0x40</GrantedAccess>
+        </Rule>
+        <Rule name="Windows Handle Duplication in Known UAC-Bypass Binaries" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">\slui.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\System32\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\SysWOW64\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains">0x40</GrantedAccess>
+        </Rule>
+        <Rule name="Windows Handle Duplication in Known UAC-Bypass Binaries" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">\wsreset.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\System32\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\SysWOW64\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains">0x40</GrantedAccess>
+        </Rule>
+        <Rule name="Windows Handle Duplication in Known UAC-Bypass Binaries" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">\PkgMgr.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\System32\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\SysWOW64\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains">0x40</GrantedAccess>
+        </Rule>
+      </ProcessAccess>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

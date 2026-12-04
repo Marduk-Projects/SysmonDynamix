@@ -1,0 +1,158 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <NetworkConnect onmatch="include">
+
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">bitsadmin.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">BITSAdmin.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">certutil.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">CertUtil.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">cmstp.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">CMSTP.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">cscript.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">cscript.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">ftp.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">ftp.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">hh.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">HH.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">ie4uinit.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">ie4uinit.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">ieexec.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">ieexec.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">msbuild.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">MSBuild.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">msdt.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">msdt.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">mshta.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">mshta.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">msiexec.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">msiexec.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">presentationhost.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">PresentationHost.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">settingsynchost.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">SettingSyncHost.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">syncappvpublishingserver.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">SyncAppvPublishingServer.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">workfolders.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">WorkFolders.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">wscript.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">wscript.exe</OriginalFileName>
+        </Rule>
+
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="end with">wuauclt.exe</Image>
+        </Rule>
+        <Rule name="LOLBAS Network Connection On Uncommon Port" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">wuauclt.exe</OriginalFileName>
+        </Rule>
+
+      </NetworkConnect>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

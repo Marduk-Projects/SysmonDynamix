@@ -1,0 +1,62 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows MOF Event Triggered Execution via WMI" groupRelation="and">
+          <Image name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="image">mofcomp.exe</Image>
+          <ParentImage name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="image">cmd.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows MOF Event Triggered Execution via WMI" groupRelation="and">
+          <Image name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="image">mofcomp.exe</Image>
+          <ParentImage name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="image">powershell.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows MOF Event Triggered Execution via WMI" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="is">mofcomp.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="image">cmd.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows MOF Event Triggered Execution via WMI" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="is">mofcomp.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="image">powershell.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows MOF Event Triggered Execution via WMI" groupRelation="and">
+          <Image name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="image">mofcomp.exe</Image>
+          <CommandLine name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="contains">\AppData\Local\</CommandLine>
+        </Rule>
+        <Rule name="Windows MOF Event Triggered Execution via WMI" groupRelation="and">
+          <Image name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="image">mofcomp.exe</Image>
+          <CommandLine name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="contains">\Users\Public\</CommandLine>
+        </Rule>
+        <Rule name="Windows MOF Event Triggered Execution via WMI" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="is">mofcomp.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="contains">\AppData\Local\</CommandLine>
+        </Rule>
+        <Rule name="Windows MOF Event Triggered Execution via WMI" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="is">mofcomp.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1546.003,technique_name=Windows Management Instrumentation Event Subscription" condition="contains">\Users\Public\</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

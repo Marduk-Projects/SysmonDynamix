@@ -1,0 +1,734 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <CreateRemoteThread onmatch="include">
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Sputnik.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\ChromePlus.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\QIP Surf.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\BlackHawk.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\7Star.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Sleipnir5.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Citrio.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Chrome SxS.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Chrome.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Coowon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\CocCocBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Uran.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\QQBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Orbitum.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Slimjet.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Iridium.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Vivaldi.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Chromium.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\GhostBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\CentBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Xvast.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Chedot.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SuperBird.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\360Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\360Chrome.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\dragon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\brave.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\torch.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\UCBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\BliskBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Epic Privacy Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\nichrome.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\AmigoBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\KometaBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\XpomBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\msedge.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\LiebaoBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\AvastBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Kinza.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\seamonkey.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\icedragon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\cyberfox.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SlimBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\palemoon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\opera.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\yandex.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\atom.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Chromodo.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\360chrome.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\360se.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Maxthon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\k-meleon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SLBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Go!.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Secure Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Elements Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Mustang.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Suhba.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\TorBro.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\RockMelt.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Bromium.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Twinkstar.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\iTop Private Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\CCleaner Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\AcWebBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\CoolNovo.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\spark.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\iron.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Titan Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\AVG Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\UR Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Flock.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\CryptoTab Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Sidekick.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SwingBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SalamWeb.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\NetboxBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\GarenaPlus.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\InsomniacBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Viasat Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\whale.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\falkon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SogouExplorer.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\firefox.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\waterfox.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\thunderbird.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\basilisk.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\rundll32.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\BitTubeBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Sputnik.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\ChromePlus.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\QIP Surf.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\BlackHawk.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\7Star.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Sleipnir5.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Citrio.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Chrome SxS.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Chrome.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Coowon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\CocCocBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Uran.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\QQBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Orbitum.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Slimjet.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Iridium.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Vivaldi.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Chromium.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\GhostBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\CentBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Xvast.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Chedot.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SuperBird.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\360Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\360Chrome.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\dragon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\brave.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\torch.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\UCBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\BliskBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Epic Privacy Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\nichrome.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\AmigoBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\KometaBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\XpomBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\msedge.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\LiebaoBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\AvastBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Kinza.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\seamonkey.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\icedragon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\cyberfox.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SlimBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\palemoon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\opera.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\yandex.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\atom.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Chromodo.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\360chrome.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\360se.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Maxthon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\k-meleon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SLBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Go!.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Secure Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Elements Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Mustang.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Suhba.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\TorBro.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\RockMelt.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Bromium.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Twinkstar.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\iTop Private Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\CCleaner Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\AcWebBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\CoolNovo.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\spark.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\iron.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Titan Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\AVG Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\UR Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Flock.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\CryptoTab Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Sidekick.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SwingBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SalamWeb.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\NetboxBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\GarenaPlus.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\InsomniacBrowser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\Viasat Browser.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\whale.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\falkon.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\SogouExplorer.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\firefox.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\waterfox.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\thunderbird.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\basilisk.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Uncommon Remote Thread Creation In Browser Process" groupRelation="and">
+          <SourceImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\wermgr.exe</SourceImage>
+          <TargetImage name="technique_id=T1055.001,technique_name=Process Injection: Dynamic-link Library Injection" condition="end with">\BitTubeBrowser.exe</TargetImage>
+        </Rule>
+      </CreateRemoteThread>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

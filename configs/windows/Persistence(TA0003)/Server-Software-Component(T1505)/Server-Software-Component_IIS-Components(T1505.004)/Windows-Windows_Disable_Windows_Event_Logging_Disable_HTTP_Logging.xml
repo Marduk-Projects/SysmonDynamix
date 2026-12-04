@@ -1,0 +1,54 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Disable Windows Event Logging Disable HTTP Logging" groupRelation="and">
+          <Image name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="image">appcmd.exe</Image>
+          <ParentImage name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="is not">msiexec.exe</ParentImage>
+          <ParentImage name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="is not">iissetup.exe</ParentImage>
+          <CommandLine name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="contains">httplogging</CommandLine>
+        </Rule>
+        <Rule name="Windows Disable Windows Event Logging Disable HTTP Logging" groupRelation="and">
+          <Image name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="image">appcmd.exe</Image>
+          <ParentImage name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="is not">msiexec.exe</ParentImage>
+          <ParentImage name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="is not">iissetup.exe</ParentImage>
+          <CommandLine name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="contains">dontlog:true</CommandLine>
+        </Rule>
+        <Rule name="Windows Disable Windows Event Logging Disable HTTP Logging" groupRelation="and">
+          <OriginalFileName name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="is">appcmd.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="is not">msiexec.exe</ParentImage>
+          <ParentImage name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="is not">iissetup.exe</ParentImage>
+          <CommandLine name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="contains">httplogging</CommandLine>
+        </Rule>
+        <Rule name="Windows Disable Windows Event Logging Disable HTTP Logging" groupRelation="and">
+          <OriginalFileName name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="is">appcmd.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="is not">msiexec.exe</ParentImage>
+          <ParentImage name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="is not">iissetup.exe</ParentImage>
+          <CommandLine name="technique_id=T1505.004,technique_name=Server Software Component: IIS Components" condition="contains">dontlog:true</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

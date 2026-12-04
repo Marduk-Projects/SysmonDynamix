@@ -1,0 +1,33 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Common Ransomware Extensions" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes any">.7z;.aac;.appx;.appxbundle;.asc;.asm;.avi;.bak;.bat;.bin;.bmp;.bz2;.cab;.cer;.cfg;.cmd;.com;.conf;.cpp;.crt;.cs;.csh;.css;.csv;.cxx;.dat;.deb;.der;.diff;.dll;.doc;.docm;.docx;.dot;.dotm;.dotx;.drv;.eml;.eps;.exe;.flac;.gif;.go;.gz;.h;.hpp;.htm;.html;.ico;.ics;.ini;.iso;.jar;.java;.jpeg;.jpg;.js;.json;.key;.ksh;.ldf;.lib;.log;.lnk;.m4a;.m4v;.md;.mdb;.mdf;.mht;.mhtml;.mkv;.mov;.mp3;.mp4;.mpeg;.mpg;.msi;.msix;.msixbundle;.msg;.odp;.ods;.odt;.one;.ost;.otf;.pdf;.pem;.pfx;.php;.pif;.pl;.png;.pot;.potm;.potx;.ppam;.pps;.ppsm;.ppsx;.ppt;.pptm;.pptx;.ps1;.ps1xml;.psd1;.psm1;.pst;.pub;.py;.pyc;.rar;.reg;.rpm;.rss;.rtf;.scr;.sh;.sql;.svg;.swift;.sys;.tar;.tgz;.tif;.tiff;.toml;.ttf;.txt;.url;.vb;.vbe;.vbs;.vcxproj;.vhd;.vhdx;.wav;.webm;.webp;.wim;.wsf;.xlam;.xls;.xlsb;.xlsm;.xlsx;.xlt;.xltm;.xltx;.xml;.xps;.yaml;.yml</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

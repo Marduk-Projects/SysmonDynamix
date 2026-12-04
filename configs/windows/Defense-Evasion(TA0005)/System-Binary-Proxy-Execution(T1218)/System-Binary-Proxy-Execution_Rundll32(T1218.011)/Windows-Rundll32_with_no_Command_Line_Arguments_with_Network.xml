@@ -1,0 +1,48 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Rundll32 with no Command Line Arguments with Network" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains any">rundll32.exe";rundll32"</CommandLine>
+        </Rule>
+        <Rule name="Rundll32 with no Command Line Arguments with Network" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains any">rundll32.exe";rundll32"</CommandLine>
+        </Rule>
+      </ProcessCreate>
+      <NetworkConnect onmatch="include">
+        <Rule name="Rundll32 with no Command Line Arguments with Network" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <DestinationPort name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is not">0</DestinationPort>
+        </Rule>
+        <Rule name="Rundll32 with no Command Line Arguments with Network" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <DestinationPort name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is not">0</DestinationPort>
+        </Rule>
+      </NetworkConnect>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

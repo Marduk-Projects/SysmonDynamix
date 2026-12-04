@@ -1,0 +1,66 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Rubeus Command Line Parameters - ptt ticket" groupRelation="and">
+          <CommandLine name="technique_id=T1550.003,technique_name=Use Alternate Authentication Material: Pass the Ticket" condition="contains all">ptt;/ticket</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - monitor interval" groupRelation="and">
+          <CommandLine name="technique_id=T1550.003,technique_name=Use Alternate Authentication Material: Pass the Ticket" condition="contains all">monitor;/interval</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - asktgt user" groupRelation="and">
+          <CommandLine name="technique_id=T1558.003,technique_name=Steal or Forge Kerberos Tickets: Kerberoasting" condition="contains all">asktgt;/user:</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - asktgs service" groupRelation="and">
+          <CommandLine name="technique_id=T1558.003,technique_name=Steal or Forge Kerberos Tickets: Kerberoasting" condition="contains all">asktgs;/service:</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - golden user" groupRelation="and">
+          <CommandLine name="technique_id=T1558.003,technique_name=Steal or Forge Kerberos Tickets: Kerberoasting" condition="contains all">golden;/user:</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - silver service" groupRelation="and">
+          <CommandLine name="technique_id=T1558.003,technique_name=Steal or Forge Kerberos Tickets: Kerberoasting" condition="contains all">silver;/service:</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - kerberoast" groupRelation="and">
+          <CommandLine name="technique_id=T1558.003,technique_name=Steal or Forge Kerberos Tickets: Kerberoasting" condition="contains">kerberoast</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - asreproast" groupRelation="and">
+          <CommandLine name="technique_id=T1558.004,technique_name=Steal or Forge Kerberos Tickets: AS-REP Roasting" condition="contains">asreproast</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - renew ticket" groupRelation="and">
+          <CommandLine name="technique_id=T1550.003,technique_name=Use Alternate Authentication Material: Pass the Ticket" condition="contains all">renew;/ticket:</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - brute password" groupRelation="and">
+          <CommandLine name="technique_id=T1558.003,technique_name=Steal or Forge Kerberos Tickets: Kerberoasting" condition="contains all">brute;/password:</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - brute passwords" groupRelation="and">
+          <CommandLine name="technique_id=T1558.003,technique_name=Steal or Forge Kerberos Tickets: Kerberoasting" condition="contains all">brute;/passwords:</CommandLine>
+        </Rule>
+        <Rule name="Rubeus Command Line Parameters - harvest" groupRelation="and">
+          <CommandLine name="technique_id=T1550.003,technique_name=Use Alternate Authentication Material: Pass the Ticket" condition="contains">harvest</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

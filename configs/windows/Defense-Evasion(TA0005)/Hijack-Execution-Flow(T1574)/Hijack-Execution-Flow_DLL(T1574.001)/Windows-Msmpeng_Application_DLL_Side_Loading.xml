@@ -1,0 +1,40 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Msmpeng Application DLL Side Loading" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="is">msmpeng.exe</TargetFilename>
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="excludes">Program Files\windows defender\</TargetFilename>
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="excludes">WinSxS\</TargetFilename>
+        </Rule>
+        <Rule name="Msmpeng Application DLL Side Loading" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="is">mpsvc.dll</TargetFilename>
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="excludes">Program Files\windows defender\</TargetFilename>
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="excludes">WinSxS\</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

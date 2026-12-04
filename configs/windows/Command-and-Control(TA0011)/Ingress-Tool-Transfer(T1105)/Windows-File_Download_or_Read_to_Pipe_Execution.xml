@@ -1,0 +1,341 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">csh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">dash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">fish</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ksh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">rbash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">tcsh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">zsh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|sh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains"> sh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">IEX</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">Invoke-Expression</CommandLine>
+        </Rule>
+
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">csh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">dash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">fish</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ksh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">rbash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">tcsh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">zsh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|sh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains"> sh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">IEX</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString(</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">Invoke-Expression</CommandLine>
+        </Rule>
+
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">csh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">dash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">fish</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ksh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">rbash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">tcsh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">zsh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|sh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains"> sh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">IEX</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ASCII.GetString</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">Invoke-Expression</CommandLine>
+        </Rule>
+
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">csh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">dash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">fish</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ksh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">rbash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">tcsh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">zsh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|sh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains"> sh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">IEX</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bitsadmin</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">Invoke-Expression</CommandLine>
+        </Rule>
+
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">csh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">dash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">fish</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">ksh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">rbash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">tcsh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">zsh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|sh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains"> sh</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">IEX</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">certutil</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">Invoke-Expression</CommandLine>
+        </Rule>
+
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">curl</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bash</CommandLine>
+        </Rule>
+        <Rule name="File Download or Read to Pipe Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">curl</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">|</CommandLine>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bash</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

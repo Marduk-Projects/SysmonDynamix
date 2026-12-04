@@ -1,0 +1,54 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <RegistryEvent onmatch="include">
+        <Rule name="Disable Windows SmartScreen Protection" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hide Artifacts" condition="end with">\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\SmartScreenEnabled</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hide Artifacts" condition="is">Off</Details>
+        </Rule>
+        <Rule name="Disable Windows SmartScreen Protection" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hide Artifacts" condition="end with">\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\SmartScreenEnabled</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hide Artifacts" condition="is">0</Details>
+        </Rule>
+        <Rule name="Disable Windows SmartScreen Protection" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hide Artifacts" condition="end with">\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\SmartScreenEnabled</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hide Artifacts" condition="is">0x00000000</Details>
+        </Rule>
+        <Rule name="Disable Windows SmartScreen Protection" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hide Artifacts" condition="end with">\Microsoft\Windows\System\EnableSmartScreen</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hide Artifacts" condition="is">Off</Details>
+        </Rule>
+        <Rule name="Disable Windows SmartScreen Protection" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hide Artifacts" condition="end with">\Microsoft\Windows\System\EnableSmartScreen</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hide Artifacts" condition="is">0</Details>
+        </Rule>
+        <Rule name="Disable Windows SmartScreen Protection" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hide Artifacts" condition="end with">\Microsoft\Windows\System\EnableSmartScreen</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hide Artifacts" condition="is">0x00000000</Details>
+        </Rule>
+      </RegistryEvent>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

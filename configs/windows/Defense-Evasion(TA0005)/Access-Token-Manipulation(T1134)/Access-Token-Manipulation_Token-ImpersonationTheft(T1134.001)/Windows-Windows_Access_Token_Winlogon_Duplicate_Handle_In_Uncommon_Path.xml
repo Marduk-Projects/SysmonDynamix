@@ -1,0 +1,38 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessAccess onmatch="include">
+        <Rule name="Windows Access Token Winlogon Duplicate Handle In Uncommon Path" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">:\Windows\System32\winlogon.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">%SystemRoot%\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files (x86)\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Program Files\</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="not begin with">C:\Windows\</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="contains any">0x1040;0x1060;0x1240;0x1260;0x1440;0x1460;0x1640;0x1660;0x1840;0x1860;0x1a40;0x1a60;0x1c40;0x1c60;0x1e40;0x1e60;0x3040;0x3060;0x3240;0x3260;0x3440;0x3460;0x3640;0x3660;0x3840;0x3860;0x3a40;0x3a60;0x3c40;0x3c60;0x3e40;0x3e60;0x5040;0x5060;0x5240;0x5260;0x5440;0x5460;0x5640;0x5660;0x5840;0x5860;0x5a40;0x5a60;0x5c40;0x5c60;0x5e40;0x5e60;0x7040;0x7060;0x7240;0x7260;0x7440;0x7460;0x7640;0x7660;0x7840;0x7860;0x7a40;0x7a60;0x7c40;0x7c60;0x7e40;0x7e60;0x101040;0x101060;0x141040;0x141060;0x1f1040;0x1f1060;0x1f1fff</GrantedAccess>
+        </Rule>
+      </ProcessAccess>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

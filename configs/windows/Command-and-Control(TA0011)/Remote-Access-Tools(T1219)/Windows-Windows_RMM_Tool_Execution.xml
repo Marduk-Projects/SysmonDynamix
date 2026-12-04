@@ -1,0 +1,136 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Windows RMM Tool Execution" groupRelation="or">
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">AmidaWare</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Ammyy LLC</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">AnyDesk Software</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">ATERA Networks</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">bomgar</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">FleetDeck</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">GoTo, Inc</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">IDrive Inc</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">LogMeIn, Inc</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">MMSOFT Design</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">N-able</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">NetSupport Ltd</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">NinjaRMM</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Remote Utilities</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">SimpleHelp</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Servably</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">ScreenConnect</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Splashtop</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">TeamViewer Germany</Company>
+          <Company name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">ZOHO Corporation</Company>
+        </Rule>
+
+        <Rule name="Windows RMM Tool Execution" groupRelation="or">
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Advanced Monitoring Agent</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">AnyDesk</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Ammyy Admin</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">AteraAgent</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">BeyondTrust Remote Support</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">FleetDeck</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">GoToAssist</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">GoToMyPC</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Kaseya Live Connect</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">N-able</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">NetSupport Client Application</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">NinjaRMM</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Pulseway</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">RemotePC</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Remote Utilities</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">ScreenConnect</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">SimpleHelp Remote</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Splashtop</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Tactical RMM Agentz</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Take Control Agent</Description>
+          <Description name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Zoho Assist</Description>
+        </Rule>
+
+        <Rule name="Windows RMM Tool Execution" groupRelation="or">
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Advanced Monitoring Agent</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">AnyDesk</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Ammyy Admin</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">AteraAgent</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">BeyondTrust Remote Support</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">FleetDeck</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">GoToAssist</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">GoToMyPC</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Kaseya Live Connect</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">NetSupport Remote Control</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">NetSupport Manager</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">NinjaRMM</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Pulseway</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Remote Access</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Remote Support</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Remote Utilities</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">RemotePC</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Syncro</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">ScreenConnect</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Splashtop</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Tactical RMM Agent</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Take Control Agent</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">TeamViewer</Product>
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Zoho Assist</Product>
+        </Rule>
+
+        <Rule name="Windows RMM Tool Execution" groupRelation="or">
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">AgentPackage</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">AnyDesk.exe</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">AteraAgent.exe</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">BASupSrvc</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">fleetdeck</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">level.exe</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">MeshAgent</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">MspPlatform\PME\Installers</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">NableCommand</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">N-able Technologies</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">NinjaRMM</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">nxexec.exe</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">nxserv</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">nxplayer</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">PCMonitor</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">Pulseway</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">remcmdstub.exe</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">rustdesk.exe</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">ScreenConnect</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">Splashtop</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">SRAgent.exe</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">tacticalrmm.exe</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">TakeControlTechConsole</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">tailscale</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">TeamViewer</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">ZA_Connect</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">ZMAgent</Image>
+          <Image name="technique_id=T1219,technique_name=Remote Access Software" condition="contains">ZohoMeeting</Image>
+        </Rule>
+
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

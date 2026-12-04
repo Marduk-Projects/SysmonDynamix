@@ -1,0 +1,69 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\axeonoffhelper.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\cdpsgshims.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\oci.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\offdmpsvc.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\shellchromeapi.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\TSMSISrv.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\TSVIPSrv.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\wbem\wbemcomn.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\WLBSCTRL.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\wow64log.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\Windows\System32\WptsExtensions.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\phoneinfo.dll</TargetFilename>
+        </Rule>
+        <Rule name="Windows Phantom DLL Created on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1574.001,technique_name=DLL Search Order Hijacking" condition="end with">\SprintCSP.dll</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

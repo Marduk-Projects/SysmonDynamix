@@ -1,0 +1,46 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows System Script Proxy Execution Syncappvpublishingserver" groupRelation="and">
+          <Image name="technique_id=T1216,technique_name=System Script Proxy Execution" condition="image">wscript.exe</Image>
+          <CommandLine name="technique_id=T1216,technique_name=System Script Proxy Execution" condition="contains">syncappvpublishingserver.vbs</CommandLine>
+        </Rule>
+        <Rule name="Windows System Script Proxy Execution Syncappvpublishingserver" groupRelation="and">
+          <OriginalFileName name="technique_id=T1216,technique_name=System Script Proxy Execution" condition="is">wscript.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1216,technique_name=System Script Proxy Execution" condition="contains">syncappvpublishingserver.vbs</CommandLine>
+        </Rule>
+        <Rule name="Windows System Script Proxy Execution Syncappvpublishingserver" groupRelation="and">
+          <Image name="technique_id=T1216,technique_name=System Script Proxy Execution" condition="image">cscript.exe</Image>
+          <CommandLine name="technique_id=T1216,technique_name=System Script Proxy Execution" condition="contains">syncappvpublishingserver.vbs</CommandLine>
+        </Rule>
+        <Rule name="Windows System Script Proxy Execution Syncappvpublishingserver" groupRelation="and">
+          <OriginalFileName name="technique_id=T1216,technique_name=System Script Proxy Execution" condition="is">cscript.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1216,technique_name=System Script Proxy Execution" condition="contains">syncappvpublishingserver.vbs</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

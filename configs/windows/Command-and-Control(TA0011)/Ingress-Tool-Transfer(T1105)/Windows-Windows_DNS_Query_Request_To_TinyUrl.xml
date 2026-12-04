@@ -1,0 +1,54 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <DnsQuery onmatch="include">
+        <Rule name="Windows DNS Query Request To TinyUrl" groupRelation="and">
+          <QueryName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">tinyurl.com</QueryName>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">\\AppData\\</Image>
+        </Rule>
+        <Rule name="Windows DNS Query Request To TinyUrl" groupRelation="and">
+          <QueryName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">tinyurl.com</QueryName>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">\\Perflogs\\</Image>
+        </Rule>
+        <Rule name="Windows DNS Query Request To TinyUrl" groupRelation="and">
+          <QueryName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">tinyurl.com</QueryName>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">\\ProgramData\\</Image>
+        </Rule>
+        <Rule name="Windows DNS Query Request To TinyUrl" groupRelation="and">
+          <QueryName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">tinyurl.com</QueryName>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">\\Temp\\</Image>
+        </Rule>
+        <Rule name="Windows DNS Query Request To TinyUrl" groupRelation="and">
+          <QueryName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">tinyurl.com</QueryName>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">\\Users\\Public\\</Image>
+        </Rule>
+        <Rule name="Windows DNS Query Request To TinyUrl" groupRelation="and">
+          <QueryName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">tinyurl.com</QueryName>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">\\Windows\\Tasks\\</Image>
+        </Rule>
+      </DnsQuery>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

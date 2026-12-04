@@ -1,0 +1,54 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <PipeEvent onmatch="include">
+        <Rule name="Windows Application Layer Protocol RMS Radmin Tool Namedpipe" groupRelation="and">
+          <EventType name="technique_id=T1071,technique_name=Application Layer Protocol" condition="is">CreatePipe</EventType>
+          <PipeName name="technique_id=T1071,technique_name=Application Layer Protocol" condition="is">\RManFUSServerNotify32</PipeName>
+        </Rule>
+        <Rule name="Windows Application Layer Protocol RMS Radmin Tool Namedpipe" groupRelation="and">
+          <EventType name="technique_id=T1071,technique_name=Application Layer Protocol" condition="is">CreatePipe</EventType>
+          <PipeName name="technique_id=T1071,technique_name=Application Layer Protocol" condition="is">\RManFUSCallbackNotify32</PipeName>
+        </Rule>
+        <Rule name="Windows Application Layer Protocol RMS Radmin Tool Namedpipe" groupRelation="and">
+          <EventType name="technique_id=T1071,technique_name=Application Layer Protocol" condition="is">CreatePipe</EventType>
+          <PipeName name="technique_id=T1071,technique_name=Application Layer Protocol" condition="begin with">\RMSPrint</PipeName>
+        </Rule>
+        <Rule name="Windows Application Layer Protocol RMS Radmin Tool Namedpipe" groupRelation="and">
+          <EventType name="technique_id=T1071,technique_name=Application Layer Protocol" condition="is">ConnectPipe</EventType>
+          <PipeName name="technique_id=T1071,technique_name=Application Layer Protocol" condition="is">\RManFUSServerNotify32</PipeName>
+        </Rule>
+        <Rule name="Windows Application Layer Protocol RMS Radmin Tool Namedpipe" groupRelation="and">
+          <EventType name="technique_id=T1071,technique_name=Application Layer Protocol" condition="is">ConnectPipe</EventType>
+          <PipeName name="technique_id=T1071,technique_name=Application Layer Protocol" condition="is">\RManFUSCallbackNotify32</PipeName>
+        </Rule>
+        <Rule name="Windows Application Layer Protocol RMS Radmin Tool Namedpipe" groupRelation="and">
+          <EventType name="technique_id=T1071,technique_name=Application Layer Protocol" condition="is">ConnectPipe</EventType>
+          <PipeName name="technique_id=T1071,technique_name=Application Layer Protocol" condition="begin with">\RMSPrint</PipeName>
+        </Rule>
+      </PipeEvent>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

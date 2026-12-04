@@ -1,0 +1,91 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Windows Proxy Execution of .NET Utilities via Scripts" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="image">aspnet_compiler.exe</Image>
+          <ParentCommandLine name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">.bat;.cmd;.html;.js;.ps1;.vbe;.vbs</ParentCommandLine>
+          <ParentImage name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">:\Windows\repair\;:\Microsoft\Windows\Libraries\;:\Temp\;:\Users\Administrator\Music\;:\Users\Public\;:\Windows\Cursors\;:\Windows\debug\;:\Windows\Fonts\;:\Windows\INF\;:\Windows\Media\;:\Windows\Prefetch\;:\Windows\Temp\;\AppData\Local\Temp\;\PerfLogs\;Recycle.bin</ParentImage>
+        </Rule>
+
+        <Rule name="Windows Proxy Execution of .NET Utilities via Scripts" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">aspnet_compiler.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">.bat;.cmd;.html;.js;.ps1;.vbe;.vbs</ParentCommandLine>
+          <ParentImage name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">:\Windows\repair\;:\Microsoft\Windows\Libraries\;:\Temp\;:\Users\Administrator\Music\;:\Users\Public\;:\Windows\Cursors\;:\Windows\debug\;:\Windows\Fonts\;:\Windows\INF\;:\Windows\Media\;:\Windows\Prefetch\;:\Windows\Temp\;\AppData\Local\Temp\;\PerfLogs\;Recycle.bin</ParentImage>
+        </Rule>
+
+        <Rule name="Windows Proxy Execution of .NET Utilities via Scripts" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="image">InstallUtil.exe</Image>
+          <ParentCommandLine name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">.bat;.cmd;.html;.js;.ps1;.vbe;.vbs</ParentCommandLine>
+          <ParentImage name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">:\Windows\repair\;:\Microsoft\Windows\Libraries\;:\Temp\;:\Users\Administrator\Music\;:\Users\Public\;:\Windows\Cursors\;:\Windows\debug\;:\Windows\Fonts\;:\Windows\INF\;:\Windows\Media\;:\Windows\Prefetch\;:\Windows\Temp\;\AppData\Local\Temp\;\PerfLogs\;Recycle.bin</ParentImage>
+        </Rule>
+
+        <Rule name="Windows Proxy Execution of .NET Utilities via Scripts" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">InstallUtil.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">.bat;.cmd;.html;.js;.ps1;.vbe;.vbs</ParentCommandLine>
+          <ParentImage name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">:\Windows\repair\;:\Microsoft\Windows\Libraries\;:\Temp\;:\Users\Administrator\Music\;:\Users\Public\;:\Windows\Cursors\;:\Windows\debug\;:\Windows\Fonts\;:\Windows\INF\;:\Windows\Media\;:\Windows\Prefetch\;:\Windows\Temp\;\AppData\Local\Temp\;\PerfLogs\;Recycle.bin</ParentImage>
+        </Rule>
+
+        <Rule name="Windows Proxy Execution of .NET Utilities via Scripts" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="image">msbuild.exe</Image>
+          <ParentCommandLine name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">.bat;.cmd;.html;.js;.ps1;.vbe;.vbs</ParentCommandLine>
+          <ParentImage name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">:\Windows\repair\;:\Microsoft\Windows\Libraries\;:\Temp\;:\Users\Administrator\Music\;:\Users\Public\;:\Windows\Cursors\;:\Windows\debug\;:\Windows\Fonts\;:\Windows\INF\;:\Windows\Media\;:\Windows\Prefetch\;:\Windows\Temp\;\AppData\Local\Temp\;\PerfLogs\;Recycle.bin</ParentImage>
+        </Rule>
+
+        <Rule name="Windows Proxy Execution of .NET Utilities via Scripts" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">MSBuild.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">.bat;.cmd;.html;.js;.ps1;.vbe;.vbs</ParentCommandLine>
+          <ParentImage name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">:\Windows\repair\;:\Microsoft\Windows\Libraries\;:\Temp\;:\Users\Administrator\Music\;:\Users\Public\;:\Windows\Cursors\;:\Windows\debug\;:\Windows\Fonts\;:\Windows\INF\;:\Windows\Media\;:\Windows\Prefetch\;:\Windows\Temp\;\AppData\Local\Temp\;\PerfLogs\;Recycle.bin</ParentImage>
+        </Rule>
+
+        <Rule name="Windows Proxy Execution of .NET Utilities via Scripts" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="image">regasm.exe</Image>
+          <ParentCommandLine name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">.bat;.cmd;.html;.js;.ps1;.vbe;.vbs</ParentCommandLine>
+          <ParentImage name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">:\Windows\repair\;:\Microsoft\Windows\Libraries\;:\Temp\;:\Users\Administrator\Music\;:\Users\Public\;:\Windows\Cursors\;:\Windows\debug\;:\Windows\Fonts\;:\Windows\INF\;:\Windows\Media\;:\Windows\Prefetch\;:\Windows\Temp\;\AppData\Local\Temp\;\PerfLogs\;Recycle.bin</ParentImage>
+        </Rule>
+
+        <Rule name="Windows Proxy Execution of .NET Utilities via Scripts" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">RegAsm.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">.bat;.cmd;.html;.js;.ps1;.vbe;.vbs</ParentCommandLine>
+          <ParentImage name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">:\Windows\repair\;:\Microsoft\Windows\Libraries\;:\Temp\;:\Users\Administrator\Music\;:\Users\Public\;:\Windows\Cursors\;:\Windows\debug\;:\Windows\Fonts\;:\Windows\INF\;:\Windows\Media\;:\Windows\Prefetch\;:\Windows\Temp\;\AppData\Local\Temp\;\PerfLogs\;Recycle.bin</ParentImage>
+        </Rule>
+
+        <Rule name="Windows Proxy Execution of .NET Utilities via Scripts" groupRelation="and">
+          <Image name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="image">vbc.exe</Image>
+          <ParentCommandLine name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">.bat;.cmd;.html;.js;.ps1;.vbe;.vbs</ParentCommandLine>
+          <ParentImage name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">:\Windows\repair\;:\Microsoft\Windows\Libraries\;:\Temp\;:\Users\Administrator\Music\;:\Users\Public\;:\Windows\Cursors\;:\Windows\debug\;:\Windows\Fonts\;:\Windows\INF\;:\Windows\Media\;:\Windows\Prefetch\;:\Windows\Temp\;\AppData\Local\Temp\;\PerfLogs\;Recycle.bin</ParentImage>
+        </Rule>
+
+        <Rule name="Windows Proxy Execution of .NET Utilities via Scripts" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="is">vbc.exe</OriginalFileName>
+          <ParentCommandLine name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">.bat;.cmd;.html;.js;.ps1;.vbe;.vbs</ParentCommandLine>
+          <ParentImage name="technique_id=T1218,technique_name=System Binary Proxy Execution" condition="contains any">:\Windows\repair\;:\Microsoft\Windows\Libraries\;:\Temp\;:\Users\Administrator\Music\;:\Users\Public\;:\Windows\Cursors\;:\Windows\debug\;:\Windows\Fonts\;:\Windows\INF\;:\Windows\Media\;:\Windows\Prefetch\;:\Windows\Temp\;\AppData\Local\Temp\;\PerfLogs\;Recycle.bin</ParentImage>
+        </Rule>
+
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

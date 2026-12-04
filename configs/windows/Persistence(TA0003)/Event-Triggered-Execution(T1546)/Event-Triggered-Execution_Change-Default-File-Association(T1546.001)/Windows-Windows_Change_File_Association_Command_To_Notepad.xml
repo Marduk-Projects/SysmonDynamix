@@ -1,0 +1,283 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">reg.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> add </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">reg.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> add </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">reg.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> add </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">reg.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> add </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">New-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">New-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Set-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Set-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> sp </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> sp </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">New-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">New-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Set-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Set-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> sp </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> sp </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">New-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">New-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Set-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Set-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> sp </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <Image name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> sp </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">New-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">New-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Set-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Set-ItemProperty</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> sp </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKCR\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+        <Rule name="Windows Change File Association Command To Notepad" groupRelation="and">
+          <OriginalFileName name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains"> sp </CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">HKEY_CLASSES_ROOT\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">\shell\open\command</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="contains">Notepad.exe</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\Applications\notepad.exe\</CommandLine>
+          <CommandLine name="technique_id=T1546.001,technique_name=Event Triggered Execution: Change Default File Association" condition="excludes">\WindowsApps\Microsoft.WindowsNotepad</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

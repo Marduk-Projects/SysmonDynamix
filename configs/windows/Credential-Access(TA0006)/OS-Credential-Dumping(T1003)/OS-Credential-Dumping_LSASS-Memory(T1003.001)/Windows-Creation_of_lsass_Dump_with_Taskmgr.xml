@@ -1,0 +1,40 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Creation of lsass Dump with Taskmgr" groupRelation="and">
+          <Image name="technique_id=T1003.001,technique_name=OS Credential Dumping: LSASS Memory" condition="image">taskmgr.exe</Image>
+          <TargetFilename name="technique_id=T1003.001,technique_name=OS Credential Dumping: LSASS Memory" condition="contains">lsass</TargetFilename>
+          <TargetFilename name="technique_id=T1003.001,technique_name=OS Credential Dumping: LSASS Memory" condition="end with">.dmp</TargetFilename>
+        </Rule>
+        <Rule name="Creation of lsass Dump with Taskmgr" groupRelation="and">
+          <OriginalFileName name="technique_id=T1003.001,technique_name=OS Credential Dumping: LSASS Memory" condition="is">taskmgr.exe</OriginalFileName>
+          <TargetFilename name="technique_id=T1003.001,technique_name=OS Credential Dumping: LSASS Memory" condition="contains">lsass</TargetFilename>
+          <TargetFilename name="technique_id=T1003.001,technique_name=OS Credential Dumping: LSASS Memory" condition="end with">.dmp</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

@@ -1,0 +1,48 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Network Sniffing Tool Executed" groupRelation="or">
+          <Image name="technique_id=T1040,technique_name=Network Sniffing" condition="image">dumpcap.exe</Image>
+          <Image name="technique_id=T1040,technique_name=Network Sniffing" condition="image">netcap.exe</Image>
+          <Image name="technique_id=T1040,technique_name=Network Sniffing" condition="image">netmon.exe</Image>
+          <Image name="technique_id=T1040,technique_name=Network Sniffing" condition="image">tcpdump.exe</Image>
+          <Image name="technique_id=T1040,technique_name=Network Sniffing" condition="image">tshark.exe</Image>
+          <Image name="technique_id=T1040,technique_name=Network Sniffing" condition="image">windump.exe</Image>
+          <Image name="technique_id=T1040,technique_name=Network Sniffing" condition="image">winpcap.exe</Image>
+          <Image name="technique_id=T1040,technique_name=Network Sniffing" condition="image">wireshark.exe</Image>
+          <OriginalFileName name="technique_id=T1040,technique_name=Network Sniffing" condition="is">dumpcap.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1040,technique_name=Network Sniffing" condition="is">netcap.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1040,technique_name=Network Sniffing" condition="is">netmon.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1040,technique_name=Network Sniffing" condition="is">tcpdump.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1040,technique_name=Network Sniffing" condition="is">tshark.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1040,technique_name=Network Sniffing" condition="is">windump.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1040,technique_name=Network Sniffing" condition="is">winpcap.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1040,technique_name=Network Sniffing" condition="is">wireshark.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

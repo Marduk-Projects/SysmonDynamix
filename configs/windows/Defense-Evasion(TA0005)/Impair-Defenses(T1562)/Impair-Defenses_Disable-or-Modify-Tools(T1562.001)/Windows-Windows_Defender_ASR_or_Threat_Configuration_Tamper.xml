@@ -1,0 +1,102 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-AttackSurfaceReductionRules_Actions;Allow</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-AttackSurfaceReductionRules_Actions;NoAction</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-AttackSurfaceReductionRules_Actions;Disabled</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-AttackSurfaceReductionRules_Actions 6</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-AttackSurfaceReductionRules_Actions 9</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-AttackSurfaceReductionRules_Actions 0</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-ThreatIDDefaultAction_Actions;Allow</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-ThreatIDDefaultAction_Actions;NoAction</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-ThreatIDDefaultAction_Actions;Disabled</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-ThreatIDDefaultAction_Actions 6</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-ThreatIDDefaultAction_Actions 9</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Add-MpPreference ;-ThreatIDDefaultAction_Actions 0</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-AttackSurfaceReductionRules_Actions;Allow</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-AttackSurfaceReductionRules_Actions;NoAction</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-AttackSurfaceReductionRules_Actions;Disabled</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-AttackSurfaceReductionRules_Actions 6</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-AttackSurfaceReductionRules_Actions 9</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-AttackSurfaceReductionRules_Actions 0</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-ThreatIDDefaultAction_Actions;Allow</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-ThreatIDDefaultAction_Actions;NoAction</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-ThreatIDDefaultAction_Actions;Disabled</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-ThreatIDDefaultAction_Actions 6</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-ThreatIDDefaultAction_Actions 9</CommandLine>
+        </Rule>
+        <Rule name="Windows Defender ASR or Threat Configuration Tamper" groupRelation="and">
+          <CommandLine name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains all">Set-MpPreference ;-ThreatIDDefaultAction_Actions 0</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

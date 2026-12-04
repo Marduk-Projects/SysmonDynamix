@@ -1,0 +1,321 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">-i https://;-i http://;-i ftp://;-I https://;-I http://;-I ftp://</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">-i https://;-i http://;-i ftp://;-I https://;-I http://;-I ftp://</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">--input-file https://;--input-file http://;--input-file ftp://</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">--input-file https://;--input-file http://;--input-file ftp://</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">xp_cmdshell;sp_oacreate;sp_execute_external;openrowset;bulk insert</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">xp_cmdshell;sp_oacreate;sp_execute_external;openrowset;bulk insert</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">master...sysdatabases;msdb...backuphistory;sysadmin;securityadmin</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">master...sysdatabases;msdb...backuphistory;sysadmin;securityadmin</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">select.*from.*sys.;select.*password;dump database</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">select.*from.*sys.;select.*password;dump database</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">sp_addextendedproc;sp_makewebtask;sp_addsrvrolemember</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">sp_addextendedproc;sp_makewebtask;sp_addsrvrolemember</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">sp_configure;reconfigure;enable_xp_cmdshell</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">sp_configure;reconfigure;enable_xp_cmdshell</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">exec master.dbo.;exec msdb.dbo.</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">exec master.dbo.;exec msdb.dbo.</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">sp_password;sp_control_dbmasterkey_password;sp_dropextendedproc</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">sp_password;sp_control_dbmasterkey_password;sp_dropextendedproc</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">powershell;cmd.exe;rundll32;regsvr32;certutil</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">powershell;cmd.exe;rundll32;regsvr32;certutil</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">\temp\;\windows\;\public\;\users\public\;\programdata\</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">\temp\;\windows\;\public\;\users\public\;\programdata\</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">\appdata\local\temp\;\windows\tasks\</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">\appdata\local\temp\;\windows\tasks\</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">\recycler\;\system32\;\system volume information\</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">\recycler\;\system32\;\system volume information\</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">\desktop\</CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">.zip;.rar;.7z;.tar;.gz</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">\desktop\</CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">.zip;.rar;.7z;.tar;.gz</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">\downloads\</CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">.dat;.bin;.tmp</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">\downloads\</CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">.dat;.bin;.tmp</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains">-E</CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains">xp_cmdshell</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains">-E</CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains">xp_cmdshell</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains">-Q</CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains">exec master</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains">-Q</CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains">exec master</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">char(;convert(;cast(;declare @</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">char(;convert(;cast(;declare @</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">exec (;exec @;; exec</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">exec (;exec @;; exec</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">for xml;for json</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">for xml;for json</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains all">bulk insert;from</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains all">bulk insert;from</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">bcp queryout;bcp out</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">bcp queryout;bcp out</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">select into outfile;select.*into.*from</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">select into outfile;select.*into.*from</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any"> -A ;--dedicated-admin-connection</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any"> -A ;--dedicated-admin-connection</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any"> -C ;--trust-server-certificate</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any"> -C ;--trust-server-certificate</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">-U sa ;-U admin ;--user-name sa ;--user-name admin </CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">-U sa ;-U admin ;--user-name sa ;--user-name admin </CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any"> -E ;--use-trusted-connection</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any"> -E ;--use-trusted-connection</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">-S 127.0.0.1;-S localhost;--server 127.0.0.1;--server localhost</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">-S 127.0.0.1;-S localhost;--server 127.0.0.1;--server localhost</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">-o </CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">.txt;.csv;.dat</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">-o </CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">.txt;.csv;.dat</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains">--output-file </CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">.txt;.csv;.dat</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains">--output-file </CommandLine>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">.txt;.csv;.dat</CommandLine>
+        </Rule>
+
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <Image name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="image">sqlcmd.exe</Image>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">.vbs;.ps1;.bat;.cmd</CommandLine>
+        </Rule>
+        <Rule name="Windows SQLCMD Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="is">sqlcmd.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.003,technique_name=Windows Command Shell" condition="contains any">.vbs;.ps1;.bat;.cmd</CommandLine>
+        </Rule>
+
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

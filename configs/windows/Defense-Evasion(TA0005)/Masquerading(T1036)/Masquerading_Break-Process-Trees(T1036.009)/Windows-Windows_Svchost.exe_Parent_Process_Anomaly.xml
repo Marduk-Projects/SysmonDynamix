@@ -1,0 +1,42 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Svchost.exe Parent Process Anomaly" groupRelation="and">
+          <Image name="technique_id=T1036.009,technique_name=Masquerading: Break Process Trees" condition="image">svchost.exe</Image>
+          <ParentImage name="technique_id=T1036.009,technique_name=Masquerading: Break Process Trees" condition="is not">C:\Windows\System32\services.exe</ParentImage>
+          <ParentImage name="technique_id=T1036.009,technique_name=Masquerading: Break Process Trees" condition="not begin with">C:\ProgramData\Microsoft\Windows Defender\Platform\</ParentImage>
+          <ParentImage name="technique_id=T1036.009,technique_name=Masquerading: Break Process Trees" condition="is not">C:\Program Files\Windows Defender\MsMpEng.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Svchost.exe Parent Process Anomaly" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.009,technique_name=Masquerading: Break Process Trees" condition="is">svchost.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1036.009,technique_name=Masquerading: Break Process Trees" condition="is not">C:\Windows\System32\services.exe</ParentImage>
+          <ParentImage name="technique_id=T1036.009,technique_name=Masquerading: Break Process Trees" condition="not begin with">C:\ProgramData\Microsoft\Windows Defender\Platform\</ParentImage>
+          <ParentImage name="technique_id=T1036.009,technique_name=Masquerading: Break Process Trees" condition="is not">C:\Program Files\Windows Defender\MsMpEng.exe</ParentImage>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

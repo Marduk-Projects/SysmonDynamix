@@ -1,0 +1,54 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <RegistryEvent onmatch="include">
+        <Rule name="Modification Of Wallpaper" groupRelation="and">
+          <TargetObject name="technique_id=T1491,technique_name=Defacement" condition="end with">\Control Panel\Desktop\Wallpaper</TargetObject>
+          <Image name="technique_id=T1491,technique_name=Defacement" condition="not end with">\explorer.exe</Image>
+        </Rule>
+        <Rule name="Modification Of Wallpaper" groupRelation="and">
+          <TargetObject name="technique_id=T1491,technique_name=Defacement" condition="end with">\Control Panel\Desktop\WallpaperStyle</TargetObject>
+          <Image name="technique_id=T1491,technique_name=Defacement" condition="not end with">\explorer.exe</Image>
+        </Rule>
+        <Rule name="Modification Of Wallpaper" groupRelation="and">
+          <TargetObject name="technique_id=T1491,technique_name=Defacement" condition="end with">\Control Panel\Desktop\Wallpaper</TargetObject>
+          <Details name="technique_id=T1491,technique_name=Defacement" condition="contains">\temp\</Details>
+        </Rule>
+        <Rule name="Modification Of Wallpaper" groupRelation="and">
+          <TargetObject name="technique_id=T1491,technique_name=Defacement" condition="end with">\Control Panel\Desktop\WallpaperStyle</TargetObject>
+          <Details name="technique_id=T1491,technique_name=Defacement" condition="contains">\temp\</Details>
+        </Rule>
+        <Rule name="Modification Of Wallpaper" groupRelation="and">
+          <TargetObject name="technique_id=T1491,technique_name=Defacement" condition="end with">\Control Panel\Desktop\Wallpaper</TargetObject>
+          <Details name="technique_id=T1491,technique_name=Defacement" condition="contains">\users\public\</Details>
+        </Rule>
+        <Rule name="Modification Of Wallpaper" groupRelation="and">
+          <TargetObject name="technique_id=T1491,technique_name=Defacement" condition="end with">\Control Panel\Desktop\WallpaperStyle</TargetObject>
+          <Details name="technique_id=T1491,technique_name=Defacement" condition="contains">\users\public\</Details>
+        </Rule>
+      </RegistryEvent>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

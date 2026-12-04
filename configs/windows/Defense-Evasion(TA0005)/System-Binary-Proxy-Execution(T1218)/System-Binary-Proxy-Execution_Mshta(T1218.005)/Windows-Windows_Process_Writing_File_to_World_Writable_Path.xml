@@ -1,0 +1,118 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\Tasks\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\Temp\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\tracing\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\PLA\Reports\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\PLA\Rules\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\PLA\Templates\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\PLA\Reports\en-US\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\PLA\Rules\en-US\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\Registration\CRMLog\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\System32\Tasks\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\System32\Com\dmp\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\System32\LogFiles\WMI\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\System32\Microsoft\Crypto\RSA\MachineKeys\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\System32\spool\PRINTERS\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\System32\spool\SERVERS\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\System32\spool\drivers\color\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\System32\Tasks\Microsoft\Windows\RemoteApp and Desktop Connections Update\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\SysWOW64\Tasks\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\SysWOW64\Com\dmp\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\SysWOW64\Tasks\Microsoft\Windows\PLA\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\SysWOW64\Tasks\Microsoft\Windows\RemoteApp and Desktop Connections Update\</TargetFilename>
+        </Rule>
+        <Rule name="Windows Process Writing File to World Writable Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="end with">.txt</TargetFilename>
+          <TargetFilename name="technique_id=T1218.005,technique_name=Mshta" condition="contains">\Windows\SysWOW64\Tasks\Microsoft\Windows\PLA\System\</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

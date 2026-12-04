@@ -1,0 +1,470 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Regsvcs.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Regsvcs.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Ftp.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Ftp.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">OfflineScannerShell.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">OfflineScannerShell.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Rasautou.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Rasautou.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Schtasks.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">schtasks.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Xwizard.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Xwizard.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Dllhost.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">dllhost.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Pnputil.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Pnputil.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Atbroker.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Atbroker.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Pcwrun.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Pcwrun.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Ttdinject.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Ttdinject.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Mshta.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">MSHTA.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Bitsadmin.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">bitsadmin.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Certoc.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">CertOC.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Ieexec.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">IEEXEC.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Microsoft.Workflow.Compiler.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Microsoft.Workflow.Compiler.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Runscripthelper.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">runscripthelper.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Forfiles.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">forfiles.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Msbuild.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">MSBuild.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Register-cimprovider.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Register-CimProvider.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Tttracer.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">TTTracer.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Ie4uinit.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">ie4uinit.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Bash.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">Bash.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Hh.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">HH.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">SettingSyncHost.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">SettingSyncHost.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Cmstp.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">CMSTP.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Mmc.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">mmc.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Stordiag.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">stordiag.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Scriptrunner.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">ScriptRunner.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Odbcconf.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">odbcconf.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Extexport.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">EXTEXPORT.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Msdt.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">msdt.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">WorkFolders.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">WorkFolders.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Diskshadow.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">diskshadow.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Mavinject.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">MAVINJECT.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Regasm.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">RegAsm.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Gpscript.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">GPSCRIPT.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Rundll32.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">RUNDLL32.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Regsvr32.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">REGSVR32.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Msiexec.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">msiexec.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Wuauclt.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">wuauclt.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Presentationhost.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">PresentationHost.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Wmic.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">wmic.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Runonce.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">RUNONCE.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Syncappvpublishingserver.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">SyncAppvPublishingServer.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Verclsid.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">verclsid.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Infdefaultinstall.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">InfDefaultInstall.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Explorer.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">EXPLORER.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Installutil.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">InstallUtil.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Netsh.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">netsh.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Wab.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">WAB.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Dnscmd.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">dnscmd.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">At.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">at.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Pcalua.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">pcalua.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">Msconfig.exe</Image>
+        </Rule>
+        <Rule name="Services LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is">msconfig.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

@@ -1,0 +1,118 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <RegistryEvent onmatch="include">
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoDesktop</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoFind</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoControlPanel</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoFileMenu</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoSetTaskbar</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoTrayContextMenu</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\TaskbarLockAll</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoThemesTab</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoPropertiesMyDocuments</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoVisualStyleChoice</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoColorChoice</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NoDesktop</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NoFind</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NoControlPanel</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NoFileMenu</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NoSetTaskbar</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NoTrayContextMenu</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\TaskbarLockAll</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NoThemesTab</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NoPropertiesMyDocuments</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NoVisualStyleChoice</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+        <Rule name="Windows Disable Windows Group Policy Features Through Registry" groupRelation="and">
+          <TargetObject name="technique_id=T1112,technique_name=Modify Registry" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NoColorChoice</TargetObject>
+          <Details name="technique_id=T1112,technique_name=Modify Registry" condition="is">DWORD (0x00000001)</Details>
+        </Rule>
+      </RegistryEvent>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

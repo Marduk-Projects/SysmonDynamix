@@ -1,0 +1,390 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ImageLoad onmatch="include">
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">EQNEDT32.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">EQNEDT32.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">EQNEDT32.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">EQNEDT32.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">EQNEDT32.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">EQNEDT32.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">excel.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">excel.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">excel.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">excel.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">excel.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">excel.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Graph.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Graph.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Graph.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Graph.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Graph.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Graph.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">msaccess.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">msaccess.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">msaccess.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">msaccess.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">msaccess.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">msaccess.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mspub.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mspub.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mspub.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mspub.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mspub.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mspub.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenote.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenote.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenote.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenote.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenote.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenote.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenoteim.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenoteim.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenoteim.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenoteim.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenoteim.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenoteim.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenotem.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenotem.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenotem.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenotem.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenotem.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">onenotem.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">outlook.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">outlook.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">outlook.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">outlook.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">outlook.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">outlook.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">powerpnt.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">powerpnt.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">powerpnt.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">powerpnt.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">powerpnt.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">powerpnt.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">visio.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">visio.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">visio.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">visio.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">visio.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">visio.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winproj.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winproj.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winproj.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winproj.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winproj.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winproj.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winword.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winword.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winword.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winword.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winword.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">winword.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordpad.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordpad.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordpad.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordpad.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordpad.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordpad.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordview.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordview.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">Microsoft.mshtml.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordview.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">IE.Interop.MSHTML.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordview.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDac.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordview.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDed.dll</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loaded MSHTML Module" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">wordview.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Phishing: Spearphishing Attachment" condition="end with">MshtmlDer.dll</ImageLoaded>
+        </Rule>
+      </ImageLoad>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

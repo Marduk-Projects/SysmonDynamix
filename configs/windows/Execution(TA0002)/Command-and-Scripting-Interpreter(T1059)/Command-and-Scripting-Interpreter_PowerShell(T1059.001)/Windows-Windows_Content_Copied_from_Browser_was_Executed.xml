@@ -1,0 +1,147 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <RegistryEvent onmatch="include">
+        <Rule name="Windows Content Copied from Browser was Executed - RunMRU" groupRelation="and">
+          <EventType name="technique_id=T1202,technique_name=Indirect Command Execution" condition="is">SetValue</EventType>
+          <TargetObject name="technique_id=T1202,technique_name=Indirect Command Execution" condition="contains">RunMRU</TargetObject>
+        </Rule>
+      </RegistryEvent>
+      <ClipboardChange onmatch="include">
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard 360se" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">360se.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard arc" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">arc.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard atlas" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">atlas.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard avastbrowser" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">avastbrowser.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard avgbrowser" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">avgbrowser.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard blpbrowser" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">blpbrowser.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard brave" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">brave.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard braveupdate" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">braveupdate.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard chrome" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">chrome.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard chromium" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">chromium.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard coccoc" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">coccoc.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard dragon" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">dragon.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard duckduckgo" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">duckduckgo.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard epic" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">epic.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard firefox" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">firefox.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard ghost" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">ghost.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard iexplore" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">iexplore.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard iridium" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">iridium.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard iron" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">iron.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard maxthon" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">maxthon.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard microsoftedge" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">microsoftedge.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard microsoftedgeupdate" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">microsoftedgeupdate.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard msedge" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">msedge.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard msedgewebview2" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">msedgewebview2.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard opera" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">opera.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard opera_autoupdate" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">opera_autoupdate.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard perplexity" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">perplexity.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard rave" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">rave.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard safari" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">safari.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard shift" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">shift.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard sidekick" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">sidekick.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard thorium" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">thorium.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard torch" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">torch.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard vivaldi" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">vivaldi.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard wavebrowser" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">wavebrowser.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard whale" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">whale.exe</Image>
+        </Rule>
+        <Rule name="Windows Content Copied from Browser was Executed - Clipboard zen" groupRelation="and">
+          <Image name="technique_id=T1202,technique_name=Indirect Command Execution" condition="image">zen.exe</Image>
+        </Rule>
+      </ClipboardChange>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

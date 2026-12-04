@@ -1,0 +1,254 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">PerfLogs\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">programdata\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">Recycle.bin</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">Download</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\temp\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Users\Administrator\Music\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Users\Default\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Users\Public\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\Prefetch\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\Cursors\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\INF\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\debug\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\fonts\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\Media\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\repair\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <Image name="technique_id=T1218.014,technique_name=MMC" condition="image">mmc.exe</Image>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\servicing\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">PerfLogs\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">programdata\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">Recycle.bin</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">Download</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\temp\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Users\Administrator\Music\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Users\Default\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Users\Public\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\Prefetch\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\Cursors\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\INF\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\debug\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\fonts\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\Media\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\repair\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+        <Rule name="Windows Execution of Microsoft MSC File In Suspicious Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.014,technique_name=MMC" condition="is">mmc.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">\Windows\servicing\</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="contains">.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\eventvwr.msc</CommandLine>
+          <CommandLine name="technique_id=T1218.014,technique_name=MMC" condition="excludes">C:\Windows\System32\certmgr.msc</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

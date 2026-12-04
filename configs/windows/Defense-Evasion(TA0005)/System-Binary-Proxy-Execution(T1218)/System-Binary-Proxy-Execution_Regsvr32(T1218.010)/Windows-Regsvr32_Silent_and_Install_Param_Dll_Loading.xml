@@ -1,0 +1,78 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Regsvr32 Silent and Install Param Dll Loading" groupRelation="and">
+          <Image name="technique_id=T1218.010,technique_name=Regsvr32" condition="image">regsvr32.exe</Image>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">/i</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">/s</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="excludes">Microsoft\TeamsMeetingAddin</CommandLine>
+        </Rule>
+        <Rule name="Regsvr32 Silent and Install Param Dll Loading" groupRelation="and">
+          <Image name="technique_id=T1218.010,technique_name=Regsvr32" condition="image">regsvr32.exe</Image>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">/i</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">-s</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="excludes">Microsoft\TeamsMeetingAddin</CommandLine>
+        </Rule>
+        <Rule name="Regsvr32 Silent and Install Param Dll Loading" groupRelation="and">
+          <Image name="technique_id=T1218.010,technique_name=Regsvr32" condition="image">regsvr32.exe</Image>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">-i</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">/s</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="excludes">Microsoft\TeamsMeetingAddin</CommandLine>
+        </Rule>
+        <Rule name="Regsvr32 Silent and Install Param Dll Loading" groupRelation="and">
+          <Image name="technique_id=T1218.010,technique_name=Regsvr32" condition="image">regsvr32.exe</Image>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">-i</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">-s</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="excludes">Microsoft\TeamsMeetingAddin</CommandLine>
+        </Rule>
+        <Rule name="Regsvr32 Silent and Install Param Dll Loading" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.010,technique_name=Regsvr32" condition="is">regsvr32.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">/i</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">/s</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="excludes">Microsoft\TeamsMeetingAddin</CommandLine>
+        </Rule>
+        <Rule name="Regsvr32 Silent and Install Param Dll Loading" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.010,technique_name=Regsvr32" condition="is">regsvr32.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">/i</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">-s</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="excludes">Microsoft\TeamsMeetingAddin</CommandLine>
+        </Rule>
+        <Rule name="Regsvr32 Silent and Install Param Dll Loading" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.010,technique_name=Regsvr32" condition="is">regsvr32.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">-i</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">/s</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="excludes">Microsoft\TeamsMeetingAddin</CommandLine>
+        </Rule>
+        <Rule name="Regsvr32 Silent and Install Param Dll Loading" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.010,technique_name=Regsvr32" condition="is">regsvr32.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">-i</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="contains">-s</CommandLine>
+          <CommandLine name="technique_id=T1218.010,technique_name=Regsvr32" condition="excludes">Microsoft\TeamsMeetingAddin</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

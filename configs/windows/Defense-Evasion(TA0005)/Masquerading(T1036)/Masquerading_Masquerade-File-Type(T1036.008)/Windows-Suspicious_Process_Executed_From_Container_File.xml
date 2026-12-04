@@ -1,0 +1,70 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Suspicious Process Executed From Container File" groupRelation="and">
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains">.zip\</CommandLine>
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains any">.bat;.bin;.cab;.cmd;.com;.cpl;.ex_;.exe;.gadget;.inf1;.ins;.inx;.htm;.html;.isu;.jar;.job;.js;.jse;.lnk;.msc;.msi;.msp;.mst;.paf;.pif;.ps1;.reg;.rgs;.scr;.sct;.shb;.shs;.u3p;.vb;.vbe;.vbs;.vbscript;.ws;.wsf;.wsh</CommandLine>
+        </Rule>
+
+        <Rule name="Suspicious Process Executed From Container File" groupRelation="and">
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains">.iso\</CommandLine>
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains any">.bat;.bin;.cab;.cmd;.com;.cpl;.ex_;.exe;.gadget;.inf1;.ins;.inx;.htm;.html;.isu;.jar;.job;.js;.jse;.lnk;.msc;.msi;.msp;.mst;.paf;.pif;.ps1;.reg;.rgs;.scr;.sct;.shb;.shs;.u3p;.vb;.vbe;.vbs;.vbscript;.ws;.wsf;.wsh</CommandLine>
+        </Rule>
+
+        <Rule name="Suspicious Process Executed From Container File" groupRelation="and">
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains">.img\</CommandLine>
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains any">.bat;.bin;.cab;.cmd;.com;.cpl;.ex_;.exe;.gadget;.inf1;.ins;.inx;.htm;.html;.isu;.jar;.job;.js;.jse;.lnk;.msc;.msi;.msp;.mst;.paf;.pif;.ps1;.reg;.rgs;.scr;.sct;.shb;.shs;.u3p;.vb;.vbe;.vbs;.vbscript;.ws;.wsf;.wsh</CommandLine>
+        </Rule>
+
+        <Rule name="Suspicious Process Executed From Container File" groupRelation="and">
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains">.cab\</CommandLine>
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains any">.bat;.bin;.cab;.cmd;.com;.cpl;.ex_;.exe;.gadget;.inf1;.ins;.inx;.htm;.html;.isu;.jar;.job;.js;.jse;.lnk;.msc;.msi;.msp;.mst;.paf;.pif;.ps1;.reg;.rgs;.scr;.sct;.shb;.shs;.u3p;.vb;.vbe;.vbs;.vbscript;.ws;.wsf;.wsh</CommandLine>
+        </Rule>
+
+        <Rule name="Suspicious Process Executed From Container File" groupRelation="and">
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains">.tar\</CommandLine>
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains any">.bat;.bin;.cab;.cmd;.com;.cpl;.ex_;.exe;.gadget;.inf1;.ins;.inx;.htm;.html;.isu;.jar;.job;.js;.jse;.lnk;.msc;.msi;.msp;.mst;.paf;.pif;.ps1;.reg;.rgs;.scr;.sct;.shb;.shs;.u3p;.vb;.vbe;.vbs;.vbscript;.ws;.wsf;.wsh</CommandLine>
+        </Rule>
+
+        <Rule name="Suspicious Process Executed From Container File" groupRelation="and">
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains">.gz\</CommandLine>
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains any">.bat;.bin;.cab;.cmd;.com;.cpl;.ex_;.exe;.gadget;.inf1;.ins;.inx;.htm;.html;.isu;.jar;.job;.js;.jse;.lnk;.msc;.msi;.msp;.mst;.paf;.pif;.ps1;.reg;.rgs;.scr;.sct;.shb;.shs;.u3p;.vb;.vbe;.vbs;.vbscript;.ws;.wsf;.wsh</CommandLine>
+        </Rule>
+
+        <Rule name="Suspicious Process Executed From Container File" groupRelation="and">
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains">.rar\</CommandLine>
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains any">.bat;.bin;.cab;.cmd;.com;.cpl;.ex_;.exe;.gadget;.inf1;.ins;.inx;.htm;.html;.isu;.jar;.job;.js;.jse;.lnk;.msc;.msi;.msp;.mst;.paf;.pif;.ps1;.reg;.rgs;.scr;.sct;.shb;.shs;.u3p;.vb;.vbe;.vbs;.vbscript;.ws;.wsf;.wsh</CommandLine>
+        </Rule>
+
+        <Rule name="Suspicious Process Executed From Container File" groupRelation="and">
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains">.7z\</CommandLine>
+          <CommandLine name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="contains any">.bat;.bin;.cab;.cmd;.com;.cpl;.ex_;.exe;.gadget;.inf1;.ins;.inx;.htm;.html;.isu;.jar;.job;.js;.jse;.lnk;.msc;.msi;.msp;.mst;.paf;.pif;.ps1;.reg;.rgs;.scr;.sct;.shb;.shs;.u3p;.vb;.vbe;.vbs;.vbscript;.ws;.wsf;.wsh</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

@@ -1,0 +1,46 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Get WMIObject Group Discovery" groupRelation="and">
+          <Image name="technique_id=T1069.001,technique_name=Permission Groups Discovery: Local Groups" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1069.001,technique_name=Permission Groups Discovery: Local Groups" condition="contains all">Get-WMIObject;Win32_Group</CommandLine>
+        </Rule>
+        <Rule name="Get WMIObject Group Discovery" groupRelation="and">
+          <OriginalFileName name="technique_id=T1069.001,technique_name=Permission Groups Discovery: Local Groups" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1069.001,technique_name=Permission Groups Discovery: Local Groups" condition="contains all">Get-WMIObject;Win32_Group</CommandLine>
+        </Rule>
+        <Rule name="Get WMIObject Group Discovery" groupRelation="and">
+          <Image name="technique_id=T1069.001,technique_name=Permission Groups Discovery: Local Groups" condition="image">cmd.exe</Image>
+          <CommandLine name="technique_id=T1069.001,technique_name=Permission Groups Discovery: Local Groups" condition="contains all">Get-WMIObject;Win32_Group</CommandLine>
+        </Rule>
+        <Rule name="Get WMIObject Group Discovery" groupRelation="and">
+          <OriginalFileName name="technique_id=T1069.001,technique_name=Permission Groups Discovery: Local Groups" condition="is">Cmd.Exe</OriginalFileName>
+          <CommandLine name="technique_id=T1069.001,technique_name=Permission Groups Discovery: Local Groups" condition="contains all">Get-WMIObject;Win32_Group</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

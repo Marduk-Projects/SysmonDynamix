@@ -1,0 +1,153 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">gpt4all.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">jan.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">kobold.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">koboldcpp.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">llama-run.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">llama.cpp.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">lmstudio.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">nutstudio.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">ollama.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">oobabooga.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <Image name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">text-generation-webui.exe</Image>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1543,technique_name=Create or Modify System Process" condition="is">gpt4all.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1543,technique_name=Create or Modify System Process" condition="is">jan.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1543,technique_name=Create or Modify System Process" condition="is">koboldcpp.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1543,technique_name=Create or Modify System Process" condition="is">llama-run.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1543,technique_name=Create or Modify System Process" condition="is">lmstudio.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1543,technique_name=Create or Modify System Process" condition="is">nutstudio.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1543,technique_name=Create or Modify System Process" condition="is">ollama.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">\gpt4all\</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">\jan\</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">\koboldcpp\</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">\llama.cpp\</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">\lmstudio\</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">\nutstudio\</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">\ollama\</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">\oobabooga\</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">huggingface</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">langchain</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">llama-run</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1543,technique_name=Create or Modify System Process" condition="contains">transformers</CommandLine>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">gpt4all.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">jan.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">kobold.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">koboldcpp.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">llama-run.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">llama.cpp.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">lmstudio.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">nutstudio.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">ollama.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">oobabooga.exe</ParentImage>
+        </Rule>
+        <Rule name="Windows Local LLM Framework Execution" groupRelation="and">
+          <ParentImage name="technique_id=T1543,technique_name=Create or Modify System Process" condition="image">text-generation-webui.exe</ParentImage>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

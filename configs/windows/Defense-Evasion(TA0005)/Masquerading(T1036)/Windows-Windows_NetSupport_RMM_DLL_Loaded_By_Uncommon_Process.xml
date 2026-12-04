@@ -1,0 +1,66 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ImageLoad onmatch="include">
+        <Rule name="Windows NetSupport RMM DLL Loaded By Uncommon Process" groupRelation="and">
+          <ImageLoaded name="technique_id=T1036,technique_name=Masquerading" condition="end with">CryptPak.dll</ImageLoaded>
+          <Signature name="technique_id=T1036,technique_name=Masquerading" condition="begin with">NetSupport Ltd</Signature>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files\</Image>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files (x86)\</Image>
+        </Rule>
+        <Rule name="Windows NetSupport RMM DLL Loaded By Uncommon Process" groupRelation="and">
+          <ImageLoaded name="technique_id=T1036,technique_name=Masquerading" condition="end with">HTCTL32.DLL</ImageLoaded>
+          <Signature name="technique_id=T1036,technique_name=Masquerading" condition="begin with">NetSupport Ltd</Signature>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files\</Image>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files (x86)\</Image>
+        </Rule>
+        <Rule name="Windows NetSupport RMM DLL Loaded By Uncommon Process" groupRelation="and">
+          <ImageLoaded name="technique_id=T1036,technique_name=Masquerading" condition="end with">pcicapi.dll</ImageLoaded>
+          <Signature name="technique_id=T1036,technique_name=Masquerading" condition="begin with">NetSupport Ltd</Signature>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files\</Image>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files (x86)\</Image>
+        </Rule>
+        <Rule name="Windows NetSupport RMM DLL Loaded By Uncommon Process" groupRelation="and">
+          <ImageLoaded name="technique_id=T1036,technique_name=Masquerading" condition="end with">pcichek.dll</ImageLoaded>
+          <Signature name="technique_id=T1036,technique_name=Masquerading" condition="begin with">NetSupport Ltd</Signature>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files\</Image>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files (x86)\</Image>
+        </Rule>
+        <Rule name="Windows NetSupport RMM DLL Loaded By Uncommon Process" groupRelation="and">
+          <ImageLoaded name="technique_id=T1036,technique_name=Masquerading" condition="end with">PCICL32.DLL</ImageLoaded>
+          <Signature name="technique_id=T1036,technique_name=Masquerading" condition="begin with">NetSupport Ltd</Signature>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files\</Image>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files (x86)\</Image>
+        </Rule>
+        <Rule name="Windows NetSupport RMM DLL Loaded By Uncommon Process" groupRelation="and">
+          <ImageLoaded name="technique_id=T1036,technique_name=Masquerading" condition="end with">TCCTL32.DLL</ImageLoaded>
+          <Signature name="technique_id=T1036,technique_name=Masquerading" condition="begin with">NetSupport Ltd</Signature>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files\</Image>
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="not begin with">C:\Program Files (x86)\</Image>
+        </Rule>
+      </ImageLoad>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

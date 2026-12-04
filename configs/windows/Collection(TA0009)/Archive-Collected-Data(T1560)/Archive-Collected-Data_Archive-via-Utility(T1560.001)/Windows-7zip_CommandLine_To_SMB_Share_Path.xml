@@ -1,0 +1,102 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <Image name="technique_id=T1560.001,technique_name=Archive via Utility" condition="image">7z.exe</Image>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\C$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <Image name="technique_id=T1560.001,technique_name=Archive via Utility" condition="image">7z.exe</Image>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\Admin$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <Image name="technique_id=T1560.001,technique_name=Archive via Utility" condition="image">7z.exe</Image>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\IPC$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1560.001,technique_name=Archive via Utility" condition="is">7z.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\C$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1560.001,technique_name=Archive via Utility" condition="is">7z.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\Admin$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1560.001,technique_name=Archive via Utility" condition="is">7z.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\IPC$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <Image name="technique_id=T1560.001,technique_name=Archive via Utility" condition="image">7za.exe</Image>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\C$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <Image name="technique_id=T1560.001,technique_name=Archive via Utility" condition="image">7za.exe</Image>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\Admin$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <Image name="technique_id=T1560.001,technique_name=Archive via Utility" condition="image">7za.exe</Image>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\IPC$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1560.001,technique_name=Archive via Utility" condition="is">7za.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\C$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1560.001,technique_name=Archive via Utility" condition="is">7za.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\Admin$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1560.001,technique_name=Archive via Utility" condition="is">7za.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\IPC$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <Image name="technique_id=T1560.001,technique_name=Archive via Utility" condition="image">7zr.exe</Image>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\C$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <Image name="technique_id=T1560.001,technique_name=Archive via Utility" condition="image">7zr.exe</Image>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\Admin$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <Image name="technique_id=T1560.001,technique_name=Archive via Utility" condition="image">7zr.exe</Image>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\IPC$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1560.001,technique_name=Archive via Utility" condition="is">7zr.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\C$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1560.001,technique_name=Archive via Utility" condition="is">7zr.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\Admin$\</CommandLine>
+        </Rule>
+        <Rule name="7zip CommandLine To SMB Share Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1560.001,technique_name=Archive via Utility" condition="is">7zr.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1560.001,technique_name=Archive via Utility" condition="contains">\IPC$\</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

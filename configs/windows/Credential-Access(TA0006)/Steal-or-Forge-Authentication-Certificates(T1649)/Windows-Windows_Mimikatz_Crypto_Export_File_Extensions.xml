@@ -1,0 +1,39 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Windows Mimikatz Crypto Export File Extensions" groupRelation="or">
+          <TargetFilename name="technique_id=T1649,technique_name=Steal or Forge Authentication Certificates" condition="end with">.keyx.rsa.pvk</TargetFilename>
+          <TargetFilename name="technique_id=T1649,technique_name=Steal or Forge Authentication Certificates" condition="end with">sign.rsa.pvk</TargetFilename>
+          <TargetFilename name="technique_id=T1649,technique_name=Steal or Forge Authentication Certificates" condition="end with">sign.dsa.pvk</TargetFilename>
+          <TargetFilename name="technique_id=T1649,technique_name=Steal or Forge Authentication Certificates" condition="end with">dsa.ec.p8k</TargetFilename>
+          <TargetFilename name="technique_id=T1649,technique_name=Steal or Forge Authentication Certificates" condition="end with">dh.ec.p8k</TargetFilename>
+          <TargetFilename name="technique_id=T1649,technique_name=Steal or Forge Authentication Certificates" condition="end with">.pfx</TargetFilename>
+          <TargetFilename name="technique_id=T1649,technique_name=Steal or Forge Authentication Certificates" condition="end with">.der</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

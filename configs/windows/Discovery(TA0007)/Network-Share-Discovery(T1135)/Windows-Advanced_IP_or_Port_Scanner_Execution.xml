@@ -1,0 +1,58 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Advanced IP or Port Scanner Execution" groupRelation="and">
+          <Image name="technique_id=T1046,technique_name=Network Service Discovery" condition="end with">advanced_ip_scanner.exe</Image>
+        </Rule>
+        <Rule name="Advanced IP or Port Scanner Execution" groupRelation="and">
+          <Image name="technique_id=T1046,technique_name=Network Service Discovery" condition="end with">advanced_ip_scanner_console.exe</Image>
+        </Rule>
+        <Rule name="Advanced IP or Port Scanner Execution" groupRelation="and">
+          <Image name="technique_id=T1046,technique_name=Network Service Discovery" condition="end with">advanced_port_scanner.exe</Image>
+        </Rule>
+        <Rule name="Advanced IP or Port Scanner Execution" groupRelation="and">
+          <Image name="technique_id=T1046,technique_name=Network Service Discovery" condition="end with">advanced_port_scanner_console.exe</Image>
+        </Rule>
+        <Rule name="Advanced IP or Port Scanner Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1046,technique_name=Network Service Discovery" condition="is">advanced_ip_scanner.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Advanced IP or Port Scanner Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1046,technique_name=Network Service Discovery" condition="is">advanced_ip_scanner_console.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Advanced IP or Port Scanner Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1046,technique_name=Network Service Discovery" condition="is">advanced_port_scanner.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Advanced IP or Port Scanner Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1046,technique_name=Network Service Discovery" condition="is">advanced_port_scanner_console.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Advanced IP or Port Scanner Execution" groupRelation="and">
+          <CommandLine name="technique_id=T1046,technique_name=Network Service Discovery" condition="contains">/portable</CommandLine>
+          <CommandLine name="technique_id=T1046,technique_name=Network Service Discovery" condition="contains">/lng</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

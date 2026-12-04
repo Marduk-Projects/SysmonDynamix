@@ -1,0 +1,110 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <Image name="technique_id=T1218.005,technique_name=Mshta" condition="image">powershell.exe</Image>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1218.005,technique_name=Mshta" condition="is">powershell.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <Image name="technique_id=T1218.005,technique_name=Mshta" condition="image">colorcpl.exe</Image>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1218.005,technique_name=Mshta" condition="is">colorcpl.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <Image name="technique_id=T1218.005,technique_name=Mshta" condition="image">msbuild.exe</Image>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1218.005,technique_name=Mshta" condition="is">MSBuild.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <Image name="technique_id=T1218.005,technique_name=Mshta" condition="image">microsoft.workflow.compiler.exe</Image>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1218.005,technique_name=Mshta" condition="is">Microsoft.Workflow.Compiler.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <Image name="technique_id=T1218.005,technique_name=Mshta" condition="image">searchprotocolhost.exe</Image>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1218.005,technique_name=Mshta" condition="is">SearchProtocolHost.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <Image name="technique_id=T1218.005,technique_name=Mshta" condition="image">scrcons.exe</Image>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1218.005,technique_name=Mshta" condition="is">scrcons.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <Image name="technique_id=T1218.005,technique_name=Mshta" condition="image">cscript.exe</Image>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1218.005,technique_name=Mshta" condition="is">cscript.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <Image name="technique_id=T1218.005,technique_name=Mshta" condition="image">wscript.exe</Image>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1218.005,technique_name=Mshta" condition="is">wscript.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <Image name="technique_id=T1218.005,technique_name=Mshta" condition="image">cmd.exe</Image>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1218.005,technique_name=Mshta" condition="is">Cmd.Exe</OriginalFileName>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <Image name="technique_id=T1218.005,technique_name=Mshta" condition="image">bitsadmin.exe</Image>
+        </Rule>
+        <Rule name="Suspicious mshta child process" groupRelation="and">
+          <ParentImage name="technique_id=T1218.005,technique_name=Mshta" condition="image">mshta.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1218.005,technique_name=Mshta" condition="is">bitsadmin.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

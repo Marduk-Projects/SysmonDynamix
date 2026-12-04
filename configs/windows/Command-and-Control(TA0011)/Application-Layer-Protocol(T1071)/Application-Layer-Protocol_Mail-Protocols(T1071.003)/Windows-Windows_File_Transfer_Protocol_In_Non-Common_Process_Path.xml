@@ -1,0 +1,44 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <NetworkConnect onmatch="include">
+        <Rule name="Windows File Transfer Protocol In Non-Common Process Path" groupRelation="and">
+          <Image name="technique_id=T1071.003,technique_name=Application Layer Protocol: Mail Protocols" condition="not begin with">C:\Program Files (x86)\</Image>
+          <Image name="technique_id=T1071.003,technique_name=Application Layer Protocol: Mail Protocols" condition="not begin with">C:\Program Files\</Image>
+          <Image name="technique_id=T1071.003,technique_name=Application Layer Protocol: Mail Protocols" condition="not begin with">C:\Windows\System32\</Image>
+          <Image name="technique_id=T1071.003,technique_name=Application Layer Protocol: Mail Protocols" condition="not begin with">C:\Windows\SysWOW64\</Image>
+          <DestinationPortName name="technique_id=T1071.003,technique_name=Application Layer Protocol: Mail Protocols" condition="is">ftp</DestinationPortName>
+        </Rule>
+        <Rule name="Windows File Transfer Protocol In Non-Common Process Path" groupRelation="and">
+          <Image name="technique_id=T1071.003,technique_name=Application Layer Protocol: Mail Protocols" condition="not begin with">C:\Program Files (x86)\</Image>
+          <Image name="technique_id=T1071.003,technique_name=Application Layer Protocol: Mail Protocols" condition="not begin with">C:\Program Files\</Image>
+          <Image name="technique_id=T1071.003,technique_name=Application Layer Protocol: Mail Protocols" condition="not begin with">C:\Windows\System32\</Image>
+          <Image name="technique_id=T1071.003,technique_name=Application Layer Protocol: Mail Protocols" condition="not begin with">C:\Windows\SysWOW64\</Image>
+          <DestinationPort name="technique_id=T1071.003,technique_name=Application Layer Protocol: Mail Protocols" condition="is">21</DestinationPort>
+        </Rule>
+      </NetworkConnect>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

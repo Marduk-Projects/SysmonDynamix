@@ -95,6 +95,6 @@ Contributions are welcome. Please review [CONTRIBUTING.md](CONTRIBUTING.md), fol
 
 ## License and Notices
 
-See [LICENSE](LICENSE) for the project license. Detection content and third-party materials may carry separate terms and attributions. Read [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the banner in each configuration before reuse. MITRE ATT&CK and Sysmon are trademarks or products of their respective owners; Sysmon Dynamix is independent and is not affiliated with or endorsed by MITRE or Microsoft.
+The Apache License 2.0 in [LICENSE](LICENSE) applies to original Sysmon Dynamix project contributions. Third-party and adapted content retains its own terms; read [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and each configuration banner before reuse. MITRE ATT&CK and Sysmon are trademarks or products of their respective owners; Sysmon Dynamix is independent and is not affiliated with or endorsed by MITRE or Microsoft.
 
 For communication, contact **sdx@marduk.io**.

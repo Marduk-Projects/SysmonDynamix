@@ -1,0 +1,190 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">regsvr32.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">regsvr32.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">rundll32.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">RUNDLL32.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">winhlp32.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">winhlp32.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">certutil.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">CertUtil.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">msbuild.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">MSBuild.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">cmd.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">Cmd.Exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="contains">powershell</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">PowerShell.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">pwsh.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">pwsh.dll</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">wmic.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">wmic.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">mshta.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">cscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">MSHTA.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">regsvr32.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">regsvr32.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">rundll32.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">RUNDLL32.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">winhlp32.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">winhlp32.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">certutil.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">CertUtil.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">msbuild.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">MSBuild.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">cmd.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">Cmd.Exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="contains">powershell</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">PowerShell.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">pwsh.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">pwsh.dll</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">wmic.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">wmic.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <Image name="technique_id=T1055,technique_name=Process Injection" condition="image">mshta.exe</Image>
+        </Rule>
+        <Rule name="Wscript Or Cscript Suspicious Child Process" groupRelation="and">
+          <ParentImage name="technique_id=T1055,technique_name=Process Injection" condition="image">wscript.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1055,technique_name=Process Injection" condition="is">MSHTA.EXE</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

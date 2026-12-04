@@ -1,0 +1,35 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <RawAccessRead onmatch="include">
+        <Rule name="Windows Raw Access To Master Boot Record Drive" groupRelation="and">
+          <Device name="technique_id=T1561.002,technique_name=Disk Structure Wipe" condition="is">\\Device\\Harddisk0\\DR0</Device>
+          <Image name="technique_id=T1561.002,technique_name=Disk Structure Wipe" condition="not begin with">C:\Windows\System32\</Image>
+          <Image name="technique_id=T1561.002,technique_name=Disk Structure Wipe" condition="not begin with">C:\Windows\SysWOW64\</Image>
+        </Rule>
+      </RawAccessRead>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

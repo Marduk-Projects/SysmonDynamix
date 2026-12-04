@@ -1,0 +1,48 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Windows CAB File on Disk" groupRelation="and">
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Users\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="excludes">\AppData\Local\Microsoft\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="excludes">\Windows Kits\10\ADK\Installers\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Program Files (x86)\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Program Files\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\ProgramData\Microsoft\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\ProgramData\Package Cache\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Windows\appcompat\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Windows\Logs\CBS\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Windows\servicing\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Windows\SoftwareDistribution\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Windows\System32\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Windows\SystemApps\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Windows\SysWOW64\</TargetFilename>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="not begin with">C:\Windows\WinSxS\</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

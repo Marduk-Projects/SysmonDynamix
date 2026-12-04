@@ -1,0 +1,39 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ImageLoad onmatch="include">
+        <Rule name="Windows Cloud Files Filter Loaded by Uncommon Process" groupRelation="and">
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="end with">\cldapi.dll</ImageLoaded>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="excludes any">box.exe;dropbox.exe;googledrivefs.exe;icloud.exe</Image>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="not begin with">C:\Windows\System32\</Image>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="not begin with">C:\Windows\Syswow64\</Image>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="not begin with">C:\Windows\WinSxS\</Image>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="is not">C:\Windows\explorer.exe</Image>
+          <Image name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="not end with">onedrive.exe</Image>
+        </Rule>
+      </ImageLoad>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

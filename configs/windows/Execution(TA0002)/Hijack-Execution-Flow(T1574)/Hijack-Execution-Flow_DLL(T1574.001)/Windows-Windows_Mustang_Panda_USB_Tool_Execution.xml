@@ -1,0 +1,187 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">atkexComSvcRes.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">atkexComSvcRes.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">AtlTraceTool8.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">AtlTraceTool8.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">browser.ex</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">CefSub.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">CefSub.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">dabs.ex</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">FacialFeatureDemo.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">FacialFeatureDemo.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="contains">GoogleUpdate</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">GUP.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">GUP.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">HPCustParticUI.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">HPCustParticUI.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">install_.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">mcsync.ex</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">melt_64.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">melt_64.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">mscorsvw.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">mscorsvw.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">OleView.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">OleView.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">piz.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">PlugInInstallerUtility2.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">PlugInInstallerUtility2.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">rar330.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">Samvd.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">scx.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">spoololk.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">Symantec.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">SymantecHp.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">Symantecs.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">Symantecsy.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">upservice.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">vivaldi.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <OriginalFileName name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="is">vivaldi.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">wsc_proxy.exe</Image>
+        </Rule>
+        <Rule name="Windows Mustang Panda USB Tool Execution" groupRelation="and">
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="not begin with">C:\</Image>
+          <Image name="technique_id=T1574.001,technique_name=DLL Side-Loading" condition="end with">ygfdt.exe</Image>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

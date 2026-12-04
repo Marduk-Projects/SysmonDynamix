@@ -1,0 +1,300 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <RegistryEvent onmatch="include">
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">AmSvc.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">cb.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">CETASvc.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">CNTAoSMgr.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">CrAmTray.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">CrsSvc.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">CybereasonAV.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">CylanceSvc.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">cyserver.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">CyveraService.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">CyvrFsFlt.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">EIConnector.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">ekrn.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">elastic-agent.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">elastic-endpoint.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">EndpointBasecamp.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">ExecutionPreventionSvc.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">filebeat.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">fortiedr.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">hurukai.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">LogProcessorService.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">MsMpEng.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">MsSense.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">Ntrtscan.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">PccNTMon.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">QualysAgent.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">RepMgr.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">RepUtils.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">RepUx.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">RepWAV.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">RepWSC.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SenseCncProxy.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SenseIR.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SenseNdr.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SenseSampleUploader.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SentinelAgent.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SentinelAgentWorker.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SentinelBrowserNativeHost.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SentinelHelperService.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SentinelServiceHost.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SentinelStaticEngine.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">SentinelStaticEngineScanner.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">sfc.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">TaniumClient.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">TaniumCX.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">TaniumDetectEngine.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">TMBMSRV.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">TmCCSF.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">TmListen.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">TmWSCSvc.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">Traps.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">winlogbeat.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">WSCommunicator.exe</Details>
+        </Rule>
+        <Rule name="Windows Filtering Platform Policy Added to Block EDR Process" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">\Parameters\FirewallPolicy\FirewallRules</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Action=Block;App=</Details>
+          <Details name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains">xagt.exe</Details>
+        </Rule>
+      </RegistryEvent>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

@@ -1,0 +1,228 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">mmc.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">mmc.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">mmc.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">mmc.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">mmc.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">cmd.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="contains any">powershell;pwsh</CommandLine>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">mmc.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">Cmd.Exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="contains any">powershell;pwsh</CommandLine>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">services.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">cmd.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="contains any">powershell;pwsh</CommandLine>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">services.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">Cmd.Exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="contains any">powershell;pwsh</CommandLine>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">cmd.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="contains any">powershell;pwsh</CommandLine>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">Cmd.Exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="contains any">powershell;pwsh</CommandLine>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wsmprovhost.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wsmprovhost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wsmprovhost.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wsmprovhost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wsmprovhost.exe</ParentImage>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">cmd.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="contains any">powershell;pwsh</CommandLine>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">wsmprovhost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">Cmd.Exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="contains any">powershell;pwsh</CommandLine>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes any">-k netsvcs;-s Schedule</ParentCommandLine>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes any">-k netsvcs;-s Schedule</ParentCommandLine>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes any">-k netsvcs;-s Schedule</ParentCommandLine>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes any">-k netsvcs;-s Schedule</ParentCommandLine>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes any">-k netsvcs;-s Schedule</ParentCommandLine>
+          <Image name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">cmd.exe</Image>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="contains any">powershell;pwsh</CommandLine>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+        <Rule name="Possible Lateral Movement PowerShell Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes any">-k netsvcs;-s Schedule</ParentCommandLine>
+          <OriginalFileName name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="is">Cmd.Exe</OriginalFileName>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="contains any">powershell;pwsh</CommandLine>
+          <CommandLine name="technique_id=T1059.001,technique_name=Command and Scripting Interpreter: PowerShell" condition="excludes">C:\Windows\CCM\</CommandLine>
+        </Rule>
+
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

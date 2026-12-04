@@ -1,0 +1,42 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows PuTTY Suite Utility Execution" groupRelation="or">
+          <Image name="technique_id=T1021.004,technique_name=Remote Services: SSH" condition="image">putty.exe</Image>
+          <Image name="technique_id=T1021.004,technique_name=Remote Services: SSH" condition="image">pscp.exe</Image>
+          <Image name="technique_id=T1021.004,technique_name=Remote Services: SSH" condition="image">plink.exe</Image>
+          <Image name="technique_id=T1021.004,technique_name=Remote Services: SSH" condition="image">psftp.exe</Image>
+          <Image name="technique_id=T1021.004,technique_name=Remote Services: SSH" condition="image">puttygen.exe</Image>
+          <OriginalFileName name="technique_id=T1021.004,technique_name=Remote Services: SSH" condition="is">PuTTY</OriginalFileName>
+          <OriginalFileName name="technique_id=T1021.004,technique_name=Remote Services: SSH" condition="is">PSCP</OriginalFileName>
+          <OriginalFileName name="technique_id=T1021.004,technique_name=Remote Services: SSH" condition="is">Plink</OriginalFileName>
+          <OriginalFileName name="technique_id=T1021.004,technique_name=Remote Services: SSH" condition="is">PSFTP</OriginalFileName>
+          <OriginalFileName name="technique_id=T1021.004,technique_name=Remote Services: SSH" condition="is">PuTTYgen</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

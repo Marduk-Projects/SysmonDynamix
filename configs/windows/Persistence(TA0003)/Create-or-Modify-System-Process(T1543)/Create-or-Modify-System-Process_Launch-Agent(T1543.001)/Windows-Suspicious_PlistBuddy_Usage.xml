@@ -1,0 +1,54 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Suspicious PlistBuddy Usage" groupRelation="and">
+          <Image name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="end with">PlistBuddy</Image>
+          <CommandLine name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="contains">LaunchAgents</CommandLine>
+        </Rule>
+        <Rule name="Suspicious PlistBuddy Usage" groupRelation="and">
+          <Image name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="end with">PlistBuddy</Image>
+          <CommandLine name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="contains">RunAtLoad</CommandLine>
+        </Rule>
+        <Rule name="Suspicious PlistBuddy Usage" groupRelation="and">
+          <Image name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="end with">PlistBuddy</Image>
+          <CommandLine name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="contains">true</CommandLine>
+        </Rule>
+        <Rule name="Suspicious PlistBuddy Usage" groupRelation="and">
+          <OriginalFileName name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="is">PlistBuddy</OriginalFileName>
+          <CommandLine name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="contains">LaunchAgents</CommandLine>
+        </Rule>
+        <Rule name="Suspicious PlistBuddy Usage" groupRelation="and">
+          <OriginalFileName name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="is">PlistBuddy</OriginalFileName>
+          <CommandLine name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="contains">RunAtLoad</CommandLine>
+        </Rule>
+        <Rule name="Suspicious PlistBuddy Usage" groupRelation="and">
+          <OriginalFileName name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="is">PlistBuddy</OriginalFileName>
+          <CommandLine name="technique_id=T1543.001,technique_name=Create or Modify System Process: Launch Agent" condition="contains">true</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

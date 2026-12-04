@@ -1,0 +1,46 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Ldifde Directory Object Behavior" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">ldifde.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">-i </CommandLine>
+        </Rule>
+        <Rule name="Windows Ldifde Directory Object Behavior" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">ldifde.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">-f </CommandLine>
+        </Rule>
+        <Rule name="Windows Ldifde Directory Object Behavior" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">ldifde.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">-i </CommandLine>
+        </Rule>
+        <Rule name="Windows Ldifde Directory Object Behavior" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">ldifde.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">-f </CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

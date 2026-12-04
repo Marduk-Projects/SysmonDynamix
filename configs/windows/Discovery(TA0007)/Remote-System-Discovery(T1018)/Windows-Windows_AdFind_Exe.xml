@@ -1,0 +1,156 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <Image name="technique_id=T1018,technique_name=Remote System Discovery" condition="image">AdFind.exe</Image>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <OriginalFileName name="technique_id=T1018,technique_name=Remote System Discovery" condition="is">AdFind.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -f </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">objectcategory=</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /f</CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">objectcategory=</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -gcb </CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /gcb </CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -gcb </CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /gcb </CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">trustdmp</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">dclist</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">dcdmp</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">adobjcnt</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">adamobjcnt</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">sdump</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">exchaddresses</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">getacl</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">domainlist</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">export_user</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">export_group</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> -sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">admincountdmp</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">trustdmp</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">dclist</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">dcdmp</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">adobjcnt</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">adamobjcnt</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">sdump</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">exchaddresses</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">getacl</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">domainlist</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">export_user</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">export_group</CommandLine>
+        </Rule>
+        <Rule name="Windows AdFind Exe" groupRelation="and">
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains"> /sc </CommandLine>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains">admincountdmp</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

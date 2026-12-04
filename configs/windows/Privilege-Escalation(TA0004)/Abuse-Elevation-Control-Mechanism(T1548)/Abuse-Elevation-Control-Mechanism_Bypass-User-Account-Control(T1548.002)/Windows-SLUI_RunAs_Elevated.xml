@@ -1,0 +1,40 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="SLUI RunAs Elevated" groupRelation="and">
+          <Image name="technique_id=T1548.002,technique_name=Abuse Elevation Control Mechanism: Bypass User Account Control" condition="image">slui.exe</Image>
+          <CommandLine name="technique_id=T1548.002,technique_name=Abuse Elevation Control Mechanism: Bypass User Account Control" condition="contains">-verb</CommandLine>
+          <CommandLine name="technique_id=T1548.002,technique_name=Abuse Elevation Control Mechanism: Bypass User Account Control" condition="contains">runas</CommandLine>
+        </Rule>
+        <Rule name="SLUI RunAs Elevated" groupRelation="and">
+          <OriginalFileName name="technique_id=T1548.002,technique_name=Abuse Elevation Control Mechanism: Bypass User Account Control" condition="is">slui.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1548.002,technique_name=Abuse Elevation Control Mechanism: Bypass User Account Control" condition="contains">-verb</CommandLine>
+          <CommandLine name="technique_id=T1548.002,technique_name=Abuse Elevation Control Mechanism: Bypass User Account Control" condition="contains">runas</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

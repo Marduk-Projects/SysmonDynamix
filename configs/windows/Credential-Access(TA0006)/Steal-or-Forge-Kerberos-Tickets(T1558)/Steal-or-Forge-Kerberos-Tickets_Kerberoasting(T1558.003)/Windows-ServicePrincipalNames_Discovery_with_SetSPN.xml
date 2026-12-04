@@ -1,0 +1,62 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="ServicePrincipalNames Discovery with SetSPN" groupRelation="and">
+          <Image name="technique_id=T1558.003,technique_name=Kerberoasting" condition="image">setspn.exe</Image>
+          <CommandLine name="technique_id=T1558.003,technique_name=Kerberoasting" condition="contains all">-t;-f</CommandLine>
+        </Rule>
+        <Rule name="ServicePrincipalNames Discovery with SetSPN" groupRelation="and">
+          <OriginalFileName name="technique_id=T1558.003,technique_name=Kerberoasting" condition="is">setspn.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1558.003,technique_name=Kerberoasting" condition="contains all">-t;-f</CommandLine>
+        </Rule>
+        <Rule name="ServicePrincipalNames Discovery with SetSPN" groupRelation="and">
+          <Image name="technique_id=T1558.003,technique_name=Kerberoasting" condition="image">setspn.exe</Image>
+          <CommandLine name="technique_id=T1558.003,technique_name=Kerberoasting" condition="contains all">-q;/</CommandLine>
+        </Rule>
+        <Rule name="ServicePrincipalNames Discovery with SetSPN" groupRelation="and">
+          <OriginalFileName name="technique_id=T1558.003,technique_name=Kerberoasting" condition="is">setspn.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1558.003,technique_name=Kerberoasting" condition="contains all">-q;/</CommandLine>
+        </Rule>
+        <Rule name="ServicePrincipalNames Discovery with SetSPN" groupRelation="and">
+          <Image name="technique_id=T1558.003,technique_name=Kerberoasting" condition="image">setspn.exe</Image>
+          <CommandLine name="technique_id=T1558.003,technique_name=Kerberoasting" condition="contains">-q</CommandLine>
+        </Rule>
+        <Rule name="ServicePrincipalNames Discovery with SetSPN" groupRelation="and">
+          <OriginalFileName name="technique_id=T1558.003,technique_name=Kerberoasting" condition="is">setspn.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1558.003,technique_name=Kerberoasting" condition="contains">-q</CommandLine>
+        </Rule>
+        <Rule name="ServicePrincipalNames Discovery with SetSPN" groupRelation="and">
+          <Image name="technique_id=T1558.003,technique_name=Kerberoasting" condition="image">setspn.exe</Image>
+          <CommandLine name="technique_id=T1558.003,technique_name=Kerberoasting" condition="contains">-s</CommandLine>
+        </Rule>
+        <Rule name="ServicePrincipalNames Discovery with SetSPN" groupRelation="and">
+          <OriginalFileName name="technique_id=T1558.003,technique_name=Kerberoasting" condition="is">setspn.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1558.003,technique_name=Kerberoasting" condition="contains">-s</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

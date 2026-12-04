@@ -1,0 +1,217 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <RegistryEvent onmatch="include">
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=SYMANTEC</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=MCAFEE</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=KASPERSKY</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=BLEEPING COMPUTER</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=PANDA SECURITY</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=SYSTWEAK SOFTWARE</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=TREND MICRO</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=AVAST</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=GRIDINSOFT</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=MICROSOFT</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=NANO SECURITY</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=SUPERANTISPYWARE.COM</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=DOCTOR WEB</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=MALWAREBYTES</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=ESET</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=AVIRA</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Group Policy Objects\</TargetObject>
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">}Machine\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=WEBROOT</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=SYMANTEC</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=MCAFEE</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=KASPERSKY</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=BLEEPING COMPUTER</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=PANDA SECURITY</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=SYSTWEAK SOFTWARE</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=TREND MICRO</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=AVAST</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=GRIDINSOFT</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=MICROSOFT</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=NANO SECURITY</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=SUPERANTISPYWARE.COM</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=DOCTOR WEB</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=MALWAREBYTES</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=ESET</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=AVIRA</Details>
+        </Rule>
+        <Rule name="Windows Impair Defense Deny Security Software With Applocker" groupRelation="and">
+          <TargetObject name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">\Software\Policies\Microsoft\Windows\SrpV2</TargetObject>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">Action="Deny"</Details>
+          <Details name="technique_id=T1562.001,technique_name=Impair Defenses: Disable or Modify Tools" condition="contains">O=WEBROOT</Details>
+        </Rule>
+      </RegistryEvent>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

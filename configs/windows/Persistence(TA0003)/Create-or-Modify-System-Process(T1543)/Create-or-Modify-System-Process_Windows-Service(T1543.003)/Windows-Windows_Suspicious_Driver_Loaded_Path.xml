@@ -1,0 +1,45 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <DriverLoad onmatch="include">
+        <Rule name="Windows Suspicious Driver Loaded Path" groupRelation="or">
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\windows\fonts\</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\users\public\</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\windows\debug\</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\Users\Administrator\Music\</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">Recycle.bin</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\Windows\Media\</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\Windows\repair\</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\PerfLogs\</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\Windows\Prefetch\</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\Windows\Cursors\</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\temp\</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\download</ImageLoaded>
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Windows Service" condition="contains">\appdata\</ImageLoaded>
+        </Rule>
+      </DriverLoad>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

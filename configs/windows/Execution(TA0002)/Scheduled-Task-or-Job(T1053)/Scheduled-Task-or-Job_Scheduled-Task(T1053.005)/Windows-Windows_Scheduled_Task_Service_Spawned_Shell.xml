@@ -1,0 +1,110 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">bash.exe</Image>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">bash.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">cmd.exe</Image>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">Cmd.Exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">cscript.exe</Image>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">cscript.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">ksh.exe</Image>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">powershell.exe</Image>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">PowerShell.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">pwsh.exe</Image>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">pwsh.dll</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">scrcons.exe</Image>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">sh.exe</Image>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">wscript.exe</Image>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <OriginalFileName name="technique_id=T1053.005,technique_name=Scheduled Task" condition="is">wscript.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Scheduled Task Service Spawned Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">svchost.exe</ParentImage>
+          <ParentCommandLine name="technique_id=T1053.005,technique_name=Scheduled Task" condition="contains all">-k;netsvcs;-p;-s;Schedule</ParentCommandLine>
+          <Image name="technique_id=T1053.005,technique_name=Scheduled Task" condition="image">zsh.exe</Image>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

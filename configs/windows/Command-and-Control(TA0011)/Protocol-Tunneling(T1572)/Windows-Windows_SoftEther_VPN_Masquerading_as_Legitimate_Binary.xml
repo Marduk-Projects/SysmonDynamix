@@ -1,0 +1,48 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows SoftEther VPN Masquerading as Legitimate Binary" groupRelation="and">
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="end with">conhost.exe</Image>
+          <Company name="technique_id=T1036,technique_name=Masquerading" condition="contains">SoftEther</Company>
+        </Rule>
+        <Rule name="Windows SoftEther VPN Masquerading as Legitimate Binary" groupRelation="and">
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="end with">dllhost.exe</Image>
+          <Company name="technique_id=T1036,technique_name=Masquerading" condition="contains">SoftEther</Company>
+        </Rule>
+        <Rule name="Windows SoftEther VPN Masquerading as Legitimate Binary" groupRelation="and">
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="end with">conhost.exe</Image>
+          <OriginalFileName name="technique_id=T1036,technique_name=Masquerading" condition="begin with">vpnbridge</OriginalFileName>
+          <OriginalFileName name="technique_id=T1036,technique_name=Masquerading" condition="end with">.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows SoftEther VPN Masquerading as Legitimate Binary" groupRelation="and">
+          <Image name="technique_id=T1036,technique_name=Masquerading" condition="end with">dllhost.exe</Image>
+          <OriginalFileName name="technique_id=T1036,technique_name=Masquerading" condition="begin with">vpnbridge</OriginalFileName>
+          <OriginalFileName name="technique_id=T1036,technique_name=Masquerading" condition="end with">.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

@@ -1,0 +1,78 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <CreateRemoteThread onmatch="include">
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\calc.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\CalculatorApp.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\cmd.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\dxdiag.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\explorer.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\mobsync.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\msra.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\notepad.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\OneDriveSetup.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\ping.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\powershell.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\rdpclip.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\Taskmgr.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\wermgr.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\win32calc.exe</TargetImage>
+        </Rule>
+        <Rule name="Windows Process Injection Remote Thread" groupRelation="and">
+          <TargetImage name="technique_id=T1055.002,technique_name=Process Injection: Portable Executable Injection" condition="end with">\xwizard.exe</TargetImage>
+        </Rule>
+      </CreateRemoteThread>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

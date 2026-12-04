@@ -1,0 +1,39 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessAccess onmatch="include">
+        <Rule name="Windows Access Token Manipulation Winlogon Duplicate Token Handle" groupRelation="and">
+          <TargetImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="end with">:\Windows\system32\winlogon.exe</TargetImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="is not">C:\Windows\system32\LogonUI.exe</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="is not">C:\Windows\system32\lsass.exe</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="is not">C:\Windows\system32\smss.exe</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="is not">C:\Windows\system32\svchost.exe</SourceImage>
+          <SourceImage name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="is not">C:\Windows\system32\wbem\wmiprvse.exe</SourceImage>
+          <GrantedAccess name="technique_id=T1134.001,technique_name=Access Token Manipulation: Token Impersonation/Theft" condition="is">0x1040</GrantedAccess>
+        </Rule>
+      </ProcessAccess>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

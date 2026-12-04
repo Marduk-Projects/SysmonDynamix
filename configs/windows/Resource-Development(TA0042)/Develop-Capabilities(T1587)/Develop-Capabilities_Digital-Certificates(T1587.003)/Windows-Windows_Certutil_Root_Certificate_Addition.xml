@@ -1,0 +1,140 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <Image name="technique_id=T1587.003,technique_name=Digital Certificates" condition="end with">certutil.exe</Image>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">:\PerfLogs\</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <Image name="technique_id=T1587.003,technique_name=Digital Certificates" condition="end with">certutil.exe</Image>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">:\Windows\Temp\</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <Image name="technique_id=T1587.003,technique_name=Digital Certificates" condition="end with">certutil.exe</Image>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">\AppData\Local\Temp\</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <Image name="technique_id=T1587.003,technique_name=Digital Certificates" condition="end with">certutil.exe</Image>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">\ProgramData\</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <Image name="technique_id=T1587.003,technique_name=Digital Certificates" condition="end with">certutil.exe</Image>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">\Users\Public\</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <Image name="technique_id=T1587.003,technique_name=Digital Certificates" condition="end with">certutil.exe</Image>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">%AppData%</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <Image name="technique_id=T1587.003,technique_name=Digital Certificates" condition="end with">certutil.exe</Image>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">%Public%</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <Image name="technique_id=T1587.003,technique_name=Digital Certificates" condition="end with">certutil.exe</Image>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">%Temp%</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <Image name="technique_id=T1587.003,technique_name=Digital Certificates" condition="end with">certutil.exe</Image>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">%tmp%</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <OriginalFileName name="technique_id=T1587.003,technique_name=Digital Certificates" condition="is">CertUtil.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">:\PerfLogs\</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <OriginalFileName name="technique_id=T1587.003,technique_name=Digital Certificates" condition="is">CertUtil.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">:\Windows\Temp\</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <OriginalFileName name="technique_id=T1587.003,technique_name=Digital Certificates" condition="is">CertUtil.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">\AppData\Local\Temp\</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <OriginalFileName name="technique_id=T1587.003,technique_name=Digital Certificates" condition="is">CertUtil.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">\ProgramData\</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <OriginalFileName name="technique_id=T1587.003,technique_name=Digital Certificates" condition="is">CertUtil.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">\Users\Public\</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <OriginalFileName name="technique_id=T1587.003,technique_name=Digital Certificates" condition="is">CertUtil.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">%AppData%</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <OriginalFileName name="technique_id=T1587.003,technique_name=Digital Certificates" condition="is">CertUtil.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">%Public%</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <OriginalFileName name="technique_id=T1587.003,technique_name=Digital Certificates" condition="is">CertUtil.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">%Temp%</CommandLine>
+        </Rule>
+        <Rule name="Windows Certutil Root Certificate Addition" groupRelation="and">
+          <OriginalFileName name="technique_id=T1587.003,technique_name=Digital Certificates" condition="is">CertUtil.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">-addstore</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">root</CommandLine>
+          <CommandLine name="technique_id=T1587.003,technique_name=Digital Certificates" condition="contains">%tmp%</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

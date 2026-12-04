@@ -1,0 +1,46 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Impair Defense Add Xml Applocker Rules" groupRelation="and">
+          <Image name="technique_id=T1685,technique_name=Access Token Manipulation" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Import-Module Applocker;Set-AppLockerPolicy ;-XMLPolicy </CommandLine>
+        </Rule>
+        <Rule name="Windows Impair Defense Add Xml Applocker Rules" groupRelation="and">
+          <OriginalFileName name="technique_id=T1685,technique_name=Access Token Manipulation" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Import-Module Applocker;Set-AppLockerPolicy ;-XMLPolicy </CommandLine>
+        </Rule>
+        <Rule name="Windows Impair Defense Add Xml Applocker Rules" groupRelation="and">
+          <Image name="technique_id=T1685,technique_name=Access Token Manipulation" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Import-Module Applocker;Set-AppLockerPolicy ;-XMLPolicy </CommandLine>
+        </Rule>
+        <Rule name="Windows Impair Defense Add Xml Applocker Rules" groupRelation="and">
+          <OriginalFileName name="technique_id=T1685,technique_name=Access Token Manipulation" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1685,technique_name=Access Token Manipulation" condition="contains all">Import-Module Applocker;Set-AppLockerPolicy ;-XMLPolicy </CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

@@ -1,0 +1,466 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Regsvcs.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">Regsvcs.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Ftp.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">ftp.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">OfflineScannerShell.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Rasautou.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">RASAUTOU.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Schtasks.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">schtasks.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Xwizard.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">xwizard.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Dllhost.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">dllhost.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Pnputil.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">pnputil.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Atbroker.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">AtBroker.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Pcwrun.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">pcwrun.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Ttdinject.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">TTDInject.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Mshta.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">MSHTA.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Bitsadmin.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">bitsadmin.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Certoc.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">CertOC.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Ieexec.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">IEEXEC.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Microsoft.Workflow.Compiler.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">Microsoft.Workflow.Compiler.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Runscripthelper.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">runscripthelper.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Forfiles.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">forfiles.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Msbuild.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">MSBuild.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Register-cimprovider.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">register-cimprovider.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Tttracer.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">TTTracer.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Ie4uinit.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">ie4uinit.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Bash.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">Bash.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Hh.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">HH.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">SettingSyncHost.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">SettingSyncHost.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Cmstp.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">CMSTP.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Mmc.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">mmc.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Stordiag.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">stordiag.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Scriptrunner.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">ScriptRunner.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Odbcconf.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">odbcconf.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Extexport.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">EXTEXPORT.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Msdt.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">msdt.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">WorkFolders.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">WorkFolders.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Diskshadow.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">diskshadow.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Mavinject.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">MAVINJECT.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Regasm.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">RegAsm.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Gpscript.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">GPSCRIPT.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Rundll32.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">RUNDLL32.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Regsvr32.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">REGSVR32.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Msiexec.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">msiexec.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Wuauclt.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">wuauclt.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Presentationhost.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">PresentationHost.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Wmic.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">wmic.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Runonce.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">RUNONCE.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Syncappvpublishingserver.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">SyncAppvPublishingServer.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Verclsid.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">VERCLSID.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Infdefaultinstall.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">InfDefaultInstall.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Explorer.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">EXPLORER.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Installutil.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">InstallUtil.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Netsh.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">netsh.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Wab.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">WAB.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Dnscmd.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">dnscmd.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">At.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">AT.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Pcalua.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">pcalua.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <Image name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">Msconfig.exe</Image>
+        </Rule>
+        <Rule name="Wmiprvse LOLBAS Execution Process Spawn" groupRelation="and">
+          <ParentImage name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="image">wmiprvse.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1047,technique_name=Windows Management Instrumentation" condition="is">msconfig.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

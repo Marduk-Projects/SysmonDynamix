@@ -1,0 +1,142 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">iwr </CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">iwr </CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">Invoke-WebRequest</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">Invoke-WebRequest</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">wget </CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">wget </CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">curl</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">curl</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadData</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadData</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">powershell.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">iwr </CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">iwr </CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">Invoke-WebRequest</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">Invoke-WebRequest</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">wget </CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">wget </CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">curl</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">curl</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadData</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadData</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadFile</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="image">pwsh.exe</Image>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString</CommandLine>
+        </Rule>
+        <Rule name="Windows File Download Via PowerShell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="is">pwsh.dll</OriginalFileName>
+          <CommandLine name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">.DownloadString</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

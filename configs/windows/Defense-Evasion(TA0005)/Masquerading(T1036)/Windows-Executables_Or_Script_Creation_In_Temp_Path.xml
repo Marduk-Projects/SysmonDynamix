@@ -1,0 +1,90 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.bat</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.cmd</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.com</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.dll</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.exe</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.js</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.msc</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.pif</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.ps1</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.sys</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.vbe</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+        <Rule name="Executables Or Script Creation In Temp Path" groupRelation="and">
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="end with">.vbs</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="contains any">:\Temp\;:\Windows\Temp\;\AppData\Local\Temp\</TargetFilename>
+          <TargetFilename name="technique_id=T1036,technique_name=Masquerading" condition="excludes">__PSScriptPolicyTest_</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

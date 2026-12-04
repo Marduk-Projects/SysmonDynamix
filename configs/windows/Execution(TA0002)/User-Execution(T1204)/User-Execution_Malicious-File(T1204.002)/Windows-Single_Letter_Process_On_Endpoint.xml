@@ -1,0 +1,142 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Single Letter Process On Endpoint" groupRelation="or">
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">_.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">-.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">,.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">;.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">!.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">&apos;.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">(.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">).exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">@.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">&amp;.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">#.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">%.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">`.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">^.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">+.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">=.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">~.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">$.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">0.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">1.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">2.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">3.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">4.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">5.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">6.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">7.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">8.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">9.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">a.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">b.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">c.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">d.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">e.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">f.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">g.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">h.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">i.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">j.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">k.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">l.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">m.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">N.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">o.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">p.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">q.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">r.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">s.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">t.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">u.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">v.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">w.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">x.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">y.exe</Image>
+          <Image name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="image">z.exe</Image>
+        </Rule>
+        <Rule name="Single Letter Process On Endpoint" groupRelation="or">
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">_.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">-.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">,.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">;.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">!.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">&apos;.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">(.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">).exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">@.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">&amp;.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">#.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">%.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">`.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">^.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">+.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">=.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">~.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">$.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">0.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">1.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">2.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">3.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">4.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">5.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">6.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">7.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">8.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">9.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">a.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">b.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">c.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">d.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">e.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">f.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">g.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">h.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">i.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">j.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">k.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">l.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">m.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">N.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">o.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">p.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">q.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">r.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">s.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">t.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">u.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">v.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">w.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">x.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">y.exe</OriginalFileName>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=User Execution: Malicious File" condition="is">z.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

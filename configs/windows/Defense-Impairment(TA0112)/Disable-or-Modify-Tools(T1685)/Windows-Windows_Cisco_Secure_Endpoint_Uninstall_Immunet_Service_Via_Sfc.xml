@@ -1,0 +1,46 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Cisco Secure Endpoint Uninstall Immunet Service Via Sfc" groupRelation="and">
+          <Image name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="image">sfc.exe</Image>
+          <Image name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="not begin with">C:\Windows\System32\</Image>
+          <Image name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="not begin with">C:\Windows\SysWOW64\</Image>
+          <Image name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="not begin with">C:\Windows\WinSxS\</Image>
+          <CommandLine name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="contains"> -u</CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="excludes"> -unblock </CommandLine>
+        </Rule>
+        <Rule name="Windows Cisco Secure Endpoint Uninstall Immunet Service Via Sfc" groupRelation="and">
+          <OriginalFileName name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="is">sfc.exe</OriginalFileName>
+          <Image name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="not begin with">C:\Windows\System32\</Image>
+          <Image name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="not begin with">C:\Windows\SysWOW64\</Image>
+          <Image name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="not begin with">C:\Windows\WinSxS\</Image>
+          <CommandLine name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="contains"> -u</CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="excludes"> -unblock </CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

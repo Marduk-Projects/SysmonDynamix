@@ -1,0 +1,91 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <Image name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="end with">powershell.exe</Image>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Add-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-Exclusion</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <Image name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="end with">powershell.exe</Image>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Add-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-ControlledFolderAccessAllowedApplications</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <Image name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="end with">powershell.exe</Image>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Add-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-AttackSurfaceReductionOnlyExclusions</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <Image name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="end with">powershell.exe</Image>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Set-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-Exclusion</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <Image name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="end with">powershell.exe</Image>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Set-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-ControlledFolderAccessAllowedApplications</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <Image name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="end with">powershell.exe</Image>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Set-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-AttackSurfaceReductionOnlyExclusions</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <OriginalFileName name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Add-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-Exclusion</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <OriginalFileName name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Add-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-ControlledFolderAccessAllowedApplications</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <OriginalFileName name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Add-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-AttackSurfaceReductionOnlyExclusions</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <OriginalFileName name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Set-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-Exclusion</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <OriginalFileName name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Set-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-ControlledFolderAccessAllowedApplications</CommandLine>
+        </Rule>
+        <Rule name="Add or Set Windows Defender Exclusion" groupRelation="and">
+          <OriginalFileName name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="is">PowerShell.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">Set-MpPreference </CommandLine>
+          <CommandLine name="technique_id=T1685,technique_name=Add or Set Windows Defender Exclusion" condition="contains">-AttackSurfaceReductionOnlyExclusions</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

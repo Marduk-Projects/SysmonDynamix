@@ -1,0 +1,186 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ImageLoad onmatch="include">
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">EQNEDT32.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">EQNEDT32.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">EQNEDT32.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">excel.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">excel.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">excel.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">Graph.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">Graph.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">Graph.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">msaccess.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">msaccess.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">msaccess.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">mspub.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">mspub.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">mspub.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenote.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenote.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenote.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenoteim.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenoteim.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenoteim.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenotem.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenotem.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenotem.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">outlook.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">outlook.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">outlook.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">powerpnt.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">powerpnt.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">powerpnt.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">visio.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">visio.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">visio.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">winproj.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">winproj.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">winproj.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">winword.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7INTL.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">winword.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBE7.DLL</ImageLoaded>
+        </Rule>
+        <Rule name="Windows Office Product Loading VBE7 DLL" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">winword.exe</Image>
+          <ImageLoaded name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">\VBEUI.DLL</ImageLoaded>
+        </Rule>
+      </ImageLoad>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

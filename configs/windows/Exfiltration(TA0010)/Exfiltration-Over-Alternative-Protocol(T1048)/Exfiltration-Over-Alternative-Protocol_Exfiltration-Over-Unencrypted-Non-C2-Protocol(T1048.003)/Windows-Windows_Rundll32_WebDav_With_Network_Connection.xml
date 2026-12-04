@@ -1,0 +1,60 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Rundll32 WebDav With Network Connection" groupRelation="and">
+          <ParentImage name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="image">rundll32.exe</Image>
+          <CommandLine name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="contains all">\windows\system32\davclnt.dll;davsetcookie</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 WebDav With Network Connection" groupRelation="and">
+          <ParentImage name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="contains all">\windows\system32\davclnt.dll;davsetcookie</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 WebDav With Network Connection" groupRelation="and">
+          <ParentImage name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="image">svchost.exe</ParentImage>
+          <Image name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="image">rundll32.exe</Image>
+          <CommandLine name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="contains all">\windows\syswow64\davclnt.dll;davsetcookie</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 WebDav With Network Connection" groupRelation="and">
+          <ParentImage name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="image">svchost.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="contains all">\windows\syswow64\davclnt.dll;davsetcookie</CommandLine>
+        </Rule>
+      </ProcessCreate>
+      <NetworkConnect onmatch="include">
+        <Rule name="Windows Rundll32 WebDav With Network Connection" groupRelation="and">
+          <Image name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="image">rundll32.exe</Image>
+          <DestinationIp name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="excludes any">10.;172.16.;172.17.;172.18.;172.19.;172.20.;172.21.;172.22.;172.23.;172.24.;172.25.;172.26.;172.27.;172.28.;172.29.;172.30.;172.31.;192.168.</DestinationIp>
+        </Rule>
+        <Rule name="Windows Rundll32 WebDav With Network Connection" groupRelation="and">
+          <OriginalFileName name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <DestinationIp name="technique_id=T1048.003,technique_name=Exfiltration Over Unencrypted Non-C2 Protocol" condition="excludes any">10.;172.16.;172.17.;172.18.;172.19.;172.20.;172.21.;172.22.;172.23.;172.24.;172.25.;172.26.;172.27.;172.28.;172.29.;172.30.;172.31.;192.168.</DestinationIp>
+        </Rule>
+      </NetworkConnect>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

@@ -1,0 +1,46 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Netspy Network Scanner Execution" groupRelation="and">
+          <Image name="technique_id=T1018,technique_name=Remote System Discovery" condition="image">netspy.exe</Image>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains any">arpspy;icmpspy;pingspy;tcpspy;udpspy</CommandLine>
+        </Rule>
+        <Rule name="Windows Netspy Network Scanner Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1018,technique_name=Remote System Discovery" condition="is">netspy.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains any">arpspy;icmpspy;pingspy;tcpspy;udpspy</CommandLine>
+        </Rule>
+        <Rule name="Windows Netspy Network Scanner Execution" groupRelation="and">
+          <Image name="technique_id=T1018,technique_name=Remote System Discovery" condition="image">netspy.exe</Image>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains any"> as ; as$; as ; is ; is$; ps ; ps$; ts ; ts$; us ; us$</CommandLine>
+        </Rule>
+        <Rule name="Windows Netspy Network Scanner Execution" groupRelation="and">
+          <OriginalFileName name="technique_id=T1018,technique_name=Remote System Discovery" condition="is">netspy.exe</OriginalFileName>
+          <CommandLine name="technique_id=T1018,technique_name=Remote System Discovery" condition="contains any"> as ; as$; as ; is ; is$; ps ; ps$; ts ; ts$; us ; us$</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

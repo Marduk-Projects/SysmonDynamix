@@ -1,0 +1,40 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Detect SharpHound File Modifications" groupRelation="or">
+          <TargetFilename name="technique_id=T1482,technique_name=Domain Trust Discovery" condition="end with">bloodhound.zip</TargetFilename>
+          <TargetFilename name="technique_id=T1482,technique_name=Domain Trust Discovery" condition="end with">_computers.json</TargetFilename>
+          <TargetFilename name="technique_id=T1482,technique_name=Domain Trust Discovery" condition="end with">_gpos.json</TargetFilename>
+          <TargetFilename name="technique_id=T1482,technique_name=Domain Trust Discovery" condition="end with">_domains.json</TargetFilename>
+          <TargetFilename name="technique_id=T1482,technique_name=Domain Trust Discovery" condition="end with">_users.json</TargetFilename>
+          <TargetFilename name="technique_id=T1482,technique_name=Domain Trust Discovery" condition="end with">_groups.json</TargetFilename>
+          <TargetFilename name="technique_id=T1482,technique_name=Domain Trust Discovery" condition="end with">_ous.json</TargetFilename>
+          <TargetFilename name="technique_id=T1482,technique_name=Domain Trust Discovery" condition="end with">_containers.json</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

@@ -1,0 +1,50 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Windows MOVEit Transfer Writing ASPX" groupRelation="and">
+          <TargetFilename name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains">\MOVEitTransfer\wwwroot\</TargetFilename>
+          <TargetFilename name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="end with">.ashx</TargetFilename>
+        </Rule>
+        <Rule name="Windows MOVEit Transfer Writing ASPX" groupRelation="and">
+          <TargetFilename name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains">\MOVEitTransfer\wwwroot\</TargetFilename>
+          <TargetFilename name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="end with">.asp</TargetFilename>
+        </Rule>
+        <Rule name="Windows MOVEit Transfer Writing ASPX" groupRelation="and">
+          <TargetFilename name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains">\MOVEitTransfer\wwwroot\</TargetFilename>
+          <TargetFilename name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="end with">.aspx</TargetFilename>
+        </Rule>
+        <Rule name="Windows MOVEit Transfer Writing ASPX" groupRelation="and">
+          <TargetFilename name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains">\MOVEitTransfer\wwwroot\</TargetFilename>
+          <TargetFilename name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="end with">.aspx.cs</TargetFilename>
+        </Rule>
+        <Rule name="Windows MOVEit Transfer Writing ASPX" groupRelation="and">
+          <TargetFilename name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains">\MOVEitTransfer\wwwroot\</TargetFilename>
+          <TargetFilename name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="end with">.aspx.vb</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

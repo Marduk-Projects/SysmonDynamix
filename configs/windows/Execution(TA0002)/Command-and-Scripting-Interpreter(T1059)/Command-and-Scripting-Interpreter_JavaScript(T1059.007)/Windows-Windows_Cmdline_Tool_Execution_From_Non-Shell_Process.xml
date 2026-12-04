@@ -1,0 +1,138 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <Image name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="image">ipconfig.exe</Image>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is">ipconfig.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <Image name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="image">systeminfo.exe</Image>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is">systeminfo.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <Image name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="image">net1.exe</Image>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is">net1.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <Image name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="image">arp.exe</Image>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is">arp.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <Image name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="image">nslookup.exe</Image>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is">nslookup.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <Image name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="image">route.exe</Image>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is">route.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <Image name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="image">netstat.exe</Image>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is">netstat.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <Image name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="image">hostname.exe</Image>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is">hostname.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <Image name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="image">whoami.exe</Image>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+        <Rule name="Windows Cmdline Tool Execution From Non-Shell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is">whoami.exe</OriginalFileName>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;explorer.exe</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="is not">-</ParentImage>
+          <ParentImage name="technique_id=T1059.007,technique_name=Command and Scripting Interpreter: JavaScript" condition="excludes">unknown</ParentImage>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

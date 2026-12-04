@@ -1,0 +1,200 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">winword.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">winword.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">excel.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">excel.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">powerpnt.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">powerpnt.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">mspub.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">mspub.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">visio.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">visio.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">wordpad.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">wordpad.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">wordview.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">wordview.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenote.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">onenote.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenotem.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">onenotem.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenoteviewer.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">onenoteviewer.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenoteim.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">onenoteim.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">msaccess.exe</Image>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">msaccess.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+      <FileCreate onmatch="include">
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">winword.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">winword.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">excel.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">excel.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">powerpnt.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">powerpnt.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">mspub.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">mspub.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">visio.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">visio.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">wordpad.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">wordpad.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">wordview.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">wordview.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenote.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenote.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenotem.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenotem.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenoteviewer.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenoteviewer.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenoteim.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">onenoteim.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">msaccess.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.cab</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Cab or Inf File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">msaccess.exe</Image>
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="end with">.inf</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

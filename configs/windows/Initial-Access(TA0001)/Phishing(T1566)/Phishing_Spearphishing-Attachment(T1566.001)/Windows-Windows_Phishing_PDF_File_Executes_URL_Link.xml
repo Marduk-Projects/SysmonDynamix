@@ -1,0 +1,78 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">AcroRd32.exe</ParentImage>
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">firefox.exe</Image>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">AcroRd32.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">firefox.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">AcroRd32.exe</ParentImage>
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">chrome.exe</Image>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">AcroRd32.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">chrome.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">AcroRd32.exe</ParentImage>
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">iexplore.exe</Image>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">AcroRd32.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">iexplore.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">FoxitPDFReader.exe</ParentImage>
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">firefox.exe</Image>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">FoxitPDFReader.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">firefox.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">FoxitPDFReader.exe</ParentImage>
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">chrome.exe</Image>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">FoxitPDFReader.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">chrome.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">FoxitPDFReader.exe</ParentImage>
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">iexplore.exe</Image>
+        </Rule>
+        <Rule name="Windows Phishing PDF File Executes URL Link" groupRelation="and">
+          <ParentImage name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="image">FoxitPDFReader.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="is">iexplore.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

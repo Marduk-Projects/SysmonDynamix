@@ -1,0 +1,108 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.doc.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.xls.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.ppt.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.htm.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.html.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.txt.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.pdf.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.docx.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.xlsx.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.pptx.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.one.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.bat.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.rtf.exe</Image>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.doc.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.xls.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.ppt.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.htm.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.html.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.txt.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.pdf.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.docx.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.xlsx.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.pptx.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.one.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.bat.exe</OriginalFileName>
+        </Rule>
+        <Rule name="Execution of File with Multiple Extensions" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="end with">.rtf.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

@@ -1,0 +1,54 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <RegistryEvent onmatch="include">
+        <Rule name="Disabling Defender Services" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="contains all">System\CurrentControlSet\Services\WdBoot;Start</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="is">DWORD (0x00000004)</Details>
+        </Rule>
+        <Rule name="Disabling Defender Services" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="contains all">System\CurrentControlSet\Services\WdFilter;Start</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="is">DWORD (0x00000004)</Details>
+        </Rule>
+        <Rule name="Disabling Defender Services" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="contains all">System\CurrentControlSet\Services\WdNisDrv;Start</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="is">DWORD (0x00000004)</Details>
+        </Rule>
+        <Rule name="Disabling Defender Services" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="contains all">System\CurrentControlSet\Services\WdNisSvc;Start</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="is">DWORD (0x00000004)</Details>
+        </Rule>
+        <Rule name="Disabling Defender Services" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="contains all">System\CurrentControlSet\Services\WinDefend;Start</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="is">DWORD (0x00000004)</Details>
+        </Rule>
+        <Rule name="Disabling Defender Services" groupRelation="and">
+          <TargetObject name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="contains all">System\CurrentControlSet\Services\SecurityHealthService;Start</TargetObject>
+          <Details name="technique_id=T1685,technique_name=Hijack Execution Flow" condition="is">DWORD (0x00000004)</Details>
+        </Rule>
+      </RegistryEvent>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

@@ -1,0 +1,146 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileDelete onmatch="include">
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.cmd</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.ini</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.gif</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.jpg</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.jpeg</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.db</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.ps1</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.doc</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.docx</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.xls</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.xlsx</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.ppt</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.pptx</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.bmp</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.zip</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.rar</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.7z</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.chm</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.png</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.log</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.vbs</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.js</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.vhd</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.bak</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.wbcat</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.bkf</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="contains">.backup</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.dsk</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+        <Rule name="Windows High File Deletion Frequency" groupRelation="and">
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="end with">.win</TargetFilename>
+          <TargetFilename name="technique_id=T1485,technique_name=Data Destruction" condition="excludes">\INetCache\Content.Outlook\</TargetFilename>
+        </Rule>
+      </FileDelete>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

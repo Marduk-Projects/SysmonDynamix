@@ -1,0 +1,133 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <RegistryEvent onmatch="include">
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders\</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders\</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\currentversion\run</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\CurrentVersion\Windows\Appinit_Dlls</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\CurrentVersion\Winlogon\Shell</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\CurrentVersion\Winlogon\Notify</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\CurrentVersion\Winlogon\Userinit</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\CurrentVersion\Winlogon\VmApplet</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\currentversion\policies\explorer\run</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\currentversion\runservices</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\SOFTWARE\Microsoft\Netsh\</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders\Common Startup</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\SharedTaskScheduler</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\Classes\htmlfile\shell\open\command</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">Microsoft\Windows NT\CurrentVersion\Image File Execution Options</TargetObject>
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="end with">Debugger</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\CurrentControlSet\Control\Lsa</TargetObject>
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="end with">Security Packages</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\CurrentControlSet\Control\Lsa\OSConfig</TargetObject>
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="end with">Security Packages</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\Microsoft\Windows NT\CurrentVersion\SilentProcessExit\</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\CurrentVersion\Windows</TargetObject>
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="end with">Load</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="end with">\CurrentVersion\Svchost</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\CurrentControlSet\Control\Session Manager</TargetObject>
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="end with">BootExecute</TargetObject>
+        </Rule>
+
+        <Rule name="Registry Keys Used For Persistence" groupRelation="and">
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="contains">\Software\Run</TargetObject>
+          <TargetObject name="technique_id=T1547.001,technique_name=Registry Run Keys / Startup Folder" condition="end with">auto_update</TargetObject>
+        </Rule>
+
+      </RegistryEvent>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

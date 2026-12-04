@@ -1,0 +1,262 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\PerfLogs\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\PerfLogs\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\ProgramData\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\ProgramData\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Recycle.bin\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Recycle.bin\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Users\Administrator\Music\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Users\Administrator\Music\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Users\Public\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Users\Public\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\Cursors\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\Cursors\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\debug\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\debug\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\fonts\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\fonts\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\INF\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\INF\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\Media\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\Media\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\Prefetch\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\Prefetch\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\repair\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\repair\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\Tasks\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Windows\Tasks\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Temp\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="contains">\Temp\</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">cmd.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">cmd.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">cscript.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">cscript.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">mshta.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">mshta.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">powershell.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">powershell.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">pwsh.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">pwsh.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">regsvr32.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">regsvr32.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <Image name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">rundll32.exe</Image>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">wscript.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+        <Rule name="Windows Rundll32 with Non-Standard File Extension" groupRelation="and">
+          <OriginalFileName name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="is">RUNDLL32.EXE</OriginalFileName>
+          <ParentImage name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="image">wscript.exe</ParentImage>
+          <CommandLine name="technique_id=T1218.011,technique_name=System Binary Proxy Execution: Rundll32" condition="excludes any">.cpl;.dll;.drv;.inf;.mui;.ocx</CommandLine>
+        </Rule>
+
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

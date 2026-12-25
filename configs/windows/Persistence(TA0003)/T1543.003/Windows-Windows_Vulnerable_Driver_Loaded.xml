@@ -1,0 +1,33 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <DriverLoad onmatch="include">
+        <Rule name="Windows Vulnerable Driver Loaded" groupRelation="or">
+          <ImageLoaded name="technique_id=T1543.003,technique_name=Create or Modify System Process: Windows Service" condition="end with">ADV64DRV.sys;Agent64.sys;ALSysIO64.sys;amifldrv64.sys;AsIO.sys;AsIO64.sys;asmmap64.sys;AsrAutoChkUpdDrv.sys;AsrDrv10.sys;AsrDrv101.sys;AsrIbDrv.sys;AsrOmgDrv.sys;AsrRapidStartDrv.sys;AsrSmartConnectDrv.sys;AsUpIO.sys;atillk64.sys;BS_Def64.sys;CITMDRV_AMD64.sys;CITMDRV_IA64.sys;cpuz_x64.sys;cpuz141.sys;dbutil_2_3.sys;Dh_Kernel_10.sys;Dh_Kernel.sys;gdrv.sys;GLCKIO2.sys;HOSTNT.sys;HwRwDrv.sys;inpoutx64.sys;iomem64.sys;Mhyprot2.sys;MsIo64.sys;msrhook.sys;NTIOLib.sys;OpenLibSys.sys;Se64a.sys;smep_capcom.sys;smep_namco.sys;SysInfo.sys;VProEventMonitor.sys;WCPU.sys;WINIODrv.sys;WinRing0.sys;physmem.sys;procexp152.sys;viraglt64.sys;vboxdrv.sys;rwdrv.sys;speedfan.sys;kprocesshacker.sys;sandra.sys;elbycdio.sys;goad.sys;aswsnx.sys;sandbox.sys;nicm.sys;nscm.sys;ncpl.sys;elrawdsk.sys;DBUtilDrv2.sys;BS_RCIO64.sys;mhyprot.sys;EneTechIo64.sys;amp.sys;EneIo64.sys;ATSZIO.sys;NalDrv.sys;DirectIo32.sys;DirectIo64.sys;AsUpIO64.sys;AsrDrv102.sys;AsrDrv103.sys;BSMEMx64.sys;BSMIXP64.sys;BSMIx64.sys;BS_Flash64.sys;BS_HWMIO64_W10.sys;BS_HWMIo64.sys;BS_I2c64.sys;GVCIDrv64.sys;HwOs2Ec10x64.sys;HwOs2Ec7x64.sys;NBIOLib_X64.sys;NCHGBIOS2x64.SYS;NTIOLib_X64.sys;PhlashNT.sys;Phymemx64.sys;UCOREW64.SYS;WinFlash64.sys;WinRing0x64.sys;dbk64.sys;mtcBSv64.sys;nvflash.sys;nvflsh64.sys;phymem64.sys;rtkio64.sys;rtkiow10x64.sys;rtkiow8x64.sys;segwindrvx64.sys;superbmc.sys;semav6msr.sys;piddrv64.sys;BS_I2cIo.sys;rtkio.sys;AMDRyzenMasterDriver.sys;LHA.sys;kEvP64.sys;BSMI.sys;TmComm.sys;cpuz.sys;iQVW64.SYS;vmdrv.sys;HpPortIox64.sys;AMDPowerProfiler.sys;CorsairLLAccess64.sys;RTCore64.sys;libnicm.sys;procexp.Sys;viragt.sys;viragt64.sys;AsrDrv106.sys;zamguard64.sys;zam64.sys;fidpcidrv64.sys;MsIo32.sys;winio64.sys;capcom.sys;IOMap64.sys;ATSZIO64.sys;aswVmm.sys;FairplayKD.sys;pgldqpoc.sys;iqvw64e.sys;Monitor_win10_x64.sys;srvnetbus.sys;Mslo64.sys;pcdsrvc_x64.pkms;krpocesshacker.sys;HWiNFO64A.sys;rzpnk.sys;magdrvamd64.sys;driver7-x64.sys;driver7-x86-withoutdbg.sys;driver7-x86.sys;gmer.sys;PCADRVX64.sys;clfs.sys;ActiveHealth.sys;CAM_V3.sys;GameFire.sys;OpenHardwareMonitor.sys;OpenHardwareMonitorLib.sys;OpenHardwareMonitorReport.sys;SmartDashboard.sys;SystemGauge.sys;SystemGaugeX7.sys;VideoNovaServerControllerService.sys;ellp_service.sys;hardwareproviders.sys;ohm.sys;sensorsview32_64.sys;touchpointanalyticsclient.sys;ASIO32.sys;asrdrv104.sys;AsrSetupDrv103.sys;bandai.sys;dbutil.sys;fiddrv.sys;fiddrv64.sys;fidpcidrv.sys;DirectIo.sys;hw_sys;mhyprot3.sys;MsIo.sys;otipcibus.sys;piddrv.sys;semav6msr64.sys;80.sys;netfilterdrv.sys;81.sys;full.sys;nstrwsk.sys;nt2.sys;nt3.sys;nt5.sys;b4.sys;bw.sys;bwrs.sys;bwrsh.sys;TGSafe.sys;BlackBoneDrv10.sys;LgDCatcher.sys;gameink.sys;windows-xp-64.sys;windows8-10-32.sys;kbdcap64.sys;d3.sys;d.sys;b3.sys;2.sys;b1.sys;My.sys;Black.sys;WYProxy32.sys;WYProxy64.sys;Proxy64.sys;ni.sys;d4.sys;d2.sys;t.sys;1.sys;cpupress.sys;NetFlt.sys;ProtectS.sys;GameTerSafe.sys;Lurker.sys;TestBone.sys;Proxy32.sys;t7.sys;nt4.sys;t8.sys;nstr.sys;nt6.sys;t3.sys;windows7-32.sys;NetProxyDriver.sys;c.sys;b.sys;WinIo64A.sys;WinIo64B.sys;WinIO32B.sys;WinIO32.sys;WinIO32A.sys;WinIo64C.sys;PCHunter.sys;aswArPot.sys;Bs_Def.sys;BS_RCIO.sys;IObitUnlocker.sys;LenovoDiagnosticsDriver.sys;Lv561av.sys;Monitor.sys;mydrivers.sys;PanIOx64.sys;PanIO.sys;PanMonFltX64.sys;PanMonFlt.sys;WiseUnlo.sys</ImageLoaded>
+        </Rule>
+      </DriverLoad>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

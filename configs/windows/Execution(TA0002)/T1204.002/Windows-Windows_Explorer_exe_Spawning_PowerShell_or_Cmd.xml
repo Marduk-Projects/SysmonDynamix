@@ -1,0 +1,46 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Explorer.exe Spawning PowerShell or Cmd" groupRelation="and">
+          <ParentImage name="technique_id=T1204.002,technique_name=Malicious File" condition="end with">\explorer.exe</ParentImage>
+          <Image name="technique_id=T1204.002,technique_name=Malicious File" condition="contains any">pwsh.exe;powershell.exe;powershell_ise.exe</Image>
+        </Rule>
+        <Rule name="Windows Explorer.exe Spawning PowerShell or Cmd" groupRelation="and">
+          <ParentImage name="technique_id=T1204.002,technique_name=Malicious File" condition="end with">\explorer.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=Malicious File" condition="contains any">pwsh.dll;PowerShell.EXE;powershell_ise.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Windows Explorer.exe Spawning PowerShell or Cmd" groupRelation="and">
+          <ParentImage name="technique_id=T1204.002,technique_name=Malicious File" condition="end with">\explorer.exe</ParentImage>
+          <Image name="technique_id=T1204.002,technique_name=Malicious File" condition="contains">cmd.exe</Image>
+        </Rule>
+        <Rule name="Windows Explorer.exe Spawning PowerShell or Cmd" groupRelation="and">
+          <ParentImage name="technique_id=T1204.002,technique_name=Malicious File" condition="end with">\explorer.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1204.002,technique_name=Malicious File" condition="contains">Cmd.Exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

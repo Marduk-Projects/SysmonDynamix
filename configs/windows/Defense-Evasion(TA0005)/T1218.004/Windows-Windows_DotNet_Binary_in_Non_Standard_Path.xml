@@ -1,0 +1,38 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows DotNet Binary in Non Standard Path" groupRelation="and">
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="contains any">acu.exe;AddInProcess.exe;AddInProcess32.exe;AddInUtil.exe;AppVStreamingUX.exe;aspnet_compiler.exe;aspnet_regbrowsers.exe;aspnet_regiis.exe;aspnet_regsql.exe;CasPol.exe;ComSvcConfig.exe;DataSvcUtil.exe;DfsrAdmin.exe;dfsvc.exe;dsac.exe;EdmGen.exe;FileHistory.exe;iediagcmd.exe;iisual.exe;InstallUtil.exe;jsc.exe;LbfoAdmin.exe;Microsoft.ActiveDirectory.WebServices.exe;Microsoft.Uev.SyncController.exe;Microsoft.Workflow.Compiler.exe;MSBuild.exe;mtedit.exe;ngen.exe;ngentask.exe;powershell_ise.exe;RegAsm.exe;RegSvcs.exe;ScriptRunner.exe;SDNBR.exe;SecureAssessmentBrowser.exe;ServerManager.exe;SMSvcHost.exe;stordiag.exe;storeadm.exe;tzsync.exe;UevAgentPolicyGenerator.exe;UevAppMonitor.exe;UevTemplateBaselineGenerator.exe;UevTemplateConfigItemGenerator.exe;WsatConfig.exe;XBox.TCUI.exe</Image>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes any">\Windows\ADWS\;\Windows\Microsoft.NET\;\Windows\NetworkController\;\Windows\System32\;\Windows\SystemApps\;\Windows\SysWOW64\;\Windows\WinSxS\</Image>
+        </Rule>
+        <Rule name="Windows DotNet Binary in Non Standard Path" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is any">acu.exe;AddInProcess.exe;AddInProcess32.exe;AddInUtil.exe;aspnet_compiler.exe;aspnet_regbrowsers.exe;aspnet_regiis.exe;aspnet_regsql.exe;CasPol.exe;ComSvcConfig.exe;DataSvcUtil.exe;DfsrAdmin.exe;dfsvc.exe;dsac.exe;EdmGen.exe;FileHistory.exe;IEDiagCmd.exe;iisual.exe;InstallUtil.exe;jsc.exe;LBFOADMIN.EXE;Microsoft.ActiveDirectory.WebServices.exe;Microsoft.Uev.SyncController.exe;Microsoft.Workflow.Compiler.exe;MSBuild.exe;mtedit.exe;ngen.exe;ngentask.exe;powershell_ise.EXE;RegAsm.exe;RegSvcs.exe;ScriptRunner.exe;SDNBR.exe;SecureAssessmentBrowser.exe;servermanager.dll;SMSvcHost.exe;stordiag.exe;storeadm.exe;tzsync.exe;UevAgentPolicyGenerator.exe;UevAppMonitor.exe;UevTemplateBaselineGenerator.exe;UevTemplateConfigItemGenerator.exe;WsatConfig.exe;XBox.TCUI.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes any">\Windows\ADWS\;\Windows\Microsoft.NET\;\Windows\NetworkController\;\Windows\System32\;\Windows\SystemApps\;\Windows\SysWOW64\;\Windows\WinSxS\</Image>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

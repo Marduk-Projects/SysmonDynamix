@@ -338,6 +338,11 @@ code, pre, .mono { font-family: var(--font-mono); }
 .badge--tier-confirmed-technique { color: var(--color-tier-confirmed); border-color: color-mix(in srgb, var(--color-tier-confirmed) 40%, transparent); }
 .badge--tier-behavioral-signal { color: var(--color-tier-behavioral); border-color: color-mix(in srgb, var(--color-tier-behavioral) 40%, transparent); }
 .badge--tier-investigative-coverage { color: var(--color-tier-investigative); border-color: color-mix(in srgb, var(--color-tier-investigative) 40%, transparent); }
+.badge--revision { color: var(--color-text-muted); border-color: var(--color-border-subtle); }
+.badge--status { color: var(--color-accent); border-color: color-mix(in srgb, var(--color-accent) 40%, transparent); }
+.badge--status-new { color: var(--color-os-linux); border-color: color-mix(in srgb, var(--color-os-linux) 40%, transparent); }
+.badge--status-changed { color: var(--color-tier-investigative); border-color: color-mix(in srgb, var(--color-tier-investigative) 40%, transparent); }
+.badge--status-deprecated { color: var(--color-tier-behavioral); border-color: color-mix(in srgb, var(--color-tier-behavioral) 40%, transparent); }
 
 .tag-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .tag {
@@ -354,6 +359,14 @@ code, pre, .mono { font-family: var(--font-mono); }
    ============================================================= */
 
 .page-header { padding: var(--page-pad-y) 0 var(--space-6); }
+.content-search-toggle { margin-top: var(--space-3); font-size: 0.9rem; }
+.deprecated-option { margin-top: var(--space-6); }
+.reference-list { display: grid; gap: var(--space-2); padding-left: 1.25rem; overflow-wrap: anywhere; }
+.config-page__details p { margin: 0 0 var(--space-2); }
+.page-scroll-controls { position: fixed; right: 0.65rem; bottom: 1.25rem; z-index: 20; display: grid; gap: 0.45rem; }
+.page-scroll-controls button { width: 2.6rem; height: 2.6rem; border: 1px solid var(--color-border); border-radius: 0.65rem; background: var(--color-surface); color: var(--color-text); box-shadow: 0 3px 12px rgb(0 0 0 / 18%); cursor: pointer; font: inherit; font-size: 1.2rem; }
+.page-scroll-controls button:hover, .page-scroll-controls button:focus-visible { border-color: var(--color-accent); color: var(--color-accent); }
+@media (max-width: 600px) { .page-scroll-controls { right: 0.35rem; bottom: 0.75rem; } }
 .page-explore, .page-build { padding-bottom: var(--space-16); }
 
 .explore-layout, .build-layout {

@@ -1,0 +1,198 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">7z.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">7z</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">7zg.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">7zg</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">7zfm.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">7zfm</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">7za.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">7za</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="begin with">winrar</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">winrar</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">rar.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">rar</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">unrar.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">unrar</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">peazip.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">peazip</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">anydesk.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">anydesk</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="begin with">teamviewer</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">teamviewer</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">tv_w32.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">tv_w32</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">tv_x64.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">tv_x64</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="begin with">screenconnect</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">screenconnect</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">ateraagent.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">ateraagent</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">srserver.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">srserver</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">splashtopstreamer.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">splashtopstreamer</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">lmiguardiansvc.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">lmiguardiansvc</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">logmein.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">logmein</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">basupsrvc.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">basupsrvc</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">tcclient.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">tcclient</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">action1_agent.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">action1_agent</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">rutserv.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">rutserv</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">rfusclient.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">rfusclient</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="begin with">advanced_ip_scanner</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">advanced_ip_scanner</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="begin with">advanced_port_scanner</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">advanced_port_scanner</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">netscan.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">netscan</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">ipscan.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">ipscan</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="begin with">adfind</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">adfind</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">processhacker.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">processhacker</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">systeminformer.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">systeminformer</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="begin with">winscp</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">winscp</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">rclone.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">rclone</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">plink.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">plink</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="begin with">putty</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">putty</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">mobaxterm.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">mobaxterm</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">ngrok.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">ngrok</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">cloudflared.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">cloudflared</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">chisel.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">chisel</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">webbrowserpassview.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">webbrowserpassview</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">mailpv.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">mailpv</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">autoit3.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">autoit3</Image>
+        </Rule>
+        <Rule name="Windows Renamed Popular 3rd Party Software was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="is">aut2exe.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Masquerading: Rename System Utilities" condition="excludes">aut2exe</Image>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

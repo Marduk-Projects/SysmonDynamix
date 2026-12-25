@@ -16,8 +16,8 @@ if os.name == "nt" and not str(SITE).startswith("\\\\?\\"):
     SITE = Path("\\\\?\\" + str(SITE))
 ROOT = SITE.parent
 OUT = SITE / "_site"
-DOMAIN = (SITE / "CNAME").read_text().strip()
-ORIGIN = "https://" + DOMAIN
+DOMAIN = (SITE / "CNAME").read_text().strip() if (SITE / "CNAME").exists() else ""
+ORIGIN = os.environ.get("SITE_ORIGIN") or ("https://" + DOMAIN if DOMAIN else "")
 TIERS = {
     "ttp": ("confirmed-technique", "Confirmed Technique"),
     "anomaly": ("behavioral-signal", "Behavioral Signal"),
@@ -80,11 +80,19 @@ def load_catalog():
             if slug in slugs:
                 raise ValueError(f"Duplicate config URL: {slug}")
             slugs.add(slug)
+            contributors = []
+            for handle in row.get("contributors", "").split(";"):
+                handle = handle.strip()
+                if handle:
+                    contributors.append(dict(name=handle, url="https://github.com/" + quote(handle, safe="-")))
+            references = [url.strip() for url in row.get("references", "").split(";") if url.strip()]
             catalog.append(dict(slug=slug, title=row["name"], description=row["description"], os=os_name,
                                 tier=tier, tier_label=label, tactic=row["tactic"].lower(), technique=technique,
                                 technique_name=row["technique_name"], event_types=events, xml_filename=filename,
                                 xml_url="/assets/configs/" + quote(filename, safe="/!'()*"),
-                                detail_url=f"/configs/{slug}/"))
+                                detail_url=f"/configs/{slug}/", references=references, contributors=contributors,
+                                revision=row.get("revision", "1") or "1",
+                                change_status=(row.get("change_status", "unchanged") or "unchanged").lower()))
     if registered != files.keys():
         raise ValueError(f"Unlisted files: {sorted(files.keys() - registered)}")
     return catalog
@@ -100,9 +108,11 @@ def build(base):
         shutil.rmtree(OUT)
     shutil.copytree(SITE / "assets", OUT / "assets")
     shutil.copytree(ROOT / "licenses", OUT / "licenses")
-    shutil.copyfile(SITE / "CNAME", OUT / "CNAME")
+    if (SITE / "CNAME").exists():
+        shutil.copyfile(SITE / "CNAME", OUT / "CNAME")
     (OUT / ".nojekyll").touch()
     (OUT / "assets/manifest.json").write_text(json.dumps(catalog, ensure_ascii=False), encoding="utf-8")
+    search_index = {}
     sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
 
     def render(route, template, title, description, kind, **context):
@@ -135,8 +145,18 @@ def build(base):
         asset = OUT / "assets/configs" / entry["xml_filename"]
         asset.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, asset)
+        xml_root = ET.parse(source).getroot()
+        searchable = [entry["title"], entry["description"], entry["technique"], entry["technique_name"],
+                      *entry["event_types"], *entry["references"]]
+        for node in xml_root.iter():
+            searchable.append(node.tag)
+            searchable.extend(f"{key} {value}" for key, value in node.attrib.items())
+            if node.text and node.text.strip():
+                searchable.append(node.text.strip())
+        search_index[entry["slug"]] = " ".join(searchable).casefold()
         description = entry["description"] or f'{entry["title"]}: {entry["os"]} Sysmon detection configuration.'
         render(entry["detail_url"], "config", entry["title"], description[:300], "TechArticle", entry=entry)
+    (OUT / "assets/search-index.json").write_text(json.dumps(search_index, ensure_ascii=False), encoding="utf-8")
     ET.ElementTree(sitemap).write(OUT / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}{base}/sitemap.xml\n", encoding="utf-8")
     print(f"Built {len(catalog)} config pages with {len(sitemap)} indexable URLs.")

@@ -8,18 +8,26 @@
   </nav>
 
   <header class="config-page__header">
+    <h1>{{ entry.title }}</h1>
     <p class="config-page__technique">
       {% if entry.technique %}
       <a href="https://attack.mitre.org/techniques/{{ entry.technique | replace('.', '/') }}/" rel="noopener noreferrer">{{ entry.technique }} &middot; {{ entry.technique_name }}</a>
       {% else %}Unmapped ATT&amp;CK technique{% endif %}
     </p>
-    <h1>{{ entry.title }}</h1>
-
     <ul class="config-page__meta" role="list">
       <li><span class="badge badge--os-{{ entry.os }}">{{ entry.os | capitalize }}</span></li>
       <li><span class="badge badge--tier-{{ entry.tier }}">{{ entry.tier_label }}</span></li>
+      <li><span class="badge badge--revision">Revision {{ entry.revision }}</span></li>
+      {% if entry.change_status != 'unchanged' %}<li><span class="badge badge--status badge--status-{{ entry.change_status }}">{{ entry.change_status | capitalize }}</span></li>{% endif %}
     </ul>
   </header>
+
+  {% if entry.contributors %}
+  <section class="config-page__section config-page__details" aria-labelledby="contributors-heading">
+    <h2 id="contributors-heading">Configuration contributors</h2>
+    <p>{% for person in entry.contributors %}<a href="{{ person.url }}" rel="noopener noreferrer">{{ person.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+  </section>
+  {% endif %}
 
   <section class="config-page__section" aria-labelledby="about-heading">
     <h2 id="about-heading">About this detection</h2>
@@ -48,6 +56,15 @@
     <p class="config-page__copy-status" id="copy-xml-status" aria-live="polite"></p>
     <pre class="code-block"><code class="xml-view" data-xml-src="{{ base }}{{ entry.xml_url }}">Loading configuration&hellip;</code></pre>
   </section>
+
+  {% if entry.references %}
+  <section class="config-page__section" aria-labelledby="references-heading">
+    <h2 id="references-heading">References</h2>
+    <ul class="reference-list" role="list">
+      {% for reference in entry.references %}<li><a href="{{ reference }}" rel="noopener noreferrer">{{ reference }}</a></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
 </article>
 
 <script src="{{ base }}/assets/js/config-detail.js" defer></script>

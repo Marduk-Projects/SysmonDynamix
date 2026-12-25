@@ -1,0 +1,48 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows PaperCut NG Spawn Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">pc-app.exe</ParentImage>
+          <Image name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">cmd.exe</Image>
+        </Rule>
+        <Rule name="Windows PaperCut NG Spawn Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">pc-app.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">Cmd.Exe</OriginalFileName>
+        </Rule>
+        <Rule name="Windows PaperCut NG Spawn Shell" groupRelation="or">
+          <Image name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains any">pwsh.exe;powershell.exe;powershell_ise.exe</Image>
+          <OriginalFileName name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains any">pwsh.dll;PowerShell.EXE;powershell_ise.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Windows PaperCut NG Spawn Shell" groupRelation="and">
+          <Image name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">java.exe</Image>
+        </Rule>
+        <Rule name="Windows PaperCut NG Spawn Shell" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">java.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

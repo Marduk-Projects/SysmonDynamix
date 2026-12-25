@@ -1,0 +1,34 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <DnsQuery onmatch="include">
+        <Rule name="Windows AI Platform DNS Query" groupRelation="and">
+          <QueryName name="technique_id=T1071.004,technique_name=Application Layer Protocol: DNS" condition="is any">router.huggingface.co;api.openai.com</QueryName>
+          <Image name="technique_id=T1071.004,technique_name=Application Layer Protocol: DNS" condition="excludes any">Sputnik.exe;ChromePlus.exe;QIP Surf.exe;BlackHawk.exe;7Star.exe;Sleipnir5.exe;Citrio.exe;Chrome SxS.exe;Chrome.exe;Coowon.exe;CocCocBrowser.exe;Uran.exe;QQBrowser.exe;Orbitum.exe;Slimjet.exe;Iridium.exe;Vivaldi.exe;Chromium.exe;GhostBrowser.exe;CentBrowser.exe;Xvast.exe;Chedot.exe;SuperBird.exe;360Browser.exe;360Chrome.exe;dragon.exe;brave.exe;torch.exe;UCBrowser.exe;BliskBrowser.exe;Epic Privacy Browser.exe;nichrome.exe;AmigoBrowser.exe;KometaBrowser.exe;XpomBrowser.exe;msedge.exe;LiebaoBrowser.exe;AvastBrowser.exe;Kinza.exe;seamonkey.exe;icedragon.exe;cyberfox.exe;SlimBrowser.exe;palemoon.exe;opera.exe;yandex.exe;atom.exe;Chromodo.exe;360chrome.exe;360se.exe;Maxthon.exe;k-meleon.exe;SLBrowser.exe;Go!.exe;Secure Browser.exe;Elements Browser.exe;Mustang.exe;Suhba.exe;TorBro.exe;RockMelt.exe;Bromium.exe;Twinkstar.exe;iTop Private Browser.exe;CCleaner Browser.exe;AcWebBrowser.exe;CoolNovo.exe;spark.exe;iron.exe;Titan Browser.exe;AVG Browser.exe;UR Browser.exe;Flock.exe;CryptoTab Browser.exe;Sidekick.exe;SwingBrowser.exe;SalamWeb.exe;NetboxBrowser.exe;GarenaPlus.exe;InsomniacBrowser.exe;Viasat Browser.exe;whale.exe;falkon.exe;SogouExplorer.exe;firefox.exe;waterfox.exe;thunderbird.exe;basilisk.exe;BitTubeBrowser.exe</Image>
+        </Rule>
+      </DnsQuery>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

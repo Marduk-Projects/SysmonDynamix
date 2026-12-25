@@ -1,0 +1,85 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">bash.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">bash.exe</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">cmd.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">cmd.exe</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">powershell.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">powershell.exe</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">powershell_ise.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">powershell_ise.exe</Image>
+        </Rule>
+
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="begin with">psexec</OriginalFileName>
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="end with">.c</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="excludes">psexec</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="begin with">psexec</OriginalFileName>
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="end with">.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="excludes">psexec</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">psexec64.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">psexec64.exe</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">pwsh.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">pwsh.exe</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">pwsh.dll</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">pwsh.dll</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">sh.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">sh.exe</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">windowsterminal.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">windowsterminal.exe</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">wsl.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">wsl.exe</Image>
+        </Rule>
+        <Rule name="Windows Renamed Command Interpreter was Executed" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="is">wt.exe</OriginalFileName>
+          <Image name="technique_id=T1036.003,technique_name=Rename System Utilities" condition="not end with">wt.exe</Image>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

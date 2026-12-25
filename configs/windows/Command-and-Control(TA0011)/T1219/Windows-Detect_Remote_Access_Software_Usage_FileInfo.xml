@@ -1,0 +1,37 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+
+      <ProcessCreate onmatch="include">
+        <Rule name="Detect Remote Access Software Usage FileInfo" groupRelation="or">
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="is any">Quick Assist;netsupport;Sysinternals PsExec;GoTo Opener;GoToOpener;Help Manager Program;meshcentral;Atera Networks;AteraAgent;Barracuda MSP;Barracuda Networks;LPI Level Platforms;Chrome Remote Desktop;FixMe.IT Helper;Adobe Connect;Koino Co., Ltd.;Acronis Cyber Protect Connect Quick Assist;Acronis Cyber Protect Connect Agent;BeInSync;BeInSync Client GUI;Ferramenta de Acesso Remoto;Net Transmit &amp; Receive SL;Remote control service;Peer 2 World;Devolutions inc;Remote Desktop Manager;MEGA Limited;MEGAsync;NordLocker;NordSec Update Service;SoftInventive Lab;Total Software Deployment;Yandex LLC;Yandex.Disk;Yandex;SCCM RDP System;Microsoft Configuration Manager Remote Control;Configuration Manager Remote Control Service;ConfigMgr Remote Control Viewer</Product>
+        </Rule>
+        <Rule name="Detect Remote Access Software Usage FileInfo" groupRelation="or">
+          <Product name="technique_id=T1219,technique_name=Remote Access Software" condition="begin with">Absolute Software;Absolute Persistence;CTES;MSP360;Cloud.Ra;N-Able;Remote Monitoring;naverisk;NavMK1 Limited;Impero Solutions;Impero Connect;Algorius;NinjaRMM;Ninja MSP;NoMachine;Ocs Inventory;OcsPackager;Panorama9;Parallels Access;pcvisit;Pilixo;PocketCloud;Pocket Controller;PsExec;Power Admin;PAExec;Remote System Deployment;Remote Command Executor;Pulseway;MMSoft Design;Tencent;QQ;KACE Agent;famatech;radmin;Remote Desktop Plus;Remote Utilities;RSUPPORT;remotedesktop;remotepc;RemoteView;RsDoctor;rustdesk;ServerEye;Server-Eye;ShowMyPC;SimpleHelp;DeskRoll Remote Desktop;Splashtop;Distant Software;Distant Desktop;German Gorodokuplya;GotoHTTP;Pingbo;Goverlan;helpU;I'm InTouch;Enter Srl;Enter S.R.L;Iperius Remote;ISL Online;ISL Light;Itarian;RMM;Kaseya;Level;Yakhnovets Denis;ROMServer;ROMViewer;LiteManager;LogMeIn;RemotelyAnywhere;Action1;AeroAdmin;Aero Admin;AliWangWang;Alpemix;Teknopars;Ammyy;anydesk;philandro Software;Anyplace;AOMEI;Anyviewer;AweRay;AweSun;BeamYourScreen;BeyondTrust;Bomgar;Datto;Crossloop;CrossTec;DameWare;Domotz;DWSNET;ESET Management;Mastersoft Corp;Fastviewer;FixMe;SetMe;FleetDeck;Gatherworks;getscreen.me;Point B Ltd;GoToAssist;eHorus;ConnectWise;ScreenConnect;CONTINUUM MANAGED;ScreenMeet;SuperOps;Addigy;AnySupport;Team Task Manager;DeskShare;DesktopNow;NCH Software;JumpCloud;KHELPDESK;Bravura Software;OptiTune;PDQ.com;PDQConnectAgent;Shanghai Best Oray;O&amp;O Syspectr;TigerVNC;Insight Agent;Rapid7 Insight Agent;AmidaWare;Tactical Techs;Tailscale;Tanium;TeamViewer;TightVNC;ToDesk;UltraViewer;DucFabulous;realvnc;Weezo;Zabbix;ZeroTier;zero-powesrhell;Zoho;SupRemo;NanoSystems;Servably;Syncro;koofr;nordvpn;GlanceClient;GlanceLauncher;Glance Setup;Glance Launcher;Glance Networks;Nexthink Collector;Nexthink Coordinator</Product>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

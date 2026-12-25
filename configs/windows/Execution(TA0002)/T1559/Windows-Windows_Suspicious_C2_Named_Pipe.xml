@@ -1,0 +1,45 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+
+    <RuleGroup name="" groupRelation="or">
+      <PipeEvent onmatch="include">
+        <Rule name="Windows Suspicious C2 Named Pipe" groupRelation="or">
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="end with">\334485;\461092;\5e120a;\66bee3;\8e8988b257e9dd2ea44ff03d44d26467b7c9ec16;\brutepipe;\bypassuac;\demoagent_11;\demoagent_22;\demon_pipe;\EngineerPipe;\fvxens;\hashdump;\jaccdpqnvbrrxlaf;\keylogger;\merlin;\MerlinPipe;\netview;\Pipe name;\portscan;\RevShell;\screenshot;\servicepipe.zo9keez4weechei8johR.0521cc13;\sshagent;\TestSVC;\tuoni;\youcantpatchthis</PipeName>
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="end with">fms</PipeName>
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="contains any">\_test_pipe-;\f4c3;\f53f;\fullduplex_;\lsarpc_;\mojo.;\msagent_;\MsFteWds;\msrpc_;\mypipe-f;\mypipe-h;\ncat-;\netlogon_;\ntsvcs;\PGMessagePipe;\PIPEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;\Posh;\postex_;\rpc_;\samr_;\scerpc;\SearchTextHarvester;\spoolss;\srvsvc_;\status_;\typeperf_output_;\UIA_PIPE;\win_svc;\win\msrpc_;\windows.update.manager;\wkssvc_;\WkSvcPipeMgr_</PipeName>
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="contains all">\MSSE-;-server</PipeName>
+        </Rule>
+      </PipeEvent>
+      <ConnectPipe onmatch="include">
+        <Rule name="Windows Suspicious C2 Named Pipe" groupRelation="or">
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="end with">\334485;\461092;\5e120a;\66bee3;\8e8988b257e9dd2ea44ff03d44d26467b7c9ec16;\brutepipe;\bypassuac;\demoagent_11;\demoagent_22;\demon_pipe;\EngineerPipe;\fvxens;\hashdump;\jaccdpqnvbrrxlaf;\keylogger;\merlin;\MerlinPipe;\netview;\Pipe name;\portscan;\RevShell;\screenshot;\servicepipe.zo9keez4weechei8johR.0521cc13;\sshagent;\TestSVC;\tuoni;\youcantpatchthis</PipeName>
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="end with">fms</PipeName>
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="contains any">\_test_pipe-;\f4c3;\f53f;\fullduplex_;\lsarpc_;\mojo.;\msagent_;\MsFteWds;\msrpc_;\mypipe-f;\mypipe-h;\ncat-;\netlogon_;\ntsvcs;\PGMessagePipe;\PIPEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;\Posh;\postex_;\rpc_;\samr_;\scerpc;\SearchTextHarvester;\spoolss;\srvsvc_;\status_;\typeperf_output_;\UIA_PIPE;\win_svc;\win\msrpc_;\windows.update.manager;\wkssvc_;\WkSvcPipeMgr_</PipeName>
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="contains all">\MSSE-;-server</PipeName>
+        </Rule>
+      </ConnectPipe>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

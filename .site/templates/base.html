@@ -27,6 +27,10 @@
   {% include "header.html" %}
   <main id="main">{% block content %}{% endblock %}</main>
   {% include "footer.html" %}
+  <div class="page-scroll-controls" aria-label="Page shortcuts">
+    <button type="button" id="scroll-to-top" aria-label="Go to page top" title="Go to top">↑</button>
+    <button type="button" id="scroll-to-bottom" aria-label="Go to page bottom" title="Go to bottom">↓</button>
+  </div>
   <script src="{{ base }}/assets/js/nav.js" defer></script>
 </body>
 </html>

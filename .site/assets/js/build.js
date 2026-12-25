@@ -20,7 +20,7 @@
       [22, "DNS Query", "DnsQuery"], [23, "File Deleted (archived)", "FileDelete"],
       [24, "Clipboard Change", "ClipboardChange"], [25, "Process Tampering", "ProcessTampering"],
       [26, "File Deleted", "FileDeleteDetected"], [27, "Executable Blocked", "FileBlockExecutable"],
-      [28, "File Shredding Blocked", "FileBlockShredding"], [29, "Executable File Detected", "FileExecutableDetected"]
+      [28, "File Shredding Blocked", "FileBlockShredding"]
     ],
     linux: [
       [1, "Process Create", "ProcessCreate"], [3, "Network Connection", "NetworkConnect"],
@@ -73,19 +73,23 @@
 
   function renderSelection() {
     var entries = entriesBySlug(window.Dynamix.selection.get());
+    var includeDeprecated = els.includeDeprecated.checked;
+    var eligible = entries.filter(entry => includeDeprecated || entry.change_status !== "deprecated");
     if (els.selectionCount) {
       els.selectionCount.textContent = entries.length + (entries.length === 1 ? " config selected" : " configs selected");
     }
     const platforms = new Set(entries.map(entry => entry.os));
     els.mergeOsGroup.hidden = platforms.size < 2;
     if (platforms.size === 1) els.mergeOs.value = entries[0].os;
-    els.mergeButton.disabled = entries.length === 0;
+    els.mergeButton.disabled = eligible.length === 0;
     els.selectionList.innerHTML = entries.map(function (entry) {
       var description = entry.description || "";
       var shortDescription = description.length > 180 ? description.slice(0, 180) + "…" : description;
       return '<li class="selection-row"><span><a class="selection-row__title" href="' + window.Dynamix.assetUrl(entry.detail_url) + '"><strong>' +
         escapeHtml(entry.title) + '</strong></a><small>' + escapeHtml(entry.os) + ' · ' + escapeHtml(entry.technique) + ' ' +
-        escapeHtml(entry.technique_name) + '</small><small class="selection-row__description">' + escapeHtml(shortDescription) +
+        escapeHtml(entry.technique_name) + '</small>' +
+        (entry.change_status === "deprecated" ? '<small class="badge badge--status badge--status-deprecated">Deprecated · excluded by default</small>' : '') +
+        '<small class="selection-row__description">' + escapeHtml(shortDescription) +
         '</small></span>' +
         '<button type="button" class="button button--small button--ghost" data-slug="' + escapeHtml(entry.slug) + '">Remove</button></li>';
     }).join("") || '<li class="empty-state">You haven’t selected a scenario yet. <a class="button button--secondary button--small" href="' + window.Dynamix.assetUrl("/explore/") + '">Explore configs</a></li>';
@@ -99,15 +103,21 @@
 
   function handleMerge() {
     var entries = entriesBySlug(window.Dynamix.selection.get());
+    if (!els.includeDeprecated.checked) entries = entries.filter(entry => entry.change_status !== "deprecated");
     entries = entries.filter(entry => entry.os === els.mergeOs.value);
-    if (!entries.length) return;
+    if (!entries.length) {
+      els.mergeStatus.textContent = "No selected configs are eligible. Enable “Include deprecated configs” to include deprecated selections.";
+      return;
+    }
     els.mergeButton.disabled = true;
     els.mergeButton.textContent = "Merging…";
     els.mergeStatus.textContent = "";
     window.Dynamix.merge.fetchAndMerge(entries).then(function (result) {
       els.mergeButton.disabled = false;
       els.mergeButton.textContent = "Download merged config";
-      els.mergeStatus.textContent = "Merged " + entries.length + " " + entries[0].os + " configs into " + result.sectionCount + " event sections.";
+      var excluded = window.Dynamix.selection.get().map(function (slug) { return manifest.find(entry => entry.slug === slug); }).filter(entry => entry && entry.os === entries[0].os && entry.change_status === "deprecated").length;
+      els.mergeStatus.textContent = "Merged " + entries.length + " " + entries[0].os + " configs into " + result.sectionCount + " event sections." +
+        (excluded ? " Skipped " + excluded + " deprecated " + (excluded === 1 ? "config" : "configs") + "." : "");
       window.Dynamix.merge.triggerDownload(result.xml, "sysmon-dynamix-" + entries[0].os + ".xml");
     }).catch(function (err) {
       els.mergeButton.disabled = false;
@@ -183,7 +193,7 @@
       scenarioList: el("scenario-list"), scenarioPane: el("scenario-pane"),
       eventsPane: el("events-pane"), selectionPanel: document.querySelector(".selection-panel"),
       modeScenarioBtn: el("mode-scenario"), modeEventsBtn: el("mode-events"),
-      selectionList: el("selection-list"), selectionCount: el("selection-count"),
+      selectionList: el("selection-list"), selectionCount: el("selection-count"), includeDeprecated: el("include-deprecated"),
       mergeOs: el("merge-os"), mergeOsGroup: el("merge-os-group"), mergeButton: el("merge-button"), mergeStatus: el("merge-status"), eventOs: el("event-os"), eventList: el("event-id-list"),
       eventSelectAll: el("event-id-select-all"), eventCount: el("event-id-count"), eventNote: el("event-id-note"), eventDownload: el("event-download"), eventStatus: el("event-status")
     };
@@ -206,6 +216,7 @@
     els.modeScenarioBtn.addEventListener("click", function () { setMode("scenario"); });
     els.modeEventsBtn.addEventListener("click", function () { setMode("events"); });
     els.mergeButton.addEventListener("click", handleMerge);
+    els.includeDeprecated.addEventListener("change", renderSelection);
     els.eventOs.addEventListener("change", renderEventIds);
     els.eventSelectAll.addEventListener("change", selectAllEventIds);
     els.eventDownload.addEventListener("click", downloadEventConfig);

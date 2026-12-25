@@ -1,0 +1,106 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">cmd.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">Cmd.Exe</OriginalFileName>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">powershell.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">PowerShell.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">powershell_ise.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">powershell_ise.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">pwsh.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">sh.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">bash.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">wscript.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">wscript.exe</OriginalFileName>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">cscript.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">cscript.exe</OriginalFileName>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">wt.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">WindowsTerminal.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">WindowsTerminal.exe</OriginalFileName>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">mshta.exe</Image>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="and">
+          <ParentImage name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">winrar.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains">MSHTA.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="WinRAR Spawning Shell Application" groupRelation="or">
+          <Image name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains any">certutil.exe;mshta.exe;bitsadmin.exe</Image>
+          <OriginalFileName name="technique_id=T1105,technique_name=Ingress Tool Transfer" condition="contains any">CertUtil.exe;MSHTA.EXE;bitsadmin.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

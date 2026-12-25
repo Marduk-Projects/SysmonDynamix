@@ -1,0 +1,62 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Web or Application Server Spawning a Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">java;httpd;lighttpd;apache2;nginx;node;caddy</ParentImage>
+          <Image name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">sh;ksh;zsh;bash;dash;rbash;fish;csh;tcsh;ion;eshell</Image>
+        </Rule>
+        <Rule name="Web or Application Server Spawning a Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="begin with">tomcat</ParentImage>
+          <Image name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">sh;ksh;zsh;bash;dash;rbash;fish;csh;tcsh;ion;eshell</Image>
+        </Rule>
+        <Rule name="Web or Application Server Spawning a Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">httpd.exe;nginx.exe;php-cgi.exe;caddy.exe;UMWorkerProcess.exe;w3wp.exe;ws_TomcatService.exe;node.exe;java.exe</ParentImage>
+          <Image name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;sh.exe;bash.exe;wscript.exe;cscript.exe;wt.exe;WindowsTerminal.exe;mshta.exe</Image>
+        </Rule>
+        <Rule name="Web or Application Server Spawning a Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains all">php;.exe</ParentImage>
+          <Image name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;sh.exe;bash.exe;wscript.exe;cscript.exe;wt.exe;WindowsTerminal.exe;mshta.exe</Image>
+        </Rule>
+        <Rule name="Web or Application Server Spawning a Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains all">tomcat;.exe</ParentImage>
+          <Image name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">cmd.exe;powershell.exe;powershell_ise.exe;pwsh.exe;sh.exe;bash.exe;wscript.exe;cscript.exe;wt.exe;WindowsTerminal.exe;mshta.exe</Image>
+        </Rule>
+        <Rule name="Web or Application Server Spawning a Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">httpd.exe;nginx.exe;php-cgi.exe;caddy.exe;UMWorkerProcess.exe;w3wp.exe;ws_TomcatService.exe;node.exe;java.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">Cmd.Exe;PowerShell.EXE;wscript.exe;cscript.exe;MSHTA.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Web or Application Server Spawning a Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains all">php;.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">Cmd.Exe;PowerShell.EXE;wscript.exe;cscript.exe;MSHTA.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Web or Application Server Spawning a Shell" groupRelation="and">
+          <ParentImage name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains all">tomcat;.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1190,technique_name=Exploit Public-Facing Application" condition="contains any">Cmd.Exe;PowerShell.EXE;wscript.exe;cscript.exe;MSHTA.EXE</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

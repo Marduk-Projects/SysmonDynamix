@@ -1,0 +1,37 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+
+        <Rule name="Attacker Tools On Endpoint" groupRelation="and">
+          <Image name="technique_id=T1036.005,technique_name=Masquerading: Match Legitimate Name or Location" condition="contains any">advanced_port_scanner.exe;cain.exe;certify.exe;certipy.exe;FolderContentsDeleteToFolderDelete.exe;FolderOrFileDeleteToSystem.exe;fscan.exe;getmail.exe;hash32.exe;hash64.exe;htran.exe;isass.exe;kidlogger.exe;KPortScan3.exe;mailpv.exe;masscan.exe;Massscan_GUI.exe;mimikatz.exe;mm32.exe;mm64.exe;nc.exe;netpass.exe;NLAChecker.exe;NLBrute.exe;nmap.exe;netscan.exe;ns.exe;ntdll.exe;OutlookAddressBookView.exe;pwdump.exe;pwdump2.exe;quarkpwdMtCrt.exe;remcom.exe;seatbelt.exe;selfdel.exe;SharpGPOAbuse.exe;SharpHide.exe;SharpStay.exe;sharpTask.exe;SilverBullet.exe;svch0st.exe;wce.exe;wce32.exe;wce64.exe;WebBrowserPassView.exe</Image>
+        </Rule>
+        <Rule name="Attacker Tools On Endpoint" groupRelation="and">
+          <OriginalFileName name="technique_id=T1036.005,technique_name=Masquerading: Match Legitimate Name or Location" condition="contains any">advanced_port_scanner.exe;cain.exe;certify.exe;certipy.exe;FolderContentsDeleteToFolderDelete.exe;FolderOrFileDeleteToSystem.exe;fscan.exe;getmail.exe;hash32.exe;hash64.exe;htran.exe;isass.exe;kidlogger.exe;KPortScan3.exe;mailpv.exe;masscan.exe;Massscan_GUI.exe;mimikatz.exe;mm32.exe;mm64.exe;nc.exe;netpass.exe;NLAChecker.exe;NLBrute.exe;nmap.exe;netscan.exe;ns.exe;ntdll.exe;OutlookAddressBookView.exe;pwdump.exe;pwdump2.exe;quarkpwdMtCrt.exe;remcom.exe;seatbelt.exe;selfdel.exe;SharpGPOAbuse.exe;SharpHide.exe;SharpStay.exe;sharpTask.exe;SilverBullet.exe;svch0st.exe;wce.exe;wce32.exe;wce64.exe;WebBrowserPassView.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

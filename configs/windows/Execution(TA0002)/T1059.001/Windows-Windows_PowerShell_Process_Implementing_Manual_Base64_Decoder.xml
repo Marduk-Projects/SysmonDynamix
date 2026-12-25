@@ -1,0 +1,46 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows PowerShell Process Implementing Manual Base64 Decoder" groupRelation="and">
+          <Image name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains any">pwsh.exe;powershell.exe;powershell_ise.exe</Image>
+          <CommandLine name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/</CommandLine>
+          <CommandLine name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains">.Substring(</CommandLine>
+          <CommandLine name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains">.GetString(</CommandLine>
+          <CommandLine name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains">.IndexOf(</CommandLine>
+          <CommandLine name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains any">-shl;-shr;-bxor;-bor;-band</CommandLine>
+        </Rule>
+        <Rule name="Windows PowerShell Process Implementing Manual Base64 Decoder" groupRelation="and">
+          <OriginalFileName name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains any">pwsh.dll;PowerShell.EXE;powershell_ise.EXE</OriginalFileName>
+          <CommandLine name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains">ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/</CommandLine>
+          <CommandLine name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains">.Substring(</CommandLine>
+          <CommandLine name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains">.GetString(</CommandLine>
+          <CommandLine name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains">.IndexOf(</CommandLine>
+          <CommandLine name="technique_id=T1027.010,technique_name=Command Obfuscation" condition="contains any">-shl;-shr;-bxor;-bor;-band</CommandLine>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

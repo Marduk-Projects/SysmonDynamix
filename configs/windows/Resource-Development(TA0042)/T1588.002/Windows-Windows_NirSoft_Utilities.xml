@@ -1,0 +1,33 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Windows NirSoft Utilities" groupRelation="or">
+          <OriginalFileName name="technique_id=T1588.002,technique_name=Tool" condition="is any">acm.exe;AddrView.exe;AdvancedRun.exe;AllThreadsView.exe;AlternateStreamView.exe;AltStreamDump.exe;AppAudioConfig.exe;AppCompatibilityView.exe;AppCrashView.exe;AppNetworkCounter.exe;AppReadWriteCounter.exe;AppResourcesUsageView.exe;awatch.exe;axhelper.exe;BatteryHistoryView.exe;BatteryInfoView.exe;BlueScreenView.exe;BluetoothCL.exe;BluetoothLEView.exe;BluetoothLogView.exe;BluetoothView.exe;BootPerformanceView.exe;BrowserAddonsView.exe;BrowserAutoFillView.exe;BrowserDownloadsView.exe;BrowsingHistoryView.exe;BulkFileChanger.exe;BulletsPassView.exe;ChromeCacheView.exe;ChromeCookiesView.exe;ChromeHistoryView.exe;ChromePass.exe;CleanAfterMe.exe;Clipboardic.exe;ControlMyMonitor.exe;CountryTraceRoute.exe;cports.exe;CProcess.exe;CredentialsFileView.exe;CredHistView.exe;CSVFileView.exe;ctie.exe;CustomExplorerToolbar.exe;DataProtectionDecryptor.exe;DeviceIOView.exe;DevManView.exe;DHCPLogView.exe;Dialupass.exe;DiskCountersView.exe;DiskSmartView.exe;dllexp.exe;DNSDataView.exe;DNSLookupView.exe;DNSQuerySniffer.exe;DomainHostingView.exe;DotNetResourcesExtract.exe;DownTester.exe;DriveLetterView.exe;DriverView.exe;DumpEDID.exe;EdgeCookiesView.exe;EncryptedRegView.exe;ESEDatabaseView.exe;EventLogChannelsView.exe;EventLogSourcesView.exe;ExecutedProgramsList.exe;ExifDataView.exe;ExtPassword.exe;FastResolver.exe;faview.exe;FBCacheView.exe;FileAccessErrorView.exe;FileActivityWatch.exe;FileTypesMan.exe;FirefoxDownloadsView.exe;FirmwareTablesView.exe;FlashCookiesView.exe;FolderChangesView.exe;FolderTimeUpdate.exe;folrep.exe;FreeSpaceLogView.exe;FullEventLogView.exe;FullUpdatesHistoryView.exe;gacview.exe;GDIView.exe;GetNir.exe;GUIPropView.exe;HandleCountersView.exe;HashMyFiles.exe;HeapMemView.exe;HostedNetworkStarter.exe;HotKeysList.exe;HtmlAsText.exe;HtmlDocEdit.exe;HTTPNetworkSniffer.exe;iconsext.exe;IECacheView.exe;iecv.exe;IEDesignMode.exe;iehv.exe;iepv.exe;ImageCacheViewer.exe;InjectedDLL.exe;InsideClipboard.exe;InstalledAppView.exe;InstalledCodec.exe;InstalledDriversList.exe;InstalledPackagesView.exe;IPInfoOffline.exe;IPNeighborsView.exe;IPNetInfo.exe;IPPathTableView.exe;jrview.exe;jsae.exe;JumpListsView.exe;KeyboardStateView.exe;LANIPScanner.exe;LastActivityView.exe;LiveContactsView.exe;LiveTcpUdpWatch.exe;LoadedDllsView.exe;LostMyPassword.exe;LSASecretsDump.exe;LSASecretsView.exe;MACAddressView.exe;MadPassExt.exe;mailpv.exe;ManageWirelessNetworks.exe;mDNSView.exe;MMCSnapInsView.exe;mmview.exe;MobileFileSearch.exe;MonitorInfoView.exe;MozillaCacheView.exe;MozillaHistoryView.exe;mspass.exe;MUICacheView.exe;MultiMonitorTool.exe;mweather.exe;MyEventViewer.exe;MyLastSearch.exe;myuninst.exe;MZCacheView.exe;mzcv.exe;NetBScanner.exe;NetConnectChoose.exe;netpass.exe;NetResView.exe;NetRouteView.exe;NetworkConnectLog.exe;NetworkCountersWatch.exe;NetworkInterfacesView.exe;NetworkLatencyView.exe;NetworkOpenedFiles.exe;NetworkTrafficView.exe;NetworkUsageView.exe;nircmd.exe;nirext.exe;NK2Edit.exe;nk2view.exe;NTFSLinksView.exe;OfficeIns.exe;OfflineRegistryFinder.exe;OfflineRegistryView.exe;OpenedFilesView.exe;OpenSaveFilesView.exe;OpenWithView.exe;OperaCacheView.exe;OperaPassView.exe;OutlookAccountsView.exe;OutlookAddressBookView.exe;OutlookAttachView.exe;OutlookStatView.exe;PasswordFox.exe;PasswordHashesView.exe;PasswordScan.exe;PingInfoView.exe;PocketAsterisk.exe;PreviousFilesRecovery.exe;ProcessActivityView.exe;ProcessTCPSummary.exe;ProcessThreadsView.exe;ProductKeyScanner.exe;ProduKey.exe;PropertySystemView.exe;pspv.exe;PstPassword.exe;QuickSetDNS.exe;rdpv.exe;RecentFilesView.exe;RegDllView.exe;RegFileExport.exe;RegFromApp.exe;RegHiveBackup.exe;RegistryChangesView.exe;RegScanner.exe;ResourcesExtract.exe;RouterPassView.exe;RTMPDumpHelper.exe;RunAsDate.exe;RunFromProcess.exe;RuntimeClassesView.exe;SafariCacheView.exe;SafariHistoryView.exe;SearchFilterView.exe;SearchMyFiles.exe;SecurityQuestionsView.exe;SecuritySoftView.exe;SeqDownload.exe;serviwin.exe;ShadowCopyView.exe;ShellBagsView.exe;ShellMenuNew.exe;shexview.exe;shman.exe;shmnview.exe;ShutdownPerformanceView.exe;SimpleCodeGenerator.exe;SimpleProgramDebugger.exe;SimpleWMIView.exe;SiteShoter.exe;SkypeContactsView.exe;SkypeLogView.exe;smsniff.exe;SniffPass.exe;SocketSniff.exe;SoundVolumeView.exe;SpecialFoldersView.exe;strun.exe;svcl.exe;sysexp.exe;TableTextCompare.exe;TaskSchedulerView.exe;TCPConnectProblemView.exe;TcpLogView.exe;TimeZonesView.exe;TurnedOnTimesView.exe;UninstallView.exe;URLProtocolView.exe;URLStringGrabber.exe;USBDeview.exe;USBDriveLog.exe;USBLogView.exe;UserAssistView.exe;UserProfilesView.exe;VaultPasswordView.exe;VideoCacheView.exe;VNCPassView.exe;volumouse.exe;WakeMeOnLan.exe;WebBrowserBookmarksView.exe;WebBrowserPassView.exe;WebCacheImageInfo.exe;WebCamImageSave.exe;WebCookiesSniffer.exe;WebSiteSniffer.exe;WebVideoCap.exe;WhatInStartup.exe;WhatIsHang.exe;WhoisCL.exe;WhoIsConnectedSniffer.exe;whoistd.exe;whosip.exe;WifiChannelMonitor.exe;WifiDiagnosticsView.exe;WifiHistoryView.exe;WifiInfoView.exe;WinCrashReport.exe;WinDefLogView.exe;WinDefThreatsView.exe;WinFontsView.exe;winlister.exe;WinLogOnView.exe;WinMailPassRec.exe;WinPrefetchView.exe;WinsockServicesView.exe;WinUpdatesView.exe;WirelessConnectionInfo.exe;WirelessKeyDump.exe;WirelessKeyView.exe;WirelessNetConsole.exe;WirelessNetView.exe;WNetWatcher.exe;wul.exe;zipinst.exe</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

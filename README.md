@@ -2,6 +2,10 @@
 
 > **Your detections need the right telemetry.**
 
+[![GitHub stars](https://img.shields.io/github/stars/Marduk-Projects/SysmonDynamix?style=social)](https://github.com/Marduk-Projects/SysmonDynamix/stargazers)
+[![Latest release](https://img.shields.io/github/v/release/Marduk-Projects/SysmonDynamix?label=latest%20release)](https://github.com/Marduk-Projects/SysmonDynamix/releases/latest)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 ## Overview
 
 Sysmon Dynamix is a catalog of Windows and Linux Sysmon detection configurations mapped to MITRE ATT&CK. Explore individual detections, inspect their metadata, and assemble rules into a configuration for review.
@@ -12,12 +16,13 @@ Security detections depend on the right telemetry. Sysmon Dynamix makes it easie
 
 ## Key Features
 
-- Search and filter detections by name, platform, detection tier, ATT&CK mapping, and Sysmon event type.
+- Search and filter detections by name, platform, detection tier, ATT&CK mapping, and Sysmon event type; optionally search XML content and attributes.
 - Review detection descriptions, references, and attribution.
 - Select individual detections or all matching catalog results.
 - Build a merged XML configuration with rules grouped by event type.
 - Build broad event collection XML by selecting Sysmon Event IDs.
 - Browse the configuration files directly in the repository.
+- Review references, project contributors, revision numbers, and new, changed, or deprecated status for each config.
 
 ## Supported Platforms
 
@@ -28,7 +33,7 @@ Platform-specific configs are provided separately. Use the configuration that ma
 
 ## Compatibility
 
-The project configurations use **Sysmon configuration schema 4.90**. The latest published binary versions checked for this release are **Sysmon for Windows 15.22** and **Sysmon for Linux 1.6.0**. Binary releases and configuration schema versions are separate version numbers; check the official Sysmon release notes and documentation for current platform support before deployment.
+The project configurations use **Sysmon configuration schema 4.90**. The latest published binary versions checked on **December 25, 2026** are **Sysmon for Windows 15.31** and **Sysmon for Linux 1.6.0**. Binary releases and configuration schema versions are separate version numbers; check the official Sysmon release notes and documentation for current platform support before deployment.
 
 ## Getting Started
 
@@ -46,6 +51,8 @@ The [Explore page](https://sdx.marduk.io/explore/) lets you search the full cata
 ## Detection Tiers
 
 Detection tiers describe the project's classification of detections, based on the available metadata and project criteria. A tier is guidance for browsing and prioritization; assess each detection in the context of your own environment.
+
+Each config starts at revision 1. Increment its revision when its detection XML changes. New and changed configs appear first in Explore; deprecated configs are excluded from merged builds unless you enable **Include deprecated configs**.
 
 ## FAQ
 
@@ -79,7 +86,7 @@ Yes. It maintains separate configurations for Sysmon for Windows and Sysmon for 
 
 ### Which Sysmon versions and configuration schemas are supported?
 
-The project XML uses configuration schema **4.90**. At this release, the latest published binaries are Sysmon for Windows **15.22** and Sysmon for Linux **1.6.0**. Check the official platform documentation for current releases and compatibility details.
+The project XML uses configuration schema **4.90**. At this release, the latest published binaries are Sysmon for Windows **15.31** and Sysmon for Linux **1.6.0**. Check the official platform documentation for current releases and compatibility details.
 
 ### How can I contribute a new detection?
 

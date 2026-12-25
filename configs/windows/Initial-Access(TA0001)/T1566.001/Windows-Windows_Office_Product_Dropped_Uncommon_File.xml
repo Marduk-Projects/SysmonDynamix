@@ -1,0 +1,40 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <Rule name="Windows Office Product Dropped Uncommon File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="contains any">EQNEDT32.exe;excel.exe;Graph.exe;msaccess.exe;mspub.exe;onenote.exe;onenoteim.exe;onenotem.exe;outlook.exe;powerpnt.exe;visio.exe;winproj.exe;winword.exe;wordpad.exe;wordview.exe</Image>
+
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="contains any">.dll;.exe;.js;.pif;.ps1;.scr;.vbe;.vbs</TargetFilename>
+        </Rule>
+        <Rule name="Windows Office Product Dropped Uncommon File" groupRelation="and">
+          <Image name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="contains any">EQNEDT32.EXE;Excel.exe;Graph.exe;MSACCESS.EXE;MSPUB.EXE;OneNote.exe;OneNoteIm.exe;OneNoteM.exe;OUTLOOK.EXE;POWERPNT.EXE;VISIO.EXE;WinProj.exe;WinWord.exe</Image>
+
+          <TargetFilename name="technique_id=T1566.001,technique_name=Spearphishing Attachment" condition="contains any">.dll;.exe;.js;.pif;.ps1;.scr;.vbe;.vbs</TargetFilename>
+        </Rule>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

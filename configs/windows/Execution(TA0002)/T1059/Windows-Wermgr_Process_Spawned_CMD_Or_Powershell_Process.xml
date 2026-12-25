@@ -1,0 +1,57 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <ProcessCreate onmatch="include">
+        <Rule name="Wermgr Process Spawned CMD Or Powershell Process" groupRelation="and">
+          <ParentImage name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">wermgr.exe</ParentImage>
+          <Image name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">cmd.exe</Image>
+        </Rule>
+        <Rule name="Wermgr Process Spawned CMD Or Powershell Process" groupRelation="and">
+          <ParentImage name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">wermgr.exe</ParentImage>
+          <OriginalFileName name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">Cmd.Exe</OriginalFileName>
+        </Rule>
+        <Rule name="Wermgr Process Spawned CMD Or Powershell Process" groupRelation="and">
+          <ParentImage name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">wermgr.exe</ParentImage>
+          <Image name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">pwsh.exe</Image>
+        </Rule>
+        <Rule name="Wermgr Process Spawned CMD Or Powershell Process" groupRelation="and">
+          <Image name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">powershell.exe</Image>
+        </Rule>
+        <Rule name="Wermgr Process Spawned CMD Or Powershell Process" groupRelation="and">
+          <Image name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">powershell_ise.exe</Image>
+        </Rule>
+        <Rule name="Wermgr Process Spawned CMD Or Powershell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">pwsh.dll</OriginalFileName>
+        </Rule>
+        <Rule name="Wermgr Process Spawned CMD Or Powershell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">PowerShell.EXE</OriginalFileName>
+        </Rule>
+        <Rule name="Wermgr Process Spawned CMD Or Powershell Process" groupRelation="and">
+          <OriginalFileName name="technique_id=T1059,technique_name=Command and Scripting Interpreter" condition="contains">powershell_ise.EXE</OriginalFileName>
+        </Rule>
+      </ProcessCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

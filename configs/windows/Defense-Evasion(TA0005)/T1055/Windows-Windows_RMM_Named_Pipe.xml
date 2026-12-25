@@ -1,0 +1,43 @@
+<!--
+MARDUK  /  SYSMON DYNAMIX
+
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,,,,,,,,,,,,.     ,,,,,,,,,,,,,,,,,,,,,,
+       ,,,,,,,,,,,..,,,,,,,,,.     ,,,,,,,,,,.,,,,,,,,,,,
+       ,,,,,,,,,,,    ..,,,,,.     ,,,,,..    ,,,,,,,,,,,
+       ,,,,,,,,,,,        ..,.    .,..        ,,,,,,,,,,,
+
+Detection attribution and licensing are documented in THIRD_PARTY_NOTICES.md.
+MITRE ATT&amp;CK mapping: © 2026 The MITRE Corporation. This work is reproduced
+and distributed with the permission of The MITRE Corporation.
+-->
+<Sysmon schemaversion="4.90">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <PipeEvent onmatch="include">
+        <Rule name="Windows RMM Named Pipe" groupRelation="or">
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="end with">__rust_anonymous_pipe1</PipeName>
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="end with">ServerRead;ServerWrite;adprinterpipe;BuhphoneAgentAPIViewer;client32_VistaPipe2;client32_VistaUIPipe2;DAV RPC SERVICE;dre_video_uploader;dreconsole_main_instance;IRISLogPipe;Local\RManChatServer;MEGAprivacyMEGAsync;mlnhcpkomdeavomsjalt;PARSEC_IPC;PARSEC-NP;RManFUSCallbackNotify32;RManFUSServerNotify32;RMS-Mini-Id-Local-Settings;RMS-Mini-Id-Settings-Notify;RPCViewerCom;RustDesk\query_cm;RustDesk\query_service;RustDesk\query;Supremo_Client_2;Supremo_Helper_2;Supremo_Service;TightVNC_Service_Control;TVN_log_pipe_public_name</PipeName>
+        </Rule>
+        <Rule name="Windows RMM Named Pipe" groupRelation="or">
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="contains any">0000023FD0;Bomgar-enum_cp-;clipboardHelperProgressBar_;LogMeInRescue_ipc;LogMeInRescue_rarc_r_;LogMeInRescue_rarc_w_;mesh-;mlnhcpkomdeavomsjalt;MSPAClipboardHelper_;MSPARegEditHelper_;MSPxTSHlpSrv_;RMS-Terminal-;RMSFUSClient;RMSPrint;RPC_DEEP_INTEGRATION_PIPE;RustDesk\query_portable_service;TCDirectChat_;tcpreload_;TCRmtShellAgentModule_;TCRmtShellViewerModule_;winpty-conin-;winpty-conout-;winpty-control-</PipeName>
+        </Rule>
+        <Rule name="Windows RMM Named Pipe" groupRelation="and">
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="contains all">ZAudioClientPipe_;ServerReadPipe</PipeName>
+        </Rule>
+        <Rule name="Windows RMM Named Pipe" groupRelation="and">
+          <PipeName name="technique_id=T1559,technique_name=Inter-Process Communication" condition="contains all">ZAudioClientPipe_;ServerWritePipe</PipeName>
+        </Rule>
+      </PipeEvent>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

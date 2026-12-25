@@ -2,7 +2,7 @@
   "use strict";
   const byId = id => document.getElementById(id);
   const selection = window.Dynamix.selection;
-  let catalog = [], matches = [], timer;
+  let catalog = [], matches = [], timer, searchIndexPromise = null, filterVersion = 0;
 
   function optionList(select, pairs) {
     select.length = 1;
@@ -57,12 +57,33 @@
     if (text) node.textContent = text;
     return node;
   }
-  function filter() {
+  async function filter() {
+    const request = ++filterVersion;
+    const query = byId("filter-name").value.trim().toLowerCase();
+    const contentSearch = byId("search-content").checked;
     matches = window.Dynamix.filterManifest(catalog, {
-      name: byId("filter-name").value.trim().toLowerCase(), os: byId("filter-os").value,
+      name: contentSearch ? "" : query, os: byId("filter-os").value,
       tactic: byId("filter-tactic").value, technique: byId("filter-technique").value,
       tiers: checked("tier"), event_types: checked("event-type")
     });
+    if (contentSearch && query) {
+      byId("result-count").textContent = "Searching config contents…";
+      try {
+        searchIndexPromise = searchIndexPromise || fetch(window.Dynamix.assetUrl("/assets/search-index.json")).then(response => {
+          if (!response.ok) throw new Error("Could not load the config search index.");
+          return response.json();
+        });
+        const index = await searchIndexPromise;
+        if (request !== filterVersion) return;
+        matches = matches.filter(entry => entry.title.toLowerCase().includes(query) || (index[entry.slug] || "").includes(query));
+      } catch (error) {
+        searchIndexPromise = null;
+        if (request !== filterVersion) return;
+        byId("result-count").textContent = error.message;
+        return;
+      }
+    }
+    if (request !== filterVersion) return;
     byId("result-count").textContent = matches.length + (matches.length === 1 ? " config" : " configs");
     byId("select-matches").textContent = "Select matches (" + matches.length + ")";
     const list = element("ul", "result-list");
@@ -74,6 +95,9 @@
       const badges = element("div", "result-row__badges");
       badges.append(element("span", "badge badge--os-" + entry.os, entry.os === "windows" ? "Windows" : "Linux"),
                    element("span", "badge badge--tier-" + entry.tier, entry.tier_label));
+      if (entry.change_status && entry.change_status !== "unchanged") {
+        badges.append(element("span", "badge badge--status badge--status-" + entry.change_status, entry.change_status.charAt(0).toUpperCase() + entry.change_status.slice(1)));
+      }
       main.append(link, element("p", "result-row__technique", entry.technique + " · " + entry.technique_name), badges);
       const button = element("button", "button button--secondary button--small result-row__add");
       button.type = "button";
@@ -90,6 +114,7 @@
   }
   document.addEventListener("DOMContentLoaded", async function () {
     byId("filter-name").addEventListener("input", filter);
+    byId("search-content").addEventListener("change", filter);
     byId("filters").addEventListener("change", event => {
       if (event.target.id === "filter-tactic") techniques();
       filter();
@@ -108,6 +133,8 @@
     selection.onChange(sync);
     try {
       catalog = await window.Dynamix.loadManifest();
+      const rank = { new: 0, changed: 1, unchanged: 2, deprecated: 3 };
+      catalog.sort((a, b) => (rank[a.change_status] ?? 2) - (rank[b.change_status] ?? 2) || a.title.localeCompare(b.title));
       populate();
       filter();
     } catch (error) {
